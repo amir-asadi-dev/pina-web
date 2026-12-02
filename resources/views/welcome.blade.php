@@ -1,277 +1,2769 @@
 <!DOCTYPE html>
-<html lang="{{ str_replace('_', '-', app()->getLocale()) }}">
-    <head>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1">
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>pinaweb</title>
+    <link rel="stylesheet" href="./assets/css/fontiran.css" />
+    <link rel="stylesheet" href="./assets/css/style.css" />
+    <!-- <script src="./assets/js/tailwind.js"></script> -->
+     <script src="./assets/js/tailwind.js"></script>
+    <link rel="Icon" href="./assets/img/logo.png" />
+  </head>
 
-        <title>{{ config('app.name', 'Laravel') }}</title>
-
-        <!-- Fonts -->
-        <link rel="preconnect" href="https://fonts.bunny.net">
-        <link href="https://fonts.bunny.net/css?family=instrument-sans:400,500,600" rel="stylesheet" />
-
-        <!-- Styles / Scripts -->
-        @if (file_exists(public_path('build/manifest.json')) || file_exists(public_path('hot')))
-            @vite(['resources/css/app.css', 'resources/js/app.js'])
-        @else
-            <style>
-                /*! tailwindcss v4.0.7 | MIT License | https://tailwindcss.com */@layer theme{:root,:host{--font-sans:'Instrument Sans',ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji";--font-serif:ui-serif,Georgia,Cambria,"Times New Roman",Times,serif;--font-mono:ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace;--color-red-50:oklch(.971 .013 17.38);--color-red-100:oklch(.936 .032 17.717);--color-red-200:oklch(.885 .062 18.334);--color-red-300:oklch(.808 .114 19.571);--color-red-400:oklch(.704 .191 22.216);--color-red-500:oklch(.637 .237 25.331);--color-red-600:oklch(.577 .245 27.325);--color-red-700:oklch(.505 .213 27.518);--color-red-800:oklch(.444 .177 26.899);--color-red-900:oklch(.396 .141 25.723);--color-red-950:oklch(.258 .092 26.042);--color-orange-50:oklch(.98 .016 73.684);--color-orange-100:oklch(.954 .038 75.164);--color-orange-200:oklch(.901 .076 70.697);--color-orange-300:oklch(.837 .128 66.29);--color-orange-400:oklch(.75 .183 55.934);--color-orange-500:oklch(.705 .213 47.604);--color-orange-600:oklch(.646 .222 41.116);--color-orange-700:oklch(.553 .195 38.402);--color-orange-800:oklch(.47 .157 37.304);--color-orange-900:oklch(.408 .123 38.172);--color-orange-950:oklch(.266 .079 36.259);--color-amber-50:oklch(.987 .022 95.277);--color-amber-100:oklch(.962 .059 95.617);--color-amber-200:oklch(.924 .12 95.746);--color-amber-300:oklch(.879 .169 91.605);--color-amber-400:oklch(.828 .189 84.429);--color-amber-500:oklch(.769 .188 70.08);--color-amber-600:oklch(.666 .179 58.318);--color-amber-700:oklch(.555 .163 48.998);--color-amber-800:oklch(.473 .137 46.201);--color-amber-900:oklch(.414 .112 45.904);--color-amber-950:oklch(.279 .077 45.635);--color-yellow-50:oklch(.987 .026 102.212);--color-yellow-100:oklch(.973 .071 103.193);--color-yellow-200:oklch(.945 .129 101.54);--color-yellow-300:oklch(.905 .182 98.111);--color-yellow-400:oklch(.852 .199 91.936);--color-yellow-500:oklch(.795 .184 86.047);--color-yellow-600:oklch(.681 .162 75.834);--color-yellow-700:oklch(.554 .135 66.442);--color-yellow-800:oklch(.476 .114 61.907);--color-yellow-900:oklch(.421 .095 57.708);--color-yellow-950:oklch(.286 .066 53.813);--color-lime-50:oklch(.986 .031 120.757);--color-lime-100:oklch(.967 .067 122.328);--color-lime-200:oklch(.938 .127 124.321);--color-lime-300:oklch(.897 .196 126.665);--color-lime-400:oklch(.841 .238 128.85);--color-lime-500:oklch(.768 .233 130.85);--color-lime-600:oklch(.648 .2 131.684);--color-lime-700:oklch(.532 .157 131.589);--color-lime-800:oklch(.453 .124 130.933);--color-lime-900:oklch(.405 .101 131.063);--color-lime-950:oklch(.274 .072 132.109);--color-green-50:oklch(.982 .018 155.826);--color-green-100:oklch(.962 .044 156.743);--color-green-200:oklch(.925 .084 155.995);--color-green-300:oklch(.871 .15 154.449);--color-green-400:oklch(.792 .209 151.711);--color-green-500:oklch(.723 .219 149.579);--color-green-600:oklch(.627 .194 149.214);--color-green-700:oklch(.527 .154 150.069);--color-green-800:oklch(.448 .119 151.328);--color-green-900:oklch(.393 .095 152.535);--color-green-950:oklch(.266 .065 152.934);--color-emerald-50:oklch(.979 .021 166.113);--color-emerald-100:oklch(.95 .052 163.051);--color-emerald-200:oklch(.905 .093 164.15);--color-emerald-300:oklch(.845 .143 164.978);--color-emerald-400:oklch(.765 .177 163.223);--color-emerald-500:oklch(.696 .17 162.48);--color-emerald-600:oklch(.596 .145 163.225);--color-emerald-700:oklch(.508 .118 165.612);--color-emerald-800:oklch(.432 .095 166.913);--color-emerald-900:oklch(.378 .077 168.94);--color-emerald-950:oklch(.262 .051 172.552);--color-teal-50:oklch(.984 .014 180.72);--color-teal-100:oklch(.953 .051 180.801);--color-teal-200:oklch(.91 .096 180.426);--color-teal-300:oklch(.855 .138 181.071);--color-teal-400:oklch(.777 .152 181.912);--color-teal-500:oklch(.704 .14 182.503);--color-teal-600:oklch(.6 .118 184.704);--color-teal-700:oklch(.511 .096 186.391);--color-teal-800:oklch(.437 .078 188.216);--color-teal-900:oklch(.386 .063 188.416);--color-teal-950:oklch(.277 .046 192.524);--color-cyan-50:oklch(.984 .019 200.873);--color-cyan-100:oklch(.956 .045 203.388);--color-cyan-200:oklch(.917 .08 205.041);--color-cyan-300:oklch(.865 .127 207.078);--color-cyan-400:oklch(.789 .154 211.53);--color-cyan-500:oklch(.715 .143 215.221);--color-cyan-600:oklch(.609 .126 221.723);--color-cyan-700:oklch(.52 .105 223.128);--color-cyan-800:oklch(.45 .085 224.283);--color-cyan-900:oklch(.398 .07 227.392);--color-cyan-950:oklch(.302 .056 229.695);--color-sky-50:oklch(.977 .013 236.62);--color-sky-100:oklch(.951 .026 236.824);--color-sky-200:oklch(.901 .058 230.902);--color-sky-300:oklch(.828 .111 230.318);--color-sky-400:oklch(.746 .16 232.661);--color-sky-500:oklch(.685 .169 237.323);--color-sky-600:oklch(.588 .158 241.966);--color-sky-700:oklch(.5 .134 242.749);--color-sky-800:oklch(.443 .11 240.79);--color-sky-900:oklch(.391 .09 240.876);--color-sky-950:oklch(.293 .066 243.157);--color-blue-50:oklch(.97 .014 254.604);--color-blue-100:oklch(.932 .032 255.585);--color-blue-200:oklch(.882 .059 254.128);--color-blue-300:oklch(.809 .105 251.813);--color-blue-400:oklch(.707 .165 254.624);--color-blue-500:oklch(.623 .214 259.815);--color-blue-600:oklch(.546 .245 262.881);--color-blue-700:oklch(.488 .243 264.376);--color-blue-800:oklch(.424 .199 265.638);--color-blue-900:oklch(.379 .146 265.522);--color-blue-950:oklch(.282 .091 267.935);--color-indigo-50:oklch(.962 .018 272.314);--color-indigo-100:oklch(.93 .034 272.788);--color-indigo-200:oklch(.87 .065 274.039);--color-indigo-300:oklch(.785 .115 274.713);--color-indigo-400:oklch(.673 .182 276.935);--color-indigo-500:oklch(.585 .233 277.117);--color-indigo-600:oklch(.511 .262 276.966);--color-indigo-700:oklch(.457 .24 277.023);--color-indigo-800:oklch(.398 .195 277.366);--color-indigo-900:oklch(.359 .144 278.697);--color-indigo-950:oklch(.257 .09 281.288);--color-violet-50:oklch(.969 .016 293.756);--color-violet-100:oklch(.943 .029 294.588);--color-violet-200:oklch(.894 .057 293.283);--color-violet-300:oklch(.811 .111 293.571);--color-violet-400:oklch(.702 .183 293.541);--color-violet-500:oklch(.606 .25 292.717);--color-violet-600:oklch(.541 .281 293.009);--color-violet-700:oklch(.491 .27 292.581);--color-violet-800:oklch(.432 .232 292.759);--color-violet-900:oklch(.38 .189 293.745);--color-violet-950:oklch(.283 .141 291.089);--color-purple-50:oklch(.977 .014 308.299);--color-purple-100:oklch(.946 .033 307.174);--color-purple-200:oklch(.902 .063 306.703);--color-purple-300:oklch(.827 .119 306.383);--color-purple-400:oklch(.714 .203 305.504);--color-purple-500:oklch(.627 .265 303.9);--color-purple-600:oklch(.558 .288 302.321);--color-purple-700:oklch(.496 .265 301.924);--color-purple-800:oklch(.438 .218 303.724);--color-purple-900:oklch(.381 .176 304.987);--color-purple-950:oklch(.291 .149 302.717);--color-fuchsia-50:oklch(.977 .017 320.058);--color-fuchsia-100:oklch(.952 .037 318.852);--color-fuchsia-200:oklch(.903 .076 319.62);--color-fuchsia-300:oklch(.833 .145 321.434);--color-fuchsia-400:oklch(.74 .238 322.16);--color-fuchsia-500:oklch(.667 .295 322.15);--color-fuchsia-600:oklch(.591 .293 322.896);--color-fuchsia-700:oklch(.518 .253 323.949);--color-fuchsia-800:oklch(.452 .211 324.591);--color-fuchsia-900:oklch(.401 .17 325.612);--color-fuchsia-950:oklch(.293 .136 325.661);--color-pink-50:oklch(.971 .014 343.198);--color-pink-100:oklch(.948 .028 342.258);--color-pink-200:oklch(.899 .061 343.231);--color-pink-300:oklch(.823 .12 346.018);--color-pink-400:oklch(.718 .202 349.761);--color-pink-500:oklch(.656 .241 354.308);--color-pink-600:oklch(.592 .249 .584);--color-pink-700:oklch(.525 .223 3.958);--color-pink-800:oklch(.459 .187 3.815);--color-pink-900:oklch(.408 .153 2.432);--color-pink-950:oklch(.284 .109 3.907);--color-rose-50:oklch(.969 .015 12.422);--color-rose-100:oklch(.941 .03 12.58);--color-rose-200:oklch(.892 .058 10.001);--color-rose-300:oklch(.81 .117 11.638);--color-rose-400:oklch(.712 .194 13.428);--color-rose-500:oklch(.645 .246 16.439);--color-rose-600:oklch(.586 .253 17.585);--color-rose-700:oklch(.514 .222 16.935);--color-rose-800:oklch(.455 .188 13.697);--color-rose-900:oklch(.41 .159 10.272);--color-rose-950:oklch(.271 .105 12.094);--color-slate-50:oklch(.984 .003 247.858);--color-slate-100:oklch(.968 .007 247.896);--color-slate-200:oklch(.929 .013 255.508);--color-slate-300:oklch(.869 .022 252.894);--color-slate-400:oklch(.704 .04 256.788);--color-slate-500:oklch(.554 .046 257.417);--color-slate-600:oklch(.446 .043 257.281);--color-slate-700:oklch(.372 .044 257.287);--color-slate-800:oklch(.279 .041 260.031);--color-slate-900:oklch(.208 .042 265.755);--color-slate-950:oklch(.129 .042 264.695);--color-gray-50:oklch(.985 .002 247.839);--color-gray-100:oklch(.967 .003 264.542);--color-gray-200:oklch(.928 .006 264.531);--color-gray-300:oklch(.872 .01 258.338);--color-gray-400:oklch(.707 .022 261.325);--color-gray-500:oklch(.551 .027 264.364);--color-gray-600:oklch(.446 .03 256.802);--color-gray-700:oklch(.373 .034 259.733);--color-gray-800:oklch(.278 .033 256.848);--color-gray-900:oklch(.21 .034 264.665);--color-gray-950:oklch(.13 .028 261.692);--color-zinc-50:oklch(.985 0 0);--color-zinc-100:oklch(.967 .001 286.375);--color-zinc-200:oklch(.92 .004 286.32);--color-zinc-300:oklch(.871 .006 286.286);--color-zinc-400:oklch(.705 .015 286.067);--color-zinc-500:oklch(.552 .016 285.938);--color-zinc-600:oklch(.442 .017 285.786);--color-zinc-700:oklch(.37 .013 285.805);--color-zinc-800:oklch(.274 .006 286.033);--color-zinc-900:oklch(.21 .006 285.885);--color-zinc-950:oklch(.141 .005 285.823);--color-neutral-50:oklch(.985 0 0);--color-neutral-100:oklch(.97 0 0);--color-neutral-200:oklch(.922 0 0);--color-neutral-300:oklch(.87 0 0);--color-neutral-400:oklch(.708 0 0);--color-neutral-500:oklch(.556 0 0);--color-neutral-600:oklch(.439 0 0);--color-neutral-700:oklch(.371 0 0);--color-neutral-800:oklch(.269 0 0);--color-neutral-900:oklch(.205 0 0);--color-neutral-950:oklch(.145 0 0);--color-stone-50:oklch(.985 .001 106.423);--color-stone-100:oklch(.97 .001 106.424);--color-stone-200:oklch(.923 .003 48.717);--color-stone-300:oklch(.869 .005 56.366);--color-stone-400:oklch(.709 .01 56.259);--color-stone-500:oklch(.553 .013 58.071);--color-stone-600:oklch(.444 .011 73.639);--color-stone-700:oklch(.374 .01 67.558);--color-stone-800:oklch(.268 .007 34.298);--color-stone-900:oklch(.216 .006 56.043);--color-stone-950:oklch(.147 .004 49.25);--color-black:#000;--color-white:#fff;--spacing:.25rem;--breakpoint-sm:40rem;--breakpoint-md:48rem;--breakpoint-lg:64rem;--breakpoint-xl:80rem;--breakpoint-2xl:96rem;--container-3xs:16rem;--container-2xs:18rem;--container-xs:20rem;--container-sm:24rem;--container-md:28rem;--container-lg:32rem;--container-xl:36rem;--container-2xl:42rem;--container-3xl:48rem;--container-4xl:56rem;--container-5xl:64rem;--container-6xl:72rem;--container-7xl:80rem;--text-xs:.75rem;--text-xs--line-height:calc(1/.75);--text-sm:.875rem;--text-sm--line-height:calc(1.25/.875);--text-base:1rem;--text-base--line-height: 1.5 ;--text-lg:1.125rem;--text-lg--line-height:calc(1.75/1.125);--text-xl:1.25rem;--text-xl--line-height:calc(1.75/1.25);--text-2xl:1.5rem;--text-2xl--line-height:calc(2/1.5);--text-3xl:1.875rem;--text-3xl--line-height: 1.2 ;--text-4xl:2.25rem;--text-4xl--line-height:calc(2.5/2.25);--text-5xl:3rem;--text-5xl--line-height:1;--text-6xl:3.75rem;--text-6xl--line-height:1;--text-7xl:4.5rem;--text-7xl--line-height:1;--text-8xl:6rem;--text-8xl--line-height:1;--text-9xl:8rem;--text-9xl--line-height:1;--font-weight-thin:100;--font-weight-extralight:200;--font-weight-light:300;--font-weight-normal:400;--font-weight-medium:500;--font-weight-semibold:600;--font-weight-bold:700;--font-weight-extrabold:800;--font-weight-black:900;--tracking-tighter:-.05em;--tracking-tight:-.025em;--tracking-normal:0em;--tracking-wide:.025em;--tracking-wider:.05em;--tracking-widest:.1em;--leading-tight:1.25;--leading-snug:1.375;--leading-normal:1.5;--leading-relaxed:1.625;--leading-loose:2;--radius-xs:.125rem;--radius-sm:.25rem;--radius-md:.375rem;--radius-lg:.5rem;--radius-xl:.75rem;--radius-2xl:1rem;--radius-3xl:1.5rem;--radius-4xl:2rem;--shadow-2xs:0 1px #0000000d;--shadow-xs:0 1px 2px 0 #0000000d;--shadow-sm:0 1px 3px 0 #0000001a,0 1px 2px -1px #0000001a;--shadow-md:0 4px 6px -1px #0000001a,0 2px 4px -2px #0000001a;--shadow-lg:0 10px 15px -3px #0000001a,0 4px 6px -4px #0000001a;--shadow-xl:0 20px 25px -5px #0000001a,0 8px 10px -6px #0000001a;--shadow-2xl:0 25px 50px -12px #00000040;--inset-shadow-2xs:inset 0 1px #0000000d;--inset-shadow-xs:inset 0 1px 1px #0000000d;--inset-shadow-sm:inset 0 2px 4px #0000000d;--drop-shadow-xs:0 1px 1px #0000000d;--drop-shadow-sm:0 1px 2px #00000026;--drop-shadow-md:0 3px 3px #0000001f;--drop-shadow-lg:0 4px 4px #00000026;--drop-shadow-xl:0 9px 7px #0000001a;--drop-shadow-2xl:0 25px 25px #00000026;--ease-in:cubic-bezier(.4,0,1,1);--ease-out:cubic-bezier(0,0,.2,1);--ease-in-out:cubic-bezier(.4,0,.2,1);--animate-spin:spin 1s linear infinite;--animate-ping:ping 1s cubic-bezier(0,0,.2,1)infinite;--animate-pulse:pulse 2s cubic-bezier(.4,0,.6,1)infinite;--animate-bounce:bounce 1s infinite;--blur-xs:4px;--blur-sm:8px;--blur-md:12px;--blur-lg:16px;--blur-xl:24px;--blur-2xl:40px;--blur-3xl:64px;--perspective-dramatic:100px;--perspective-near:300px;--perspective-normal:500px;--perspective-midrange:800px;--perspective-distant:1200px;--aspect-video:16/9;--default-transition-duration:.15s;--default-transition-timing-function:cubic-bezier(.4,0,.2,1);--default-font-family:var(--font-sans);--default-font-feature-settings:var(--font-sans--font-feature-settings);--default-font-variation-settings:var(--font-sans--font-variation-settings);--default-mono-font-family:var(--font-mono);--default-mono-font-feature-settings:var(--font-mono--font-feature-settings);--default-mono-font-variation-settings:var(--font-mono--font-variation-settings)}}@layer base{*,:after,:before,::backdrop{box-sizing:border-box;border:0 solid;margin:0;padding:0}::file-selector-button{box-sizing:border-box;border:0 solid;margin:0;padding:0}html,:host{-webkit-text-size-adjust:100%;-moz-tab-size:4;tab-size:4;line-height:1.5;font-family:var(--default-font-family,ui-sans-serif,system-ui,sans-serif,"Apple Color Emoji","Segoe UI Emoji","Segoe UI Symbol","Noto Color Emoji");font-feature-settings:var(--default-font-feature-settings,normal);font-variation-settings:var(--default-font-variation-settings,normal);-webkit-tap-highlight-color:transparent}body{line-height:inherit}hr{height:0;color:inherit;border-top-width:1px}abbr:where([title]){-webkit-text-decoration:underline dotted;text-decoration:underline dotted}h1,h2,h3,h4,h5,h6{font-size:inherit;font-weight:inherit}a{color:inherit;-webkit-text-decoration:inherit;text-decoration:inherit}b,strong{font-weight:bolder}code,kbd,samp,pre{font-family:var(--default-mono-font-family,ui-monospace,SFMono-Regular,Menlo,Monaco,Consolas,"Liberation Mono","Courier New",monospace);font-feature-settings:var(--default-mono-font-feature-settings,normal);font-variation-settings:var(--default-mono-font-variation-settings,normal);font-size:1em}small{font-size:80%}sub,sup{vertical-align:baseline;font-size:75%;line-height:0;position:relative}sub{bottom:-.25em}sup{top:-.5em}table{text-indent:0;border-color:inherit;border-collapse:collapse}:-moz-focusring{outline:auto}progress{vertical-align:baseline}summary{display:list-item}ol,ul,menu{list-style:none}img,svg,video,canvas,audio,iframe,embed,object{vertical-align:middle;display:block}img,video{max-width:100%;height:auto}button,input,select,optgroup,textarea{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}::file-selector-button{font:inherit;font-feature-settings:inherit;font-variation-settings:inherit;letter-spacing:inherit;color:inherit;opacity:1;background-color:#0000;border-radius:0}:where(select:is([multiple],[size])) optgroup{font-weight:bolder}:where(select:is([multiple],[size])) optgroup option{padding-inline-start:20px}::file-selector-button{margin-inline-end:4px}::placeholder{opacity:1;color:color-mix(in oklab,currentColor 50%,transparent)}textarea{resize:vertical}::-webkit-search-decoration{-webkit-appearance:none}::-webkit-date-and-time-value{min-height:1lh;text-align:inherit}::-webkit-datetime-edit{display:inline-flex}::-webkit-datetime-edit-fields-wrapper{padding:0}::-webkit-datetime-edit{padding-block:0}::-webkit-datetime-edit-year-field{padding-block:0}::-webkit-datetime-edit-month-field{padding-block:0}::-webkit-datetime-edit-day-field{padding-block:0}::-webkit-datetime-edit-hour-field{padding-block:0}::-webkit-datetime-edit-minute-field{padding-block:0}::-webkit-datetime-edit-second-field{padding-block:0}::-webkit-datetime-edit-millisecond-field{padding-block:0}::-webkit-datetime-edit-meridiem-field{padding-block:0}:-moz-ui-invalid{box-shadow:none}button,input:where([type=button],[type=reset],[type=submit]){-webkit-appearance:button;-moz-appearance:button;appearance:button}::file-selector-button{-webkit-appearance:button;-moz-appearance:button;appearance:button}::-webkit-inner-spin-button{height:auto}::-webkit-outer-spin-button{height:auto}[hidden]:where(:not([hidden=until-found])){display:none!important}}@layer components;@layer utilities{.absolute{position:absolute}.relative{position:relative}.static{position:static}.inset-0{inset:calc(var(--spacing)*0)}.-mt-\[4\.9rem\]{margin-top:-4.9rem}.-mb-px{margin-bottom:-1px}.mb-1{margin-bottom:calc(var(--spacing)*1)}.mb-2{margin-bottom:calc(var(--spacing)*2)}.mb-4{margin-bottom:calc(var(--spacing)*4)}.mb-6{margin-bottom:calc(var(--spacing)*6)}.-ml-8{margin-left:calc(var(--spacing)*-8)}.flex{display:flex}.hidden{display:none}.inline-block{display:inline-block}.inline-flex{display:inline-flex}.table{display:table}.aspect-\[335\/376\]{aspect-ratio:335/376}.h-1{height:calc(var(--spacing)*1)}.h-1\.5{height:calc(var(--spacing)*1.5)}.h-2{height:calc(var(--spacing)*2)}.h-2\.5{height:calc(var(--spacing)*2.5)}.h-3{height:calc(var(--spacing)*3)}.h-3\.5{height:calc(var(--spacing)*3.5)}.h-14{height:calc(var(--spacing)*14)}.h-14\.5{height:calc(var(--spacing)*14.5)}.min-h-screen{min-height:100vh}.w-1{width:calc(var(--spacing)*1)}.w-1\.5{width:calc(var(--spacing)*1.5)}.w-2{width:calc(var(--spacing)*2)}.w-2\.5{width:calc(var(--spacing)*2.5)}.w-3{width:calc(var(--spacing)*3)}.w-3\.5{width:calc(var(--spacing)*3.5)}.w-\[448px\]{width:448px}.w-full{width:100%}.max-w-\[335px\]{max-width:335px}.max-w-none{max-width:none}.flex-1{flex:1}.shrink-0{flex-shrink:0}.translate-y-0{--tw-translate-y:calc(var(--spacing)*0);translate:var(--tw-translate-x)var(--tw-translate-y)}.transform{transform:var(--tw-rotate-x)var(--tw-rotate-y)var(--tw-rotate-z)var(--tw-skew-x)var(--tw-skew-y)}.flex-col{flex-direction:column}.flex-col-reverse{flex-direction:column-reverse}.items-center{align-items:center}.justify-center{justify-content:center}.justify-end{justify-content:flex-end}.gap-3{gap:calc(var(--spacing)*3)}.gap-4{gap:calc(var(--spacing)*4)}:where(.space-x-1>:not(:last-child)){--tw-space-x-reverse:0;margin-inline-start:calc(calc(var(--spacing)*1)*var(--tw-space-x-reverse));margin-inline-end:calc(calc(var(--spacing)*1)*calc(1 - var(--tw-space-x-reverse)))}.overflow-hidden{overflow:hidden}.rounded-full{border-radius:3.40282e38px}.rounded-sm{border-radius:var(--radius-sm)}.rounded-t-lg{border-top-left-radius:var(--radius-lg);border-top-right-radius:var(--radius-lg)}.rounded-br-lg{border-bottom-right-radius:var(--radius-lg)}.rounded-bl-lg{border-bottom-left-radius:var(--radius-lg)}.border{border-style:var(--tw-border-style);border-width:1px}.border-\[\#19140035\]{border-color:#19140035}.border-\[\#e3e3e0\]{border-color:#e3e3e0}.border-black{border-color:var(--color-black)}.border-transparent{border-color:#0000}.bg-\[\#1b1b18\]{background-color:#1b1b18}.bg-\[\#FDFDFC\]{background-color:#fdfdfc}.bg-\[\#dbdbd7\]{background-color:#dbdbd7}.bg-\[\#fff2f2\]{background-color:#fff2f2}.bg-white{background-color:var(--color-white)}.p-6{padding:calc(var(--spacing)*6)}.px-5{padding-inline:calc(var(--spacing)*5)}.py-1{padding-block:calc(var(--spacing)*1)}.py-1\.5{padding-block:calc(var(--spacing)*1.5)}.py-2{padding-block:calc(var(--spacing)*2)}.pb-12{padding-bottom:calc(var(--spacing)*12)}.text-sm{font-size:var(--text-sm);line-height:var(--tw-leading,var(--text-sm--line-height))}.text-\[13px\]{font-size:13px}.leading-\[20px\]{--tw-leading:20px;line-height:20px}.leading-normal{--tw-leading:var(--leading-normal);line-height:var(--leading-normal)}.font-medium{--tw-font-weight:var(--font-weight-medium);font-weight:var(--font-weight-medium)}.text-\[\#1b1b18\]{color:#1b1b18}.text-\[\#706f6c\]{color:#706f6c}.text-\[\#F53003\],.text-\[\#f53003\]{color:#f53003}.text-white{color:var(--color-white)}.underline{text-decoration-line:underline}.underline-offset-4{text-underline-offset:4px}.opacity-100{opacity:1}.shadow-\[0px_0px_1px_0px_rgba\(0\,0\,0\,0\.03\)\,0px_1px_2px_0px_rgba\(0\,0\,0\,0\.06\)\]{--tw-shadow:0px 0px 1px 0px var(--tw-shadow-color,#00000008),0px 1px 2px 0px var(--tw-shadow-color,#0000000f);box-shadow:var(--tw-inset-shadow),var(--tw-inset-ring-shadow),var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow)}.shadow-\[inset_0px_0px_0px_1px_rgba\(26\,26\,0\,0\.16\)\]{--tw-shadow:inset 0px 0px 0px 1px var(--tw-shadow-color,#1a1a0029);box-shadow:var(--tw-inset-shadow),var(--tw-inset-ring-shadow),var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow)}.\!filter{filter:var(--tw-blur,)var(--tw-brightness,)var(--tw-contrast,)var(--tw-grayscale,)var(--tw-hue-rotate,)var(--tw-invert,)var(--tw-saturate,)var(--tw-sepia,)var(--tw-drop-shadow,)!important}.filter{filter:var(--tw-blur,)var(--tw-brightness,)var(--tw-contrast,)var(--tw-grayscale,)var(--tw-hue-rotate,)var(--tw-invert,)var(--tw-saturate,)var(--tw-sepia,)var(--tw-drop-shadow,)}.transition-all{transition-property:all;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration))}.transition-opacity{transition-property:opacity;transition-timing-function:var(--tw-ease,var(--default-transition-timing-function));transition-duration:var(--tw-duration,var(--default-transition-duration))}.delay-300{transition-delay:.3s}.duration-750{--tw-duration:.75s;transition-duration:.75s}.not-has-\[nav\]\:hidden:not(:has(:is(nav))){display:none}.before\:absolute:before{content:var(--tw-content);position:absolute}.before\:top-0:before{content:var(--tw-content);top:calc(var(--spacing)*0)}.before\:top-1\/2:before{content:var(--tw-content);top:50%}.before\:bottom-0:before{content:var(--tw-content);bottom:calc(var(--spacing)*0)}.before\:bottom-1\/2:before{content:var(--tw-content);bottom:50%}.before\:left-\[0\.4rem\]:before{content:var(--tw-content);left:.4rem}.before\:border-l:before{content:var(--tw-content);border-left-style:var(--tw-border-style);border-left-width:1px}.before\:border-\[\#e3e3e0\]:before{content:var(--tw-content);border-color:#e3e3e0}@media (hover:hover){.hover\:border-\[\#1915014a\]:hover{border-color:#1915014a}.hover\:border-\[\#19140035\]:hover{border-color:#19140035}.hover\:border-black:hover{border-color:var(--color-black)}.hover\:bg-black:hover{background-color:var(--color-black)}}@media (width>=64rem){.lg\:-mt-\[6\.6rem\]{margin-top:-6.6rem}.lg\:mb-0{margin-bottom:calc(var(--spacing)*0)}.lg\:mb-6{margin-bottom:calc(var(--spacing)*6)}.lg\:-ml-px{margin-left:-1px}.lg\:ml-0{margin-left:calc(var(--spacing)*0)}.lg\:block{display:block}.lg\:aspect-auto{aspect-ratio:auto}.lg\:w-\[438px\]{width:438px}.lg\:max-w-4xl{max-width:var(--container-4xl)}.lg\:grow{flex-grow:1}.lg\:flex-row{flex-direction:row}.lg\:justify-center{justify-content:center}.lg\:rounded-t-none{border-top-left-radius:0;border-top-right-radius:0}.lg\:rounded-tl-lg{border-top-left-radius:var(--radius-lg)}.lg\:rounded-r-lg{border-top-right-radius:var(--radius-lg);border-bottom-right-radius:var(--radius-lg)}.lg\:rounded-br-none{border-bottom-right-radius:0}.lg\:p-8{padding:calc(var(--spacing)*8)}.lg\:p-20{padding:calc(var(--spacing)*20)}}@media (prefers-color-scheme:dark){.dark\:block{display:block}.dark\:hidden{display:none}.dark\:border-\[\#3E3E3A\]{border-color:#3e3e3a}.dark\:border-\[\#eeeeec\]{border-color:#eeeeec}.dark\:bg-\[\#0a0a0a\]{background-color:#0a0a0a}.dark\:bg-\[\#1D0002\]{background-color:#1d0002}.dark\:bg-\[\#3E3E3A\]{background-color:#3e3e3a}.dark\:bg-\[\#161615\]{background-color:#161615}.dark\:bg-\[\#eeeeec\]{background-color:#eeeeec}.dark\:text-\[\#1C1C1A\]{color:#1c1c1a}.dark\:text-\[\#A1A09A\]{color:#a1a09a}.dark\:text-\[\#EDEDEC\]{color:#ededec}.dark\:text-\[\#F61500\]{color:#f61500}.dark\:text-\[\#FF4433\]{color:#f43}.dark\:shadow-\[inset_0px_0px_0px_1px_\#fffaed2d\]{--tw-shadow:inset 0px 0px 0px 1px var(--tw-shadow-color,#fffaed2d);box-shadow:var(--tw-inset-shadow),var(--tw-inset-ring-shadow),var(--tw-ring-offset-shadow),var(--tw-ring-shadow),var(--tw-shadow)}.dark\:before\:border-\[\#3E3E3A\]:before{content:var(--tw-content);border-color:#3e3e3a}@media (hover:hover){.dark\:hover\:border-\[\#3E3E3A\]:hover{border-color:#3e3e3a}.dark\:hover\:border-\[\#62605b\]:hover{border-color:#62605b}.dark\:hover\:border-white:hover{border-color:var(--color-white)}.dark\:hover\:bg-white:hover{background-color:var(--color-white)}}}@starting-style{.starting\:translate-y-4{--tw-translate-y:calc(var(--spacing)*4);translate:var(--tw-translate-x)var(--tw-translate-y)}}@starting-style{.starting\:translate-y-6{--tw-translate-y:calc(var(--spacing)*6);translate:var(--tw-translate-x)var(--tw-translate-y)}}@starting-style{.starting\:opacity-0{opacity:0}}}@keyframes spin{to{transform:rotate(360deg)}}@keyframes ping{75%,to{opacity:0;transform:scale(2)}}@keyframes pulse{50%{opacity:.5}}@keyframes bounce{0%,to{animation-timing-function:cubic-bezier(.8,0,1,1);transform:translateY(-25%)}50%{animation-timing-function:cubic-bezier(0,0,.2,1);transform:none}}@property --tw-translate-x{syntax:"*";inherits:false;initial-value:0}@property --tw-translate-y{syntax:"*";inherits:false;initial-value:0}@property --tw-translate-z{syntax:"*";inherits:false;initial-value:0}@property --tw-rotate-x{syntax:"*";inherits:false;initial-value:rotateX(0)}@property --tw-rotate-y{syntax:"*";inherits:false;initial-value:rotateY(0)}@property --tw-rotate-z{syntax:"*";inherits:false;initial-value:rotateZ(0)}@property --tw-skew-x{syntax:"*";inherits:false;initial-value:skewX(0)}@property --tw-skew-y{syntax:"*";inherits:false;initial-value:skewY(0)}@property --tw-space-x-reverse{syntax:"*";inherits:false;initial-value:0}@property --tw-border-style{syntax:"*";inherits:false;initial-value:solid}@property --tw-leading{syntax:"*";inherits:false}@property --tw-font-weight{syntax:"*";inherits:false}@property --tw-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-shadow-color{syntax:"*";inherits:false}@property --tw-inset-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-inset-shadow-color{syntax:"*";inherits:false}@property --tw-ring-color{syntax:"*";inherits:false}@property --tw-ring-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-inset-ring-color{syntax:"*";inherits:false}@property --tw-inset-ring-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-ring-inset{syntax:"*";inherits:false}@property --tw-ring-offset-width{syntax:"<length>";inherits:false;initial-value:0}@property --tw-ring-offset-color{syntax:"*";inherits:false;initial-value:#fff}@property --tw-ring-offset-shadow{syntax:"*";inherits:false;initial-value:0 0 #0000}@property --tw-blur{syntax:"*";inherits:false}@property --tw-brightness{syntax:"*";inherits:false}@property --tw-contrast{syntax:"*";inherits:false}@property --tw-grayscale{syntax:"*";inherits:false}@property --tw-hue-rotate{syntax:"*";inherits:false}@property --tw-invert{syntax:"*";inherits:false}@property --tw-opacity{syntax:"*";inherits:false}@property --tw-saturate{syntax:"*";inherits:false}@property --tw-sepia{syntax:"*";inherits:false}@property --tw-drop-shadow{syntax:"*";inherits:false}@property --tw-duration{syntax:"*";inherits:false}@property --tw-content{syntax:"*";inherits:false;initial-value:""}
-            </style>
-        @endif
-    </head>
-    <body class="bg-[#FDFDFC] dark:bg-[#0a0a0a] text-[#1b1b18] flex p-6 lg:p-8 items-center lg:justify-center min-h-screen flex-col">
-        <header class="w-full lg:max-w-4xl max-w-[335px] text-sm mb-6 not-has-[nav]:hidden">
-            @if (Route::has('login'))
-                <nav class="flex items-center justify-end gap-4">
-                    @auth
-                        <a
-                            href="{{ url('/dashboard') }}"
-                            class="inline-block px-5 py-1.5 dark:text-[#EDEDEC] border-[#19140035] hover:border-[#1915014a] border text-[#1b1b18] dark:border-[#3E3E3A] dark:hover:border-[#62605b] rounded-sm text-sm leading-normal"
-                        >
-                            Dashboard
-                        </a>
-                    @else
-                        <a
-                            href="{{ route('login') }}"
-                            class="inline-block px-5 py-1.5 dark:text-[#EDEDEC] text-[#1b1b18] border border-transparent hover:border-[#19140035] dark:hover:border-[#3E3E3A] rounded-sm text-sm leading-normal"
-                        >
-                            Log in
-                        </a>
-
-                        @if (Route::has('register'))
-                            <a
-                                href="{{ route('register') }}"
-                                class="inline-block px-5 py-1.5 dark:text-[#EDEDEC] border-[#19140035] hover:border-[#1915014a] border text-[#1b1b18] dark:border-[#3E3E3A] dark:hover:border-[#62605b] rounded-sm text-sm leading-normal">
-                                Register
-                            </a>
-                        @endif
-                    @endauth
-                </nav>
-            @endif
-        </header>
-        <div class="flex items-center justify-center w-full transition-opacity opacity-100 duration-750 lg:grow starting:opacity-0">
-            <main class="flex max-w-[335px] w-full flex-col-reverse lg:max-w-4xl lg:flex-row">
-                <div class="text-[13px] leading-[20px] flex-1 p-6 pb-12 lg:p-20 bg-white dark:bg-[#161615] dark:text-[#EDEDEC] shadow-[inset_0px_0px_0px_1px_rgba(26,26,0,0.16)] dark:shadow-[inset_0px_0px_0px_1px_#fffaed2d] rounded-bl-lg rounded-br-lg lg:rounded-tl-lg lg:rounded-br-none">
-                    <h1 class="mb-1 font-medium">Let's get started</h1>
-                    <p class="mb-2 text-[#706f6c] dark:text-[#A1A09A]">Laravel has an incredibly rich ecosystem. <br>We suggest starting with the following.</p>
-                    <ul class="flex flex-col mb-4 lg:mb-6">
-                        <li class="flex items-center gap-4 py-2 relative before:border-l before:border-[#e3e3e0] dark:before:border-[#3E3E3A] before:top-1/2 before:bottom-0 before:left-[0.4rem] before:absolute">
-                            <span class="relative py-1 bg-white dark:bg-[#161615]">
-                                <span class="flex items-center justify-center rounded-full bg-[#FDFDFC] dark:bg-[#161615] shadow-[0px_0px_1px_0px_rgba(0,0,0,0.03),0px_1px_2px_0px_rgba(0,0,0,0.06)] w-3.5 h-3.5 border dark:border-[#3E3E3A] border-[#e3e3e0]">
-                                    <span class="rounded-full bg-[#dbdbd7] dark:bg-[#3E3E3A] w-1.5 h-1.5"></span>
-                                </span>
-                            </span>
-                            <span>
-                                Read the
-                                <a href="https://laravel.com/docs" target="_blank" class="inline-flex items-center space-x-1 font-medium underline underline-offset-4 text-[#f53003] dark:text-[#FF4433] ml-1">
-                                    <span>Documentation</span>
-                                    <svg
-                                        width="10"
-                                        height="11"
-                                        viewBox="0 0 10 11"
-                                        fill="none"
-                                        xmlns="http://www.w3.org/2000/svg"
-                                        class="w-2.5 h-2.5"
-                                    >
-                                        <path
-                                            d="M7.70833 6.95834V2.79167H3.54167M2.5 8L7.5 3.00001"
-                                            stroke="currentColor"
-                                            stroke-linecap="square"
-                                        />
-                                    </svg>
-                                </a>
-                            </span>
-                        </li>
-                        <li class="flex items-center gap-4 py-2 relative before:border-l before:border-[#e3e3e0] dark:before:border-[#3E3E3A] before:bottom-1/2 before:top-0 before:left-[0.4rem] before:absolute">
-                            <span class="relative py-1 bg-white dark:bg-[#161615]">
-                                <span class="flex items-center justify-center rounded-full bg-[#FDFDFC] dark:bg-[#161615] shadow-[0px_0px_1px_0px_rgba(0,0,0,0.03),0px_1px_2px_0px_rgba(0,0,0,0.06)] w-3.5 h-3.5 border dark:border-[#3E3E3A] border-[#e3e3e0]">
-                                    <span class="rounded-full bg-[#dbdbd7] dark:bg-[#3E3E3A] w-1.5 h-1.5"></span>
-                                </span>
-                            </span>
-                            <span>
-                                Watch video tutorials at
-                                <a href="https://laracasts.com" target="_blank" class="inline-flex items-center space-x-1 font-medium underline underline-offset-4 text-[#f53003] dark:text-[#FF4433] ml-1">
-                                    <span>Laracasts</span>
-                                    <svg
-                                        width="10"
-                                        height="11"
-                                        viewBox="0 0 10 11"
-                                        fill="none"
-                                        xmlns="http://www.w3.org/2000/svg"
-                                        class="w-2.5 h-2.5"
-                                    >
-                                        <path
-                                            d="M7.70833 6.95834V2.79167H3.54167M2.5 8L7.5 3.00001"
-                                            stroke="currentColor"
-                                            stroke-linecap="square"
-                                        />
-                                    </svg>
-                                </a>
-                            </span>
-                        </li>
-                    </ul>
-                    <ul class="flex gap-3 text-sm leading-normal">
-                        <li>
-                            <a href="https://cloud.laravel.com" target="_blank" class="inline-block dark:bg-[#eeeeec] dark:border-[#eeeeec] dark:text-[#1C1C1A] dark:hover:bg-white dark:hover:border-white hover:bg-black hover:border-black px-5 py-1.5 bg-[#1b1b18] rounded-sm border border-black text-white text-sm leading-normal">
-                                Deploy now
-                            </a>
-                        </li>
-                    </ul>
-                </div>
-                <div class="bg-[#fff2f2] dark:bg-[#1D0002] relative lg:-ml-px -mb-px lg:mb-0 rounded-t-lg lg:rounded-t-none lg:rounded-r-lg aspect-[335/376] lg:aspect-auto w-full lg:w-[438px] shrink-0 overflow-hidden">
-                    {{-- Laravel Logo --}}
-                    <svg class="w-full text-[#F53003] dark:text-[#F61500] transition-all translate-y-0 opacity-100 max-w-none duration-750 starting:opacity-0 starting:translate-y-6" viewBox="0 0 438 104" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <path d="M17.2036 -3H0V102.197H49.5189V86.7187H17.2036V-3Z" fill="currentColor" />
-                        <path d="M110.256 41.6337C108.061 38.1275 104.945 35.3731 100.905 33.3681C96.8667 31.3647 92.8016 30.3618 88.7131 30.3618C83.4247 30.3618 78.5885 31.3389 74.201 33.2923C69.8111 35.2456 66.0474 37.928 62.9059 41.3333C59.7643 44.7401 57.3198 48.6726 55.5754 53.1293C53.8287 57.589 52.9572 62.274 52.9572 67.1813C52.9572 72.1925 53.8287 76.8995 55.5754 81.3069C57.3191 85.7173 59.7636 89.6241 62.9059 93.0293C66.0474 96.4361 69.8119 99.1155 74.201 101.069C78.5885 103.022 83.4247 103.999 88.7131 103.999C92.8016 103.999 96.8667 102.997 100.905 100.994C104.945 98.9911 108.061 96.2359 110.256 92.7282V102.195H126.563V32.1642H110.256V41.6337ZM108.76 75.7472C107.762 78.4531 106.366 80.8078 104.572 82.8112C102.776 84.8161 100.606 86.4183 98.0637 87.6206C95.5202 88.823 92.7004 89.4238 89.6103 89.4238C86.5178 89.4238 83.7252 88.823 81.2324 87.6206C78.7388 86.4183 76.5949 84.8161 74.7998 82.8112C73.004 80.8078 71.6319 78.4531 70.6856 75.7472C69.7356 73.0421 69.2644 70.1868 69.2644 67.1821C69.2644 64.1758 69.7356 61.3205 70.6856 58.6154C71.6319 55.9102 73.004 53.5571 74.7998 51.5522C76.5949 49.5495 78.738 47.9451 81.2324 46.7427C83.7252 45.5404 86.5178 44.9396 89.6103 44.9396C92.7012 44.9396 95.5202 45.5404 98.0637 46.7427C100.606 47.9451 102.776 49.5487 104.572 51.5522C106.367 53.5571 107.762 55.9102 108.76 58.6154C109.756 61.3205 110.256 64.1758 110.256 67.1821C110.256 70.1868 109.756 73.0421 108.76 75.7472Z" fill="currentColor" />
-                        <path d="M242.805 41.6337C240.611 38.1275 237.494 35.3731 233.455 33.3681C229.416 31.3647 225.351 30.3618 221.262 30.3618C215.974 30.3618 211.138 31.3389 206.75 33.2923C202.36 35.2456 198.597 37.928 195.455 41.3333C192.314 44.7401 189.869 48.6726 188.125 53.1293C186.378 57.589 185.507 62.274 185.507 67.1813C185.507 72.1925 186.378 76.8995 188.125 81.3069C189.868 85.7173 192.313 89.6241 195.455 93.0293C198.597 96.4361 202.361 99.1155 206.75 101.069C211.138 103.022 215.974 103.999 221.262 103.999C225.351 103.999 229.416 102.997 233.455 100.994C237.494 98.9911 240.611 96.2359 242.805 92.7282V102.195H259.112V32.1642H242.805V41.6337ZM241.31 75.7472C240.312 78.4531 238.916 80.8078 237.122 82.8112C235.326 84.8161 233.156 86.4183 230.614 87.6206C228.07 88.823 225.251 89.4238 222.16 89.4238C219.068 89.4238 216.275 88.823 213.782 87.6206C211.289 86.4183 209.145 84.8161 207.35 82.8112C205.554 80.8078 204.182 78.4531 203.236 75.7472C202.286 73.0421 201.814 70.1868 201.814 67.1821C201.814 64.1758 202.286 61.3205 203.236 58.6154C204.182 55.9102 205.554 53.5571 207.35 51.5522C209.145 49.5495 211.288 47.9451 213.782 46.7427C216.275 45.5404 219.068 44.9396 222.16 44.9396C225.251 44.9396 228.07 45.5404 230.614 46.7427C233.156 47.9451 235.326 49.5487 237.122 51.5522C238.917 53.5571 240.312 55.9102 241.31 58.6154C242.306 61.3205 242.806 64.1758 242.806 67.1821C242.805 70.1868 242.305 73.0421 241.31 75.7472Z" fill="currentColor" />
-                        <path d="M438 -3H421.694V102.197H438V-3Z" fill="currentColor" />
-                        <path d="M139.43 102.197H155.735V48.2834H183.712V32.1665H139.43V102.197Z" fill="currentColor" />
-                        <path d="M324.49 32.1665L303.995 85.794L283.498 32.1665H266.983L293.748 102.197H314.242L341.006 32.1665H324.49Z" fill="currentColor" />
-                        <path d="M376.571 30.3656C356.603 30.3656 340.797 46.8497 340.797 67.1828C340.797 89.6597 356.094 104 378.661 104C391.29 104 399.354 99.1488 409.206 88.5848L398.189 80.0226C398.183 80.031 389.874 90.9895 377.468 90.9895C363.048 90.9895 356.977 79.3111 356.977 73.269H411.075C413.917 50.1328 398.775 30.3656 376.571 30.3656ZM357.02 61.0967C357.145 59.7487 359.023 43.3761 376.442 43.3761C393.861 43.3761 395.978 59.7464 396.099 61.0967H357.02Z" fill="currentColor" />
-                    </svg>
-
-                    {{-- Light Mode 12 SVG --}}
-                    <svg class="w-[448px] max-w-none relative -mt-[4.9rem] -ml-8 lg:ml-0 lg:-mt-[6.6rem] dark:hidden" viewBox="0 0 440 376" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <g class="transition-all delay-300 translate-y-0 opacity-100 duration-750 starting:opacity-0 starting:translate-y-4">
-                            <path d="M188.263 355.73L188.595 355.73C195.441 348.845 205.766 339.761 219.569 328.477C232.93 317.193 242.978 308.205 249.714 301.511C256.34 294.626 260.867 287.358 263.296 279.708C265.725 272.058 264.565 264.121 259.816 255.896C254.516 246.716 247.062 239.352 237.454 233.805C227.957 228.067 217.908 225.198 207.307 225.198C196.927 225.197 190.136 227.97 186.934 233.516C183.621 238.872 184.726 246.331 190.247 255.894L125.647 255.891C116.371 239.825 112.395 225.481 113.72 212.858C115.265 200.235 121.559 190.481 132.602 183.596C143.754 176.52 158.607 172.982 177.159 172.983C196.594 172.984 215.863 176.523 234.968 183.6C253.961 190.486 271.299 200.241 286.98 212.864C302.661 225.488 315.14 239.833 324.416 255.899C333.03 270.817 336.841 283.918 335.847 295.203C335.075 306.487 331.376 316.336 324.75 324.751C318.346 333.167 308.408 343.494 294.936 355.734L377.094 355.737L405.917 405.656L217.087 405.649L188.263 355.73Z" fill="black" />
-                            <path d="M9.11884 226.339L-13.7396 226.338L-42.7286 176.132L43.0733 176.135L175.595 405.649L112.651 405.647L9.11884 226.339Z" fill="black" />
-                            <path d="M188.263 355.73L188.595 355.73C195.441 348.845 205.766 339.761 219.569 328.477C232.93 317.193 242.978 308.205 249.714 301.511C256.34 294.626 260.867 287.358 263.296 279.708C265.725 272.058 264.565 264.121 259.816 255.896C254.516 246.716 247.062 239.352 237.454 233.805C227.957 228.067 217.908 225.198 207.307 225.198C196.927 225.197 190.136 227.97 186.934 233.516C183.621 238.872 184.726 246.331 190.247 255.894L125.647 255.891C116.371 239.825 112.395 225.481 113.72 212.858C115.265 200.235 121.559 190.481 132.602 183.596C143.754 176.52 158.607 172.982 177.159 172.983C196.594 172.984 215.863 176.523 234.968 183.6C253.961 190.486 271.299 200.241 286.98 212.864C302.661 225.488 315.14 239.833 324.416 255.899C333.03 270.817 336.841 283.918 335.847 295.203C335.075 306.487 331.376 316.336 324.75 324.751C318.346 333.167 308.408 343.494 294.936 355.734L377.094 355.737L405.917 405.656L217.087 405.649L188.263 355.73Z" stroke="#1B1B18" stroke-width="1" />
-                            <path d="M9.11884 226.339L-13.7396 226.338L-42.7286 176.132L43.0733 176.135L175.595 405.649L112.651 405.647L9.11884 226.339Z" stroke="#1B1B18" stroke-width="1" />
-                            <path d="M204.592 327.449L204.923 327.449C211.769 320.564 222.094 311.479 235.897 300.196C249.258 288.912 259.306 279.923 266.042 273.23C272.668 266.345 277.195 259.077 279.624 251.427C282.053 243.777 280.893 235.839 276.145 227.615C270.844 218.435 263.39 211.071 253.782 205.524C244.285 199.786 234.236 196.917 223.635 196.916C213.255 196.916 206.464 199.689 203.262 205.235C199.949 210.59 201.054 218.049 206.575 227.612L141.975 227.61C132.699 211.544 128.723 197.2 130.048 184.577C131.593 171.954 137.887 162.2 148.93 155.315C160.083 148.239 174.935 144.701 193.487 144.702C212.922 144.703 232.192 148.242 251.296 155.319C270.289 162.205 287.627 171.96 303.308 184.583C318.989 197.207 331.468 211.552 340.745 227.618C349.358 242.536 353.169 255.637 352.175 266.921C351.403 278.205 347.704 288.055 341.078 296.47C334.674 304.885 324.736 315.213 311.264 327.453L393.422 327.456L422.246 377.375L233.415 377.368L204.592 327.449Z" fill="#F8B803" />
-                            <path d="M25.447 198.058L2.58852 198.057L-26.4005 147.851L59.4015 147.854L191.923 377.368L128.979 377.365L25.447 198.058Z" fill="#F8B803" />
-                            <path d="M204.592 327.449L204.923 327.449C211.769 320.564 222.094 311.479 235.897 300.196C249.258 288.912 259.306 279.923 266.042 273.23C272.668 266.345 277.195 259.077 279.624 251.427C282.053 243.777 280.893 235.839 276.145 227.615C270.844 218.435 263.39 211.071 253.782 205.524C244.285 199.786 234.236 196.917 223.635 196.916C213.255 196.916 206.464 199.689 203.262 205.235C199.949 210.59 201.054 218.049 206.575 227.612L141.975 227.61C132.699 211.544 128.723 197.2 130.048 184.577C131.593 171.954 137.887 162.2 148.93 155.315C160.083 148.239 174.935 144.701 193.487 144.702C212.922 144.703 232.192 148.242 251.296 155.319C270.289 162.205 287.627 171.96 303.308 184.583C318.989 197.207 331.468 211.552 340.745 227.618C349.358 242.536 353.169 255.637 352.175 266.921C351.403 278.205 347.704 288.055 341.078 296.47C334.674 304.885 324.736 315.213 311.264 327.453L393.422 327.456L422.246 377.375L233.415 377.368L204.592 327.449Z" stroke="#1B1B18" stroke-width="1" />
-                            <path d="M25.447 198.058L2.58852 198.057L-26.4005 147.851L59.4015 147.854L191.923 377.368L128.979 377.365L25.447 198.058Z" stroke="#1B1B18" stroke-width="1" />
-                        </g>
-                        <g style="mix-blend-mode: hard-light" class="transition-all delay-300 translate-y-0 opacity-100 duration-750 starting:opacity-0 starting:translate-y-4">
-                            <path d="M217.342 305.363L217.673 305.363C224.519 298.478 234.844 289.393 248.647 278.11C262.008 266.826 272.056 257.837 278.792 251.144C285.418 244.259 289.945 236.991 292.374 229.341C294.803 221.691 293.643 213.753 288.895 205.529C283.594 196.349 276.14 188.985 266.532 183.438C257.035 177.7 246.986 174.831 236.385 174.83C226.005 174.83 219.214 177.603 216.012 183.149C212.699 188.504 213.804 195.963 219.325 205.527L154.725 205.524C145.449 189.458 141.473 175.114 142.798 162.491C144.343 149.868 150.637 140.114 161.68 133.229C172.833 126.153 187.685 122.615 206.237 122.616C225.672 122.617 244.942 126.156 264.046 133.233C283.039 140.119 300.377 149.874 316.058 162.497C331.739 175.121 344.218 189.466 353.495 205.532C362.108 220.45 365.919 233.551 364.925 244.835C364.153 256.12 360.454 265.969 353.828 274.384C347.424 282.799 337.486 293.127 324.014 305.367L406.172 305.37L434.996 355.289L246.165 355.282L217.342 305.363Z" fill="#F0ACB8" />
-                            <path d="M38.197 175.972L15.3385 175.971L-13.6505 125.765L72.1515 125.768L204.673 355.282L141.729 355.279L38.197 175.972Z" fill="#F0ACB8" />
-                            <path d="M217.342 305.363L217.673 305.363C224.519 298.478 234.844 289.393 248.647 278.11C262.008 266.826 272.056 257.837 278.792 251.144C285.418 244.259 289.945 236.991 292.374 229.341C294.803 221.691 293.643 213.753 288.895 205.529C283.594 196.349 276.14 188.985 266.532 183.438C257.035 177.7 246.986 174.831 236.385 174.83C226.005 174.83 219.214 177.603 216.012 183.149C212.699 188.504 213.804 195.963 219.325 205.527L154.725 205.524C145.449 189.458 141.473 175.114 142.798 162.491C144.343 149.868 150.637 140.114 161.68 133.229C172.833 126.153 187.685 122.615 206.237 122.616C225.672 122.617 244.942 126.156 264.046 133.233C283.039 140.119 300.377 149.874 316.058 162.497C331.739 175.121 344.218 189.466 353.495 205.532C362.108 220.45 365.919 233.551 364.925 244.835C364.153 256.12 360.454 265.969 353.828 274.384C347.424 282.799 337.486 293.127 324.014 305.367L406.172 305.37L434.996 355.289L246.165 355.282L217.342 305.363Z" stroke="#1B1B18" stroke-width="1" />
-                            <path d="M38.197 175.972L15.3385 175.971L-13.6505 125.765L72.1515 125.768L204.673 355.282L141.729 355.279L38.197 175.972Z" stroke="#1B1B18" stroke-width="1" />
-                        </g>
-                        <g style="mix-blend-mode: plus-darker" class="transition-all delay-300 translate-y-0 opacity-100 duration-750 starting:opacity-0 starting:translate-y-4">
-                            <path d="M230.951 281.792L231.282 281.793C238.128 274.907 248.453 265.823 262.256 254.539C275.617 243.256 285.666 234.267 292.402 227.573C299.027 220.688 303.554 213.421 305.983 205.771C308.412 198.12 307.253 190.183 302.504 181.959C297.203 172.778 289.749 165.415 280.142 159.868C270.645 154.13 260.596 151.26 249.995 151.26C239.615 151.26 232.823 154.033 229.621 159.579C226.309 164.934 227.413 172.393 232.935 181.956L168.335 181.954C159.058 165.888 155.082 151.543 156.407 138.92C157.953 126.298 164.247 116.544 175.289 109.659C186.442 102.583 201.294 99.045 219.846 99.0457C239.281 99.0464 258.551 102.585 277.655 109.663C296.649 116.549 313.986 126.303 329.667 138.927C345.349 151.551 357.827 165.895 367.104 181.961C375.718 196.88 379.528 209.981 378.535 221.265C377.762 232.549 374.063 242.399 367.438 250.814C361.033 259.229 351.095 269.557 337.624 281.796L419.782 281.8L448.605 331.719L259.774 331.712L230.951 281.792Z" fill="#F3BEC7" />
-                            <path d="M51.8063 152.402L28.9479 152.401L-0.0411453 102.195L85.7608 102.198L218.282 331.711L155.339 331.709L51.8063 152.402Z" fill="#F3BEC7" />
-                            <path d="M230.951 281.792L231.282 281.793C238.128 274.907 248.453 265.823 262.256 254.539C275.617 243.256 285.666 234.267 292.402 227.573C299.027 220.688 303.554 213.421 305.983 205.771C308.412 198.12 307.253 190.183 302.504 181.959C297.203 172.778 289.749 165.415 280.142 159.868C270.645 154.13 260.596 151.26 249.995 151.26C239.615 151.26 232.823 154.033 229.621 159.579C226.309 164.934 227.413 172.393 232.935 181.956L168.335 181.954C159.058 165.888 155.082 151.543 156.407 138.92C157.953 126.298 164.247 116.544 175.289 109.659C186.442 102.583 201.294 99.045 219.846 99.0457C239.281 99.0464 258.551 102.585 277.655 109.663C296.649 116.549 313.986 126.303 329.667 138.927C345.349 151.551 357.827 165.895 367.104 181.961C375.718 196.88 379.528 209.981 378.535 221.265C377.762 232.549 374.063 242.399 367.438 250.814C361.033 259.229 351.095 269.557 337.624 281.796L419.782 281.8L448.605 331.719L259.774 331.712L230.951 281.792Z" stroke="#1B1B18" stroke-width="1" />
-                            <path d="M51.8063 152.402L28.9479 152.401L-0.0411453 102.195L85.7608 102.198L218.282 331.711L155.339 331.709L51.8063 152.402Z" stroke="#1B1B18" stroke-width="1" />
-                        </g>
-                        <g class="transition-all delay-300 translate-y-0 opacity-100 duration-750 starting:opacity-0 starting:translate-y-4">
-                            <path d="M188.467 355.363L188.798 355.363C195.644 348.478 205.969 339.393 219.772 328.11C233.133 316.826 243.181 307.837 249.917 301.144C253.696 297.217 256.792 293.166 259.205 288.991C261.024 285.845 262.455 282.628 263.499 279.341C265.928 271.691 264.768 263.753 260.02 255.529C254.719 246.349 247.265 238.985 237.657 233.438C228.16 227.7 218.111 224.831 207.51 224.83C197.13 224.83 190.339 227.603 187.137 233.149C183.824 238.504 184.929 245.963 190.45 255.527L125.851 255.524C116.574 239.458 112.598 225.114 113.923 212.491C114.615 206.836 116.261 201.756 118.859 197.253C122.061 191.704 126.709 187.03 132.805 183.229C143.958 176.153 158.81 172.615 177.362 172.616C196.797 172.617 216.067 176.156 235.171 183.233C254.164 190.119 271.502 199.874 287.183 212.497C302.864 225.121 315.343 239.466 324.62 255.532C333.233 270.45 337.044 283.551 336.05 294.835C335.46 303.459 333.16 311.245 329.151 318.194C327.915 320.337 326.515 322.4 324.953 324.384C318.549 332.799 308.611 343.127 295.139 355.367L377.297 355.37L406.121 405.289L217.29 405.282L188.467 355.363Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M9.32197 225.972L-13.5365 225.971L-42.5255 175.765L43.2765 175.768L175.798 405.282L112.854 405.279L9.32197 225.972Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M345.247 111.915C329.566 99.2919 312.229 89.5371 293.235 82.6512L235.167 183.228C254.161 190.114 271.498 199.869 287.179 212.492L345.247 111.915Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M382.686 154.964C373.41 138.898 360.931 124.553 345.25 111.93L287.182 212.506C302.863 225.13 315.342 239.475 324.618 255.541L382.686 154.964Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M293.243 82.6472C274.139 75.57 254.869 72.031 235.434 72.0303L177.366 172.607C196.801 172.608 216.071 176.147 235.175 183.224L293.243 82.6472Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M394.118 194.257C395.112 182.973 391.301 169.872 382.688 154.953L324.619 255.53C333.233 270.448 337.044 283.55 336.05 294.834L394.118 194.257Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M235.432 72.0311C216.88 72.0304 202.027 75.5681 190.875 82.6442L132.806 183.221C143.959 176.145 158.812 172.607 177.363 172.608L235.432 72.0311Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M265.59 124.25C276.191 124.251 286.24 127.12 295.737 132.858L237.669 233.435C228.172 227.697 218.123 224.828 207.522 224.827L265.59 124.25Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M295.719 132.859C305.326 138.406 312.78 145.77 318.081 154.95L260.013 255.527C254.712 246.347 247.258 238.983 237.651 233.436L295.719 132.859Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M387.218 217.608C391.227 210.66 393.527 202.874 394.117 194.25L336.049 294.827C335.459 303.451 333.159 311.237 329.15 318.185L387.218 217.608Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M245.211 132.577C248.413 127.03 255.204 124.257 265.584 124.258L207.516 224.835C197.136 224.834 190.345 227.607 187.143 233.154L245.211 132.577Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M318.094 154.945C322.842 163.17 324.002 171.107 321.573 178.757L263.505 279.334C265.934 271.684 264.774 263.746 260.026 255.522L318.094 154.945Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M176.925 96.6737C180.127 91.1249 184.776 86.4503 190.871 82.6499L132.803 183.227C126.708 187.027 122.059 191.702 118.857 197.25L176.925 96.6737Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M387.226 217.606C385.989 219.749 384.59 221.813 383.028 223.797L324.96 324.373C326.522 322.39 327.921 320.326 329.157 318.183L387.226 217.606Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M317.269 188.408C319.087 185.262 320.519 182.045 321.562 178.758L263.494 279.335C262.451 282.622 261.019 285.839 259.201 288.985L317.269 188.408Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M245.208 132.573C241.895 137.928 243 145.387 248.522 154.95L190.454 255.527C184.932 245.964 183.827 238.505 187.14 233.15L245.208 132.573Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M176.93 96.6719C174.331 101.175 172.686 106.255 171.993 111.91L113.925 212.487C114.618 206.831 116.263 201.752 118.862 197.249L176.93 96.6719Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M317.266 188.413C314.853 192.589 311.757 196.64 307.978 200.566L249.91 301.143C253.689 297.216 256.785 293.166 259.198 288.99L317.266 188.413Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M464.198 304.708L435.375 254.789L377.307 355.366L406.13 405.285L464.198 304.708Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M353.209 254.787C366.68 242.548 376.618 232.22 383.023 223.805L324.955 324.382C318.55 332.797 308.612 343.124 295.141 355.364L353.209 254.787Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M435.37 254.787L353.212 254.784L295.144 355.361L377.302 355.364L435.37 254.787Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M183.921 154.947L248.521 154.95L190.453 255.527L125.853 255.524L183.921 154.947Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M171.992 111.914C170.668 124.537 174.643 138.881 183.92 154.947L125.852 255.524C116.575 239.458 112.599 225.114 113.924 212.491L171.992 111.914Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M307.987 200.562C301.251 207.256 291.203 216.244 277.842 227.528L219.774 328.105C233.135 316.821 243.183 307.832 249.919 301.139L307.987 200.562Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M15.5469 75.1797L44.5359 125.386L-13.5321 225.963L-42.5212 175.756L15.5469 75.1797Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M277.836 227.536C264.033 238.82 253.708 247.904 246.862 254.789L188.794 355.366C195.64 348.481 205.965 339.397 219.768 328.113L277.836 227.536Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M275.358 304.706L464.189 304.713L406.12 405.29L217.29 405.283L275.358 304.706Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M44.5279 125.39L67.3864 125.39L9.31834 225.967L-13.5401 225.966L44.5279 125.39Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M101.341 75.1911L233.863 304.705L175.795 405.282L43.2733 175.768L101.341 75.1911ZM15.5431 75.19L-42.525 175.767L43.277 175.77L101.345 75.1932L15.5431 75.19Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M246.866 254.784L246.534 254.784L188.466 355.361L188.798 355.361L246.866 254.784Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M246.539 254.781L275.362 304.701L217.294 405.277L188.471 355.358L246.539 254.781Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M67.3906 125.391L170.923 304.698L112.855 405.275L9.32257 225.967L67.3906 125.391Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                            <path d="M170.921 304.699L233.865 304.701L175.797 405.278L112.853 405.276L170.921 304.699Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="bevel" />
-                        </g>
-                        <g style="mix-blend-mode: hard-light" class="transition-all delay-300 translate-y-0 opacity-100 duration-750 starting:opacity-0 starting:translate-y-4">
-                            <path d="M246.544 254.79L246.875 254.79C253.722 247.905 264.046 238.82 277.849 227.537C291.21 216.253 301.259 207.264 307.995 200.57C314.62 193.685 319.147 186.418 321.577 178.768C324.006 171.117 322.846 163.18 318.097 154.956C312.796 145.775 305.342 138.412 295.735 132.865C286.238 127.127 276.189 124.258 265.588 124.257C255.208 124.257 248.416 127.03 245.214 132.576C241.902 137.931 243.006 145.39 248.528 154.953L183.928 154.951C174.652 138.885 170.676 124.541 172 111.918C173.546 99.2946 179.84 89.5408 190.882 82.6559C202.035 75.5798 216.887 72.0421 235.439 72.0428C254.874 72.0435 274.144 75.5825 293.248 82.6598C312.242 89.5457 329.579 99.3005 345.261 111.924C360.942 124.548 373.421 138.892 382.697 154.958C391.311 169.877 395.121 182.978 394.128 194.262C393.355 205.546 389.656 215.396 383.031 223.811C376.627 232.226 366.688 242.554 353.217 254.794L435.375 254.797L464.198 304.716L275.367 304.709L246.544 254.79Z" fill="#F0ACB8" />
-                            <path d="M246.544 254.79L246.875 254.79C253.722 247.905 264.046 238.82 277.849 227.537C291.21 216.253 301.259 207.264 307.995 200.57C314.62 193.685 319.147 186.418 321.577 178.768C324.006 171.117 322.846 163.18 318.097 154.956C312.796 145.775 305.342 138.412 295.735 132.865C286.238 127.127 276.189 124.258 265.588 124.257C255.208 124.257 248.416 127.03 245.214 132.576C241.902 137.931 243.006 145.39 248.528 154.953L183.928 154.951C174.652 138.885 170.676 124.541 172 111.918C173.546 99.2946 179.84 89.5408 190.882 82.6559C202.035 75.5798 216.887 72.0421 235.439 72.0428C254.874 72.0435 274.144 75.5825 293.248 82.6598C312.242 89.5457 329.579 99.3005 345.261 111.924C360.942 124.548 373.421 138.892 382.697 154.958C391.311 169.877 395.121 182.978 394.128 194.262C393.355 205.546 389.656 215.396 383.031 223.811C376.627 232.226 366.688 242.554 353.217 254.794L435.375 254.797L464.198 304.716L275.367 304.709L246.544 254.79Z" stroke="#1B1B18" stroke-width="1" stroke-linejoin="round" />
-                        </g>
-                        <g style="mix-blend-mode: hard-light" class="transition-all delay-300 translate-y-0 opacity-100 duration-750 starting:opacity-0 starting:translate-y-4">
-                            <path d="M67.41 125.402L44.5515 125.401L15.5625 75.1953L101.364 75.1985L233.886 304.712L170.942 304.71L67.41 125.402Z" fill="#F0ACB8" />
-                            <path d="M67.41 125.402L44.5515 125.401L15.5625 75.1953L101.364 75.1985L233.886 304.712L170.942 304.71L67.41 125.402Z" stroke="#1B1B18" stroke-width="1" />
-                        </g>
-                    </svg>
-
-                    {{-- Dark Mode 12 SVG --}}
-                    <svg class="w-[448px] max-w-none relative -mt-[4.9rem] -ml-8 lg:ml-0 lg:-mt-[6.6rem] hidden dark:block" viewBox="0 0 440 376" fill="none" xmlns="http://www.w3.org/2000/svg">
-                        <g class="transition-all delay-300 translate-y-0 opacity-100 duration-750 starting:opacity-0 starting:translate-y-4">
-                            <path d="M188.263 355.73L188.595 355.73C195.441 348.845 205.766 339.761 219.569 328.477C232.93 317.193 242.978 308.205 249.714 301.511C256.34 294.626 260.867 287.358 263.296 279.708C265.725 272.058 264.565 264.121 259.816 255.896C254.516 246.716 247.062 239.352 237.454 233.805C227.957 228.067 217.908 225.198 207.307 225.198C196.927 225.197 190.136 227.97 186.934 233.516C183.621 238.872 184.726 246.331 190.247 255.894L125.647 255.891C116.371 239.825 112.395 225.481 113.72 212.858C115.265 200.235 121.559 190.481 132.602 183.596C143.754 176.52 158.607 172.982 177.159 172.983C196.594 172.984 215.863 176.523 234.968 183.6C253.961 190.486 271.299 200.241 286.98 212.864C302.661 225.488 315.14 239.833 324.416 255.899C333.03 270.817 336.841 283.918 335.847 295.203C335.075 306.487 331.376 316.336 324.75 324.751C318.346 333.167 308.408 343.494 294.936 355.734L377.094 355.737L405.917 405.656L217.087 405.649L188.263 355.73Z" fill="black"/>
-                            <path d="M9.11884 226.339L-13.7396 226.338L-42.7286 176.132L43.0733 176.135L175.595 405.649L112.651 405.647L9.11884 226.339Z" fill="black"/>
-                            <path d="M188.263 355.73L188.595 355.73C195.441 348.845 205.766 339.761 219.569 328.477C232.93 317.193 242.978 308.205 249.714 301.511C256.34 294.626 260.867 287.358 263.296 279.708C265.725 272.058 264.565 264.121 259.816 255.896C254.516 246.716 247.062 239.352 237.454 233.805C227.957 228.067 217.908 225.198 207.307 225.198C196.927 225.197 190.136 227.97 186.934 233.516C183.621 238.872 184.726 246.331 190.247 255.894L125.647 255.891C116.371 239.825 112.395 225.481 113.72 212.858C115.265 200.235 121.559 190.481 132.602 183.596C143.754 176.52 158.607 172.982 177.159 172.983C196.594 172.984 215.863 176.523 234.968 183.6C253.961 190.486 271.299 200.241 286.98 212.864C302.661 225.488 315.14 239.833 324.416 255.899C333.03 270.817 336.841 283.918 335.847 295.203C335.075 306.487 331.376 316.336 324.75 324.751C318.346 333.167 308.408 343.494 294.936 355.734L377.094 355.737L405.917 405.656L217.087 405.649L188.263 355.73Z" stroke="#FF750F" stroke-width="1"/>
-                            <path d="M9.11884 226.339L-13.7396 226.338L-42.7286 176.132L43.0733 176.135L175.595 405.649L112.651 405.647L9.11884 226.339Z" stroke="#FF750F" stroke-width="1"/>
-                            <path d="M204.592 327.449L204.923 327.449C211.769 320.564 222.094 311.479 235.897 300.196C249.258 288.912 259.306 279.923 266.042 273.23C272.668 266.345 277.195 259.077 279.624 251.427C282.053 243.777 280.893 235.839 276.145 227.615C270.844 218.435 263.39 211.071 253.782 205.524C244.285 199.786 234.236 196.917 223.635 196.916C213.255 196.916 206.464 199.689 203.262 205.235C199.949 210.59 201.054 218.049 206.575 227.612L141.975 227.61C132.699 211.544 128.723 197.2 130.048 184.577C131.593 171.954 137.887 162.2 148.93 155.315C160.083 148.239 174.935 144.701 193.487 144.702C212.922 144.703 232.192 148.242 251.296 155.319C270.289 162.205 287.627 171.96 303.308 184.583C318.989 197.207 331.468 211.552 340.745 227.618C349.358 242.536 353.169 255.637 352.175 266.921C351.403 278.205 347.704 288.055 341.078 296.47C334.674 304.885 324.736 315.213 311.264 327.453L393.422 327.456L422.246 377.375L233.415 377.368L204.592 327.449Z" fill="#391800"/>
-                            <path d="M25.447 198.058L2.58852 198.057L-26.4005 147.851L59.4015 147.854L191.923 377.368L128.979 377.365L25.447 198.058Z" fill="#391800"/>
-                            <path d="M204.592 327.449L204.923 327.449C211.769 320.564 222.094 311.479 235.897 300.196C249.258 288.912 259.306 279.923 266.042 273.23C272.668 266.345 277.195 259.077 279.624 251.427C282.053 243.777 280.893 235.839 276.145 227.615C270.844 218.435 263.39 211.071 253.782 205.524C244.285 199.786 234.236 196.917 223.635 196.916C213.255 196.916 206.464 199.689 203.262 205.235C199.949 210.59 201.054 218.049 206.575 227.612L141.975 227.61C132.699 211.544 128.723 197.2 130.048 184.577C131.593 171.954 137.887 162.2 148.93 155.315C160.083 148.239 174.935 144.701 193.487 144.702C212.922 144.703 232.192 148.242 251.296 155.319C270.289 162.205 287.627 171.96 303.308 184.583C318.989 197.207 331.468 211.552 340.745 227.618C349.358 242.536 353.169 255.637 352.175 266.921C351.403 278.205 347.704 288.055 341.078 296.47C334.674 304.885 324.736 315.213 311.264 327.453L393.422 327.456L422.246 377.375L233.415 377.368L204.592 327.449Z" stroke="#FF750F" stroke-width="1"/>
-                            <path d="M25.447 198.058L2.58852 198.057L-26.4005 147.851L59.4015 147.854L191.923 377.368L128.979 377.365L25.447 198.058Z" stroke="#FF750F" stroke-width="1"/>
-                        </g>
-                        <g class="transition-all delay-300 translate-y-0 opacity-100 duration-750 starting:opacity-0 starting:translate-y-4" style="mix-blend-mode:hard-light">
-                            <path d="M217.342 305.363L217.673 305.363C224.519 298.478 234.844 289.393 248.647 278.11C262.008 266.826 272.056 257.837 278.792 251.144C285.418 244.259 289.945 236.991 292.374 229.341C294.803 221.691 293.643 213.753 288.895 205.529C283.594 196.349 276.14 188.985 266.532 183.438C257.035 177.7 246.986 174.831 236.385 174.83C226.005 174.83 219.214 177.603 216.012 183.149C212.699 188.504 213.804 195.963 219.325 205.527L154.725 205.524C145.449 189.458 141.473 175.114 142.798 162.491C144.343 149.868 150.637 140.114 161.68 133.229C172.833 126.153 187.685 122.615 206.237 122.616C225.672 122.617 244.942 126.156 264.046 133.233C283.039 140.119 300.377 149.874 316.058 162.497C331.739 175.121 344.218 189.466 353.495 205.532C362.108 220.45 365.919 233.551 364.925 244.835C364.153 256.12 360.454 265.969 353.828 274.384C347.424 282.799 337.486 293.127 324.014 305.367L406.172 305.37L434.996 355.289L246.165 355.282L217.342 305.363Z" fill="#733000"/>
-                            <path d="M38.197 175.972L15.3385 175.971L-13.6505 125.765L72.1515 125.768L204.673 355.282L141.729 355.279L38.197 175.972Z" fill="#733000"/>
-                            <path d="M217.342 305.363L217.673 305.363C224.519 298.478 234.844 289.393 248.647 278.11C262.008 266.826 272.056 257.837 278.792 251.144C285.418 244.259 289.945 236.991 292.374 229.341C294.803 221.691 293.643 213.753 288.895 205.529C283.594 196.349 276.14 188.985 266.532 183.438C257.035 177.7 246.986 174.831 236.385 174.83C226.005 174.83 219.214 177.603 216.012 183.149C212.699 188.504 213.804 195.963 219.325 205.527L154.725 205.524C145.449 189.458 141.473 175.114 142.798 162.491C144.343 149.868 150.637 140.114 161.68 133.229C172.833 126.153 187.685 122.615 206.237 122.616C225.672 122.617 244.942 126.156 264.046 133.233C283.039 140.119 300.377 149.874 316.058 162.497C331.739 175.121 344.218 189.466 353.495 205.532C362.108 220.45 365.919 233.551 364.925 244.835C364.153 256.12 360.454 265.969 353.828 274.384C347.424 282.799 337.486 293.127 324.014 305.367L406.172 305.37L434.996 355.289L246.165 355.282L217.342 305.363Z" stroke="#FF750F" stroke-width="1"/>
-                            <path d="M38.197 175.972L15.3385 175.971L-13.6505 125.765L72.1515 125.768L204.673 355.282L141.729 355.279L38.197 175.972Z" stroke="#FF750F" stroke-width="1"/>
-                        </g>
-                        <g class="transition-all delay-300 translate-y-0 opacity-100 duration-750 starting:opacity-0 starting:translate-y-4">
-                            <path d="M217.342 305.363L217.673 305.363C224.519 298.478 234.844 289.393 248.647 278.11C262.008 266.826 272.056 257.837 278.792 251.144C285.418 244.259 289.945 236.991 292.374 229.341C294.803 221.691 293.643 213.753 288.895 205.529C283.594 196.349 276.14 188.985 266.532 183.438C257.035 177.7 246.986 174.831 236.385 174.83C226.005 174.83 219.214 177.603 216.012 183.149C212.699 188.504 213.804 195.963 219.325 205.527L154.726 205.524C145.449 189.458 141.473 175.114 142.798 162.491C144.343 149.868 150.637 140.114 161.68 133.229C172.833 126.153 187.685 122.615 206.237 122.616C225.672 122.617 244.942 126.156 264.046 133.233C283.039 140.119 300.377 149.874 316.058 162.497C331.739 175.121 344.218 189.466 353.495 205.532C362.108 220.45 365.919 233.551 364.925 244.835C364.153 256.12 360.454 265.969 353.828 274.384C347.424 282.799 337.486 293.127 324.014 305.367L406.172 305.37L434.996 355.289L246.165 355.282L217.342 305.363Z" stroke="#FF750F" stroke-width="1"/>
-                            <path d="M38.197 175.972L15.3385 175.971L-13.6505 125.765L72.1515 125.768L204.673 355.282L141.729 355.279L38.197 175.972Z" stroke="#FF750F" stroke-width="1"/>
-                        </g>
-                        <g class="transition-all delay-300 translate-y-0 opacity-100 duration-750 starting:opacity-0 starting:translate-y-4">
-                            <path d="M188.467 355.363L188.798 355.363C195.644 348.478 205.969 339.393 219.772 328.11C233.133 316.826 243.181 307.837 249.917 301.144C253.696 297.217 256.792 293.166 259.205 288.991C261.024 285.845 262.455 282.628 263.499 279.341C265.928 271.691 264.768 263.753 260.02 255.529C254.719 246.349 247.265 238.985 237.657 233.438C228.16 227.7 218.111 224.831 207.51 224.83C197.13 224.83 190.339 227.603 187.137 233.149C183.824 238.504 184.929 245.963 190.45 255.527L125.851 255.524C116.574 239.458 112.598 225.114 113.923 212.491C114.615 206.836 116.261 201.756 118.859 197.253C122.061 191.704 126.709 187.03 132.805 183.229C143.958 176.153 158.81 172.615 177.362 172.616C196.797 172.617 216.067 176.156 235.171 183.233C254.164 190.119 271.502 199.874 287.183 212.497C302.864 225.121 315.343 239.466 324.62 255.532C333.233 270.45 337.044 283.551 336.05 294.835C335.46 303.459 333.16 311.245 329.151 318.194C327.915 320.337 326.515 322.4 324.953 324.384C318.549 332.799 308.611 343.127 295.139 355.367L377.297 355.37L406.121 405.289L217.29 405.282L188.467 355.363Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M9.32197 225.972L-13.5365 225.971L-42.5255 175.765L43.2765 175.768L175.798 405.282L112.854 405.279L9.32197 225.972Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M345.247 111.915C329.566 99.2919 312.229 89.5371 293.235 82.6512L235.167 183.228C254.161 190.114 271.498 199.869 287.179 212.492L345.247 111.915Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M382.686 154.964C373.41 138.898 360.931 124.553 345.25 111.93L287.182 212.506C302.863 225.13 315.342 239.475 324.618 255.541L382.686 154.964Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M293.243 82.6472C274.139 75.57 254.869 72.031 235.434 72.0303L177.366 172.607C196.801 172.608 216.071 176.147 235.175 183.224L293.243 82.6472Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M394.118 194.257C395.112 182.973 391.301 169.872 382.688 154.953L324.619 255.53C333.233 270.448 337.044 283.55 336.05 294.834L394.118 194.257Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M235.432 72.0311C216.88 72.0304 202.027 75.5681 190.875 82.6442L132.806 183.221C143.959 176.145 158.812 172.607 177.363 172.608L235.432 72.0311Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M265.59 124.25C276.191 124.251 286.24 127.12 295.737 132.858L237.669 233.435C228.172 227.697 218.123 224.828 207.522 224.827L265.59 124.25Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M295.719 132.859C305.326 138.406 312.78 145.77 318.081 154.95L260.013 255.527C254.712 246.347 247.258 238.983 237.651 233.436L295.719 132.859Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M387.218 217.608C391.227 210.66 393.527 202.874 394.117 194.25L336.049 294.827C335.459 303.451 333.159 311.237 329.15 318.185L387.218 217.608Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M245.211 132.577C248.413 127.03 255.204 124.257 265.584 124.258L207.516 224.835C197.136 224.834 190.345 227.607 187.143 233.154L245.211 132.577Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M318.094 154.945C322.842 163.17 324.002 171.107 321.573 178.757L263.505 279.334C265.934 271.684 264.774 263.746 260.026 255.522L318.094 154.945Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M176.925 96.6737C180.127 91.1249 184.776 86.4503 190.871 82.6499L132.803 183.227C126.708 187.027 122.059 191.702 118.857 197.25L176.925 96.6737Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M387.226 217.606C385.989 219.749 384.59 221.813 383.028 223.797L324.96 324.373C326.522 322.39 327.921 320.326 329.157 318.183L387.226 217.606Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M317.269 188.408C319.087 185.262 320.519 182.045 321.562 178.758L263.494 279.335C262.451 282.622 261.019 285.839 259.201 288.985L317.269 188.408Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M245.208 132.573C241.895 137.928 243 145.387 248.522 154.95L190.454 255.527C184.932 245.964 183.827 238.505 187.14 233.15L245.208 132.573Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M176.93 96.6719C174.331 101.175 172.686 106.255 171.993 111.91L113.925 212.487C114.618 206.831 116.263 201.752 118.862 197.249L176.93 96.6719Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M317.266 188.413C314.853 192.589 311.757 196.64 307.978 200.566L249.91 301.143C253.689 297.216 256.785 293.166 259.198 288.99L317.266 188.413Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M464.198 304.708L435.375 254.789L377.307 355.366L406.13 405.285L464.198 304.708Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M353.209 254.787C366.68 242.548 376.618 232.22 383.023 223.805L324.955 324.382C318.55 332.797 308.612 343.124 295.141 355.364L353.209 254.787Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M435.37 254.787L353.212 254.784L295.144 355.361L377.302 355.364L435.37 254.787Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M183.921 154.947L248.521 154.95L190.453 255.527L125.853 255.524L183.921 154.947Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M171.992 111.914C170.668 124.537 174.643 138.881 183.92 154.947L125.852 255.524C116.575 239.458 112.599 225.114 113.924 212.491L171.992 111.914Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M307.987 200.562C301.251 207.256 291.203 216.244 277.842 227.528L219.774 328.105C233.135 316.821 243.183 307.832 249.919 301.139L307.987 200.562Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M15.5469 75.1797L44.5359 125.386L-13.5321 225.963L-42.5212 175.756L15.5469 75.1797Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M277.836 227.536C264.033 238.82 253.708 247.904 246.862 254.789L188.794 355.366C195.64 348.481 205.965 339.397 219.768 328.113L277.836 227.536Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M275.358 304.706L464.189 304.713L406.12 405.29L217.29 405.283L275.358 304.706Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M44.5279 125.39L67.3864 125.39L9.31834 225.967L-13.5401 225.966L44.5279 125.39Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M101.341 75.1911L233.863 304.705L175.795 405.282L43.2733 175.768L101.341 75.1911ZM15.5431 75.19L-42.525 175.767L43.277 175.77L101.345 75.1932L15.5431 75.19Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M246.866 254.784L246.534 254.784L188.466 355.361L188.798 355.361L246.866 254.784Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M246.539 254.781L275.362 304.701L217.294 405.277L188.471 355.358L246.539 254.781Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M67.3906 125.391L170.923 304.698L112.855 405.275L9.32257 225.967L67.3906 125.391Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                            <path d="M170.921 304.699L233.865 304.701L175.797 405.278L112.853 405.276L170.921 304.699Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="bevel"/>
-                        </g>
-                        <g class="transition-all delay-300 translate-y-0 opacity-100 duration-750 starting:opacity-0 starting:translate-y-4" style="mix-blend-mode:hard-light">
-                            <path d="M246.544 254.79L246.875 254.79C253.722 247.905 264.046 238.82 277.849 227.537C291.21 216.253 301.259 207.264 307.995 200.57C314.62 193.685 319.147 186.418 321.577 178.768C324.006 171.117 322.846 163.18 318.097 154.956C312.796 145.775 305.342 138.412 295.735 132.865C286.238 127.127 276.189 124.258 265.588 124.257C255.208 124.257 248.416 127.03 245.214 132.576C241.902 137.931 243.006 145.39 248.528 154.953L183.928 154.951C174.652 138.885 170.676 124.541 172 111.918C173.546 99.2946 179.84 89.5408 190.882 82.6559C202.035 75.5798 216.887 72.0421 235.439 72.0428C254.874 72.0435 274.144 75.5825 293.248 82.6598C312.242 89.5457 329.579 99.3005 345.261 111.924C360.942 124.548 373.421 138.892 382.697 154.958C391.311 169.877 395.121 182.978 394.128 194.262C393.355 205.546 389.656 215.396 383.031 223.811C376.627 232.226 366.688 242.554 353.217 254.794L435.375 254.797L464.198 304.716L275.367 304.709L246.544 254.79Z" fill="#4B0600"/>
-                            <path d="M246.544 254.79L246.875 254.79C253.722 247.905 264.046 238.82 277.849 227.537C291.21 216.253 301.259 207.264 307.995 200.57C314.62 193.685 319.147 186.418 321.577 178.768C324.006 171.117 322.846 163.18 318.097 154.956C312.796 145.775 305.342 138.412 295.735 132.865C286.238 127.127 276.189 124.258 265.588 124.257C255.208 124.257 248.416 127.03 245.214 132.576C241.902 137.931 243.006 145.39 248.528 154.953L183.928 154.951C174.652 138.885 170.676 124.541 172 111.918C173.546 99.2946 179.84 89.5408 190.882 82.6559C202.035 75.5798 216.887 72.0421 235.439 72.0428C254.874 72.0435 274.144 75.5825 293.248 82.6598C312.242 89.5457 329.579 99.3005 345.261 111.924C360.942 124.548 373.421 138.892 382.697 154.958C391.311 169.877 395.121 182.978 394.128 194.262C393.355 205.546 389.656 215.396 383.031 223.811C376.627 232.226 366.688 242.554 353.217 254.794L435.375 254.797L464.198 304.716L275.367 304.709L246.544 254.79Z" stroke="#FF750F" stroke-width="1" stroke-linejoin="round"/>
-                        </g>
-                        <g class="transition-all delay-300 translate-y-0 opacity-100 duration-750 starting:opacity-0 starting:translate-y-4" style="mix-blend-mode:hard-light">
-                            <path d="M67.41 125.402L44.5515 125.401L15.5625 75.1953L101.364 75.1985L233.886 304.712L170.942 304.71L67.41 125.402Z" fill="#4B0600"/>
-                            <path d="M67.41 125.402L44.5515 125.401L15.5625 75.1953L101.364 75.1985L233.886 304.712L170.942 304.71L67.41 125.402Z" stroke="#FF750F" stroke-width="1"/>
-                        </g>
-                    </svg>
-                    <div class="absolute inset-0 rounded-t-lg lg:rounded-t-none lg:rounded-r-lg shadow-[inset_0px_0px_0px_1px_rgba(26,26,0,0.16)] dark:shadow-[inset_0px_0px_0px_1px_#fffaed2d]"></div>
-                </div>
-            </main>
+  <body class="bg-[#F9FAFC] pb-10 relative">
+    <header class="fixed container max-w-[1700px] mx-auto w-11/12 top-6 left-1/2 -translate-x-1/2 z-50 bg-white rounded-xl md:rounded-4xl flex flex-col border-1 border-zinc-200">
+      <section class="relative w-full bg-white flex items-center justify-between px-5 md:px-10 py-3 rounded-xl md:rounded-t-4xl">
+        <div class="flex md:hidden">
+          <div onclick="Hamberger('open',this)">
+              <svg class="fill-(--primary-purple)" xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256">
+                  <path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z">
+                  </path>
+              </svg>
+          </div>
+          <div class="fixed w-full -top-6.5 -right-5 sm:-right-8 z-20 transition-all ease-in duration-300 translate-x-200">
+              <div class="absolute z-30 w-[80%] h-[100vh] bg-zinc-100 rounded-lg">
+                  <div class="w-full h-1/12 flex items-center justify-between px-2 pt-3">
+                    <div class="w-3/12 flex items-satrt justify-start">
+                    </div>
+                    <a href="" class="w-5/12 flex flex-col items-center justify-center">
+                        <img class="max-w-29 w-29" src="./assets/img/pinalogo.png" alt=""/>
+                    </a>
+                    <div class="w-3/12 flex items-end justify-end">
+                    </div>
+                  </div>
+                  <div class="w-full h-7/12 p-2 overflow-y-auto py-5">
+                      <ul class="w-full flex flex-col gap-5">
+                          <li class="w-full bg-(--primary-purple)/40 rounded-lg">
+                              <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                      <svg class="size-6 fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                                          <path d="M298.6 4c-6-5.3-15.1-5.3-21.2 0L5.4 244c-6.6 5.8-7.3 16-1.4 22.6s16 7.3 22.6 1.4L64 235V432c0 44.2 35.8 80 80 80H432c44.2 0 80-35.8 80-80V235l37.4 33c6.6 5.8 16.7 5.2 22.6-1.4s5.2-16.7-1.4-22.6L298.6 4zM96 432V206.7L288 37.3 480 206.7V432c0 26.5-21.5 48-48 48H368V320c0-17.7-14.3-32-32-32H240c-17.7 0-32 14.3-32 32V480H144c-26.5 0-48-21.5-48-48zm144 48V320h96V480H240z"/>
+                                      </svg>
+                                      <span class="text-sm text-white">خانه</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-white" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                          <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
+                              <a href="a" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                     <svg class="size-5 fill-w(--primary-purple)group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                                         <path d="M156 32C100.6 32 48.8 46.6 27.1 53.6C10.3 59 0 74.5 0 91.1V403.5c0 26.1 24 44.2 48 40.2c19.8-3.3 54.8-7.7 100-7.7c54 0 97.5 25.5 112.5 35.6c7.5 5 16.8 8.4 27 8.4c11.5 0 21.6-4.2 29.3-9.9C330.2 460.3 369.1 436 428 436c47.7 0 80.5 4 99 7.2c23.9 4.1 49-13.8 49-40.6V91.1c0-16.5-10.3-32.1-27.1-37.5C527.2 46.6 475.4 32 420 32c-36.8 0-71.8 6.4-97.4 12.7c-12.8 3.2-23.5 6.3-30.9 8.7c-1.3 .4-2.6 .8-3.7 1.2c-1.1-.4-2.4-.8-3.7-1.2c-7.5-2.4-18.1-5.5-30.9-8.7C227.8 38.4 192.8 32 156 32zM264 97.3V417.9C238 404.2 196.8 388 148 388c-42.9 0-77.4 3.7-100 7.1V97.3C70.3 90.6 112.4 80 156 80c31.6 0 62.6 5.6 85.9 11.3c8.6 2.1 16.1 4.2 22.1 6zm48 319.2V97.3c6-1.8 13.5-3.9 22.1-6C357.4 85.6 388.4 80 420 80c43.6 0 85.7 10.6 108 17.3V394.7c-21.7-3.3-54.9-6.7-100-6.7c-51.4 0-90.8 15-116 28.6z"/>
+                                     </svg>
+                                     <span class="text-sm text-(--primary-purple)">خدمات</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                          <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
+                              <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                      <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                                          <path d="M298.6 4c-6-5.3-15.1-5.3-21.2 0L5.4 244c-6.6 5.8-7.3 16-1.4 22.6s16 7.3 22.6 1.4L64 235V432c0 44.2 35.8 80 80 80H432c44.2 0 80-35.8 80-80V235l37.4 33c6.6 5.8 16.7 5.2 22.6-1.4s5.2-16.7-1.4-22.6L298.6 4zM96 432V206.7L288 37.3 480 206.7V432c0 26.5-21.5 48-48 48H368V320c0-17.7-14.3-32-32-32H240c-17.7 0-32 14.3-32 32V480H144c-26.5 0-48-21.5-48-48zm144 48V320h96V480H240z"/>
+                                      </svg>
+                                      <span class="text-sm text-(--primary-purple)">نمونه‌کار</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                          <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
+                              <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                      <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                                          <path d="M298.6 4c-6-5.3-15.1-5.3-21.2 0L5.4 244c-6.6 5.8-7.3 16-1.4 22.6s16 7.3 22.6 1.4L64 235V432c0 44.2 35.8 80 80 80H432c44.2 0 80-35.8 80-80V235l37.4 33c6.6 5.8 16.7 5.2 22.6-1.4s5.2-16.7-1.4-22.6L298.6 4zM96 432V206.7L288 37.3 480 206.7V432c0 26.5-21.5 48-48 48H368V320c0-17.7-14.3-32-32-32H240c-17.7 0-32 14.3-32 32V480H144c-26.5 0-48-21.5-48-48zm144 48V320h96V480H240z"/>
+                                      </svg>
+                                      <span class="text-sm text-(--primary-purple)">طراحی سایت</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                          <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
+                              <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                      <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                          <path d="M365.1 32c-17.6 0-33.9 9-43.2 23.9l-45 72.1H288h80c26.5 0 48-21.5 48-48s-21.5-48-48-48h-2.9zm-130 96l-45-72.1C180.8 41 164.5 32 146.9 32H144c-26.5 0-48 21.5-48 48s21.5 48 48 48h80 11.1zM256 101l38.8-62c15.2-24.2 41.7-39 70.3-39H368c44.2 0 80 35.8 80 80c0 18-6 34.6-16 48h32c26.5 0 48 21.5 48 48v64c0 20.9-13.4 38.7-32 45.3V288 448c0 35.3-28.7 64-64 64H96c-35.3 0-64-28.7-64-64V288v-2.7C13.4 278.7 0 260.9 0 240V176c0-26.5 21.5-48 48-48H80C70 114.6 64 98 64 80C64 35.8 99.8 0 144 0h2.9c28.6 0 55.2 14.7 70.3 39L256 101zM144 160H48c-8.8 0-16 7.2-16 16v64c0 8.8 7.2 16 16 16H64 240V160H224 144zm128 0v96H448h16c8.8 0 16-7.2 16-16V176c0-8.8-7.2-16-16-16H368 288 272zM240 288H64V448c0 17.7 14.3 32 32 32H240V288zm32 192H416c17.7 0 32-14.3 32-32V288H272V480z"/>
+                                      </svg>
+                                      <span class="text-sm text-(--primary-purple)">درباره ما</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                          <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
+                              <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                      <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                          <path d="M160 96v32H288V96c0-35.3-28.7-64-64-64s-64 28.7-64 64zm-32 64H48c-8.8 0-16 7.2-16 16V416c0 35.3 28.7 64 64 64H352c35.3 0 64-28.7 64-64V176c0-8.8-7.2-16-16-16H320v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160H160v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160zm0-32V96c0-53 43-96 96-96s96 43 96 96v32h80c26.5 0 48 21.5 48 48V416c0 53-43 96-96 96H96c-53 0-96-43-96-96V176c0-26.5 21.5-48 48-48h80z"></path>
+                                      </svg>
+                                      <span class="text-sm text-(--primary-purple)">تماس با ما</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                          <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
+                              <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                      <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                          <path d="M160 96v32H288V96c0-35.3-28.7-64-64-64s-64 28.7-64 64zm-32 64H48c-8.8 0-16 7.2-16 16V416c0 35.3 28.7 64 64 64H352c35.3 0 64-28.7 64-64V176c0-8.8-7.2-16-16-16H320v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160H160v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160zm0-32V96c0-53 43-96 96-96s96 43 96 96v32h80c26.5 0 48 21.5 48 48V416c0 53-43 96-96 96H96c-53 0-96-43-96-96V176c0-26.5 21.5-48 48-48h80z"></path>
+                                      </svg>
+                                      <span class="text-sm text-(--primary-purple)">ادرس ما</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                      </ul>
+                  </div>
+                  <div class="w-full h-3/12 p-2">
+                      <div class="w-full h-15 rounded-lg bg-(--primary-purple) flex items-center justify-center text-white gap-3 mb-5">
+                          <span class="text-lg">شروع یک پروژه</span>
+                      </div>
+                      <div class="flex flex-row items-center justify-around text-white text-[8px] sm:text-sm">
+                          <div class="w-15 sm:w-22 h-15 sm:h-22 bg-(--border-color) rounded-full flex flex-col items-center justify-center">
+                              <svg class="size-8" xmlns="http://www.w3.org/2000/svg" fill="#6D58E2" stroke="#6D58E2" viewBox="0 0 448 512">
+                                <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path>
+                              </svg>
+                          </div>
+                          <div class="w-15 sm:w-22 h-15 sm:h-22 bg-(--border-color) rounded-full flex flex-col items-center justify-center">
+                              <svg class="size-8" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#6D58E2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                              </svg>
+                          </div>
+                          <div class="w-15 sm:w-22 h-15 sm:h-22 bg-(--border-color) rounded-full flex flex-col items-center justify-center">
+                              <svg class="size-8" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#6D58E2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="send" aria-hidden="true">
+                                <path path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path>
+                                <path d="m21.854 2.147-10.94 10.939"></path>
+                              </svg>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+              <div id="closs_Hamberger" onclick="Hamberger('close',this)" class="w-[115%] h-[100vh] bg-black/10 z-20 flex justify-end">
+                  <span class="m-5">
+                      <svg class="size-6 fill-(--primary-purple)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                          <path d="M345 137c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-119 119L73 103c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l119 119L39 375c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l119-119L311 409c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-119-119L345 137z"/>
+                      </svg>
+                  </span>
+              </div>
+          </div>
         </div>
+        <div class="hidden md:flex items-center justify-center gap-5">
+          <div class="flex items-center justify-center gap-3">
+            <span class="">
+              <svg
+                class="size-5"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 512 512"
+              >
+                <path
+                  d="M375.8 275.2c-16.4-7-35.4-2.4-46.7 11.4l-33.2 40.6c-46-26.7-84.4-65.1-111.1-111.1L225.3 183c13.8-11.3 18.5-30.3 11.4-46.7l-48-112C181.2 6.7 162.3-3.1 143.6 .9l-112 24C13.2 28.8 0 45.1 0 64v0C0 300.7 183.5 494.5 416 510.9c4.5 .3 9.1 .6 13.7 .8c0 0 0 0 0 0c0 0 0 0 .1 0c6.1 .2 12.1 .4 18.3 .4l0 0c18.9 0 35.2-13.2 39.1-31.6l24-112c4-18.7-5.8-37.6-23.4-45.1l-112-48zM447.7 480C218.1 479.8 32 293.7 32 64v0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0c0-3.8 2.6-7 6.3-7.8l112-24c3.7-.8 7.5 1.2 9 4.7l48 112c1.4 3.3 .5 7.1-2.3 9.3l-40.6 33.2c-12.1 9.9-15.3 27.2-7.4 40.8c29.5 50.9 71.9 93.3 122.7 122.7c13.6 7.9 30.9 4.7 40.8-7.4l33.2-40.6c2.3-2.8 6.1-3.7 9.3-2.3l112 48c3.5 1.5 5.5 5.3 4.7 9l-24 112c-.8 3.7-4.1 6.3-7.8 6.3c-.1 0-.2 0-.3 0z"
+                />
+              </svg>
+            </span>
+            <span class=""> 09123456789 </span>
+          </div>
+          <span class="w-[3px] h-5 bg-zinc-200"></span>
+          <div class="flex items-center justify-center gap-3 cursor-default">
+            <span class="">
+              <svg
+                class="size-5"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 512 512"
+              >
+                <path
+                  d="M256 0c-8.8 0-16 7.2-16 16v96c0 8.8 7.2 16 16 16s16-7.2 16-16V32.6C388.2 40.8 480 137.7 480 256c0 123.7-100.3 224-224 224S32 379.7 32 256c0-61.9 25.1-117.8 65.6-158.4c6.2-6.2 6.2-16.4 0-22.6s-16.4-6.2-22.6 0C28.7 121.3 0 185.3 0 256C0 397.4 114.6 512 256 512s256-114.6 256-256S397.4 0 256 0zM171.3 148.7c-6.2-6.2-16.4-6.2-22.6 0s-6.2 16.4 0 22.6l96 96c6.2 6.2 16.4 6.2 22.6 0s6.2-16.4 0-22.6l-96-96z"
+                />
+              </svg>
+            </span>
+            <span class="text-[]">
+              پاسگویی: <span class="text-gray-400">24</span> ساعته
+            </span>
+          </div>
+        </div>
+        <div class="md:absolute md:left-1/2 md:-translate-x-1/2 md:top-11 lg:top-10">
+          <img
+            class="max-w-32 w-32 lg:w-45 lg:max-w-45 md:left-1/2 md:-translate-x-1/2 md:-top-3 md:absolute"
+            src="./assets/img/pinalogo.png"
+            alt=""
+          />
+          <svg
+            class="w-full h-10 lg:h-17 hidden md:flex"
+            viewBox="0 0 1440 236"
+            preserveAspectRatio="none"
+            xmlns="http://www.w3.org/2000/svg"
+          >
+            <path
+              d="   M 0 30   H 250   C 350 30, 380 230, 570 230   H 870   C 1060 230, 1090 30, 1190 30   H 1440 "
+              fill="white"
+              stroke="#6D58E2"
+              stroke-width="7"
+              stroke-linecap="round"
+              filter="url(#wave-shadow)"
+            />
+          </svg>
+        </div>
+        <div class="">
+          <div class="flex items-center justify-center cursor-pointer">
+            <span class="hidden md:flex"> حساب کاربری </span>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="20"
+              height="20"
+              viewBox="0 0 448 512"
+            >
+              <path
+                d="M304 128a80 80 0 1 0 -160 0 80 80 0 1 0 160 0zM96 128a128 128 0 1 1 256 0A128 128 0 1 1 96 128zM49.3 464H398.7c-8.9-63.3-63.3-112-129-112H178.3c-65.7 0-120.1 48.7-129 112zM0 482.3C0 383.8 79.8 304 178.3 304h91.4C368.2 304 448 383.8 448 482.3c0 16.4-13.3 29.7-29.7 29.7H29.7C13.3 512 0 498.7 0 482.3z"
+                fill="black"
+              ></path>
+            </svg>
+          </div>
+        </div>
+      </section>
+      <section class="hidden md:flex items-center justify-between">
+        <div
+          class="w-[37%] lg:w-[34%] xl:w-[39%] h-[1.5px] lg:h-[2px] bg-gradient-to-r from-(--primary-purple) to-zinc-100"
+        ></div>
+        <div
+          class="w-[37%] lg:w-[34%] xl:w-[39%] h-[1.5px] lg:h-[2px] bg-gradient-to-r from-zinc-100 to-(--primary-purple)"
+        ></div>
+      </section>
+      <section class="w-full py-3 bg-gradient-to-r from-white via-[#f2f0fc] to-white hidden md:flex items-center justify-between px-10 rounded-b-4xl">
+        <ul class="flex items-center justify-between w-[40%]">
+          <li
+            class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
+          >
+            <a href="">خانه</a>
+          </li>
+          <li
+            class="labal_1 relative text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0 group"
+          >
+            <a href="" class="flex items-center justify-center gap-2">
+              خدمات
+              <span>
+                <svg
+                  class="transition-all duration-300 fill-zinc-600 group-hover:fill-(--primary-purple) group-hover:rotate-180 group-hover:fill-(--color-primary-500)"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="12"
+                  height="12"
+                  fill="#000000"
+                  viewBox="0 0 256 256"
+                >
+                  <path
+                    d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"
+                  ></path>
+                </svg>
+              </span>
+            </a>
+            <div class="labal_1-1 absolute w-50 max-h-0 bg-zinc-100 border-1 border-zinc-200 rounded-xl top-10 -left-22 invisible transition-all ease-in-out duration-500 overflow-hidden shadow-xl">
+              <ul class="p-2">
+                <li class="bg-gradient-to-l hover:from-zinc-300 text-zinc-700 hover:text-(--primary-purple) text-sm opacity-75 py-2 px-1 hover:opacity-100 transition-all ease-in-out duration-200 rounded-lg"><a href=""> طراحی سات </a></li>
+                <li class="bg-gradient-to-l hover:from-zinc-300 text-zinc-700 hover:text-(--primary-purple) text-sm opacity-75 py-2 px-1 hover:opacity-100 transition-all ease-in-out duration-200 rounded-lg"><a href=""> طراحی سات </a></li>
+                <li class="bg-gradient-to-l hover:from-zinc-300 text-zinc-700 hover:text-(--primary-purple) text-sm opacity-75 py-2 px-1 hover:opacity-100 transition-all ease-in-out duration-200 rounded-lg"><a href=""> طراحی سات </a></li>
+                <li class="bg-gradient-to-l hover:from-zinc-300 text-zinc-700 hover:text-(--primary-purple) text-sm opacity-75 py-2 px-1 hover:opacity-100 transition-all ease-in-out duration-200 rounded-lg"><a href=""> طراحی سات </a></li>
+                <li class="bg-gradient-to-l hover:from-zinc-300 text-zinc-700 hover:text-(--primary-purple) text-sm opacity-75 py-2 px-1 hover:opacity-100 transition-all ease-in-out duration-200 rounded-lg"><a href=""> طراحی سات </a></li>
+                <li class="bg-gradient-to-l hover:from-zinc-300 text-zinc-700 hover:text-(--primary-purple) text-sm opacity-75 py-2 px-1 hover:opacity-100 transition-all ease-in-out duration-200 rounded-lg"><a href=""> طراحی سات </a></li>
+              </ul>
+            </div>
+          </li>
+          <li
+            class="labal_2 relative text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0 group"
+          >
+            <a href="" class="flex items-center justify-center gap-2">
+              نمونه‌کار ها
+              <span>
+                <svg
+                  class="transition-all duration-300 fill-zinc-600 group-hover:fill-(--primary-purple) group-hover:rotate-180 group-hover:fill-(--color-primary-500)"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="12"
+                  height="12"
+                  fill="#000000"
+                  viewBox="0 0 256 256"
+                >
+                  <path
+                    d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"
+                  ></path>
+                </svg>
+              </span>
+            </a>
+            <div class="labal_1-2 absolute w-50 max-h-0 bg-zinc-100 border-1 border-zinc-200 rounded-xl top-10 -left-22 invisible transition-all ease-in-out duration-500 overflow-hidden shadow-xl">
+              <ul class="p-2">
+                <li class="bg-gradient-to-l hover:from-zinc-300 text-zinc-700 hover:text-(--primary-purple) text-sm opacity-75 py-2 px-1 hover:opacity-100 transition-all ease-in-out duration-200 rounded-lg"><a href=""> طراحی سات </a></li>
+                <li class="bg-gradient-to-l hover:from-zinc-300 text-zinc-700 hover:text-(--primary-purple) text-sm opacity-75 py-2 px-1 hover:opacity-100 transition-all ease-in-out duration-200 rounded-lg"><a href=""> طراحی سات </a></li>
+                <li class="bg-gradient-to-l hover:from-zinc-300 text-zinc-700 hover:text-(--primary-purple) text-sm opacity-75 py-2 px-1 hover:opacity-100 transition-all ease-in-out duration-200 rounded-lg"><a href=""> طراحی سات </a></li>
+                <li class="bg-gradient-to-l hover:from-zinc-300 text-zinc-700 hover:text-(--primary-purple) text-sm opacity-75 py-2 px-1 hover:opacity-100 transition-all ease-in-out duration-200 rounded-lg"><a href=""> طراحی سات </a></li>
+                <li class="bg-gradient-to-l hover:from-zinc-300 text-zinc-700 hover:text-(--primary-purple) text-sm opacity-75 py-2 px-1 hover:opacity-100 transition-all ease-in-out duration-200 rounded-lg"><a href=""> طراحی سات </a></li>
+                <li class="bg-gradient-to-l hover:from-zinc-300 text-zinc-700 hover:text-(--primary-purple) text-sm opacity-75 py-2 px-1 hover:opacity-100 transition-all ease-in-out duration-200 rounded-lg"><a href=""> طراحی سات </a></li>
+              </ul>
+            </div>
+          </li>
+          <li
+            class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
+          >
+            <a href="">طراحی سایت</a>
+          </li>
+        </ul>
+        <ul class="flex items-center justify-between w-[40%]">
+          <li
+            class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
+          >
+            <a href="">وبلاگ</a>
+          </li>
+          <li
+            class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
+          >
+            <a href="">درباره ما</a>
+          </li>
+          <li
+            class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
+          >
+            <a href="">تماس با ما</a>
+          </li>
+          <li
+            class="bg-(--primary-purple) text-lg text-white hover:bg-white hover:text-(--primary-purple) border-1 border-(--primary-purple) rounded-full text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
+          >
+            <a href="">مشاوره رایگان</a>
+          </li>
+        </ul>
+      </section>
+    </header>
+    <main class="">
+      <!-- ورود ثبت نام -->
+      <section
+        class="fixed mx-auto inset-0 z-50 bg-[rgba(27,22,64,0.9)] backdrop-blur-[10px] hidden"
+      >
+        <div
+          class="w-[30%] absolute top-13 right-110 flex flex-col items-center justify-center bg-[#ffffff] shadow-[0_4px_6px_rgba(0,0,0,0.5)] rounded-[15px] py-[30px] px-[30px]"
+        >
+          <div class="flex flex-col text-center mb-[10px]">
+            <div class="text-[#053262] text-[24px] font-bold">
+              ایجاد حساب کاربری
+            </div>
+            <!-- <p class="text-[#053262] text-[12px] pt-3">لطفااطلاعات خود را وارد کنید.</p> -->
+          </div>
+          <div class="w-[100%]">
+            <form action="" method="POST">
+              <div class="mb-[18px] flex flex-col gap-3">
+                <label class="text-[#212529] text-[18px]" for="">نام:</label>
+                <input
+                  class="block w-[100%] border py-[10px] px-[18px] rounded-[5px] text-[#212529] bg-[#fff] focus:border-[#38b6ff] focus:outline-none"
+                  id="name"
+                  name="name"
+                  type="text"
+                  placeholder="مثال:تامای "
+                  required
+                />
+              </div>
 
-        @if (Route::has('login'))
-            <div class="h-14.5 hidden lg:block"></div>
-        @endif
-    </body>
+              <div class="mb-[18px] flex flex-col gap-3">
+                <label class="text-[#212529] text-[18px]" for=""
+                  >نام خانوادگی:</label
+                >
+                <input
+                  class="block w-[100%] border py-[10px] px-[18px] rounded-[5px] text-[#212529] bg-[#fff] focus:border-[#38b6ff] focus:outline-none"
+                  id="name"
+                  name="name"
+                  type="text"
+                  placeholder="مثال:علی اصغری "
+                  required
+                />
+              </div>
+
+              <div class="mb-[18px] flex flex-col gap-3">
+                <label class="text-[#212529] text-[18px]" for=""
+                  >شماره موبایل</label
+                >
+                <input
+                  class="block w-[100%] border py-[10px] px-[18px] rounded-[5px] text-[#212529] bg-[#fff] focus:border-[#38b6ff] focus:outline-none"
+                  id="phone_number"
+                  name="phone_number"
+                  type="text"
+                  placeholder=""
+                  required
+                />
+              </div>
+
+              <button
+                class="w-[100%] bg-[#11113C] px-5 py-3 font-bold transition-all duration-300 hover:-translate-y-1 hover:shadow-xl rounded-[5px] text-[#ffffff] z-[1] gap-2 flex justify-center items-center"
+              >
+                ایجاد حساب
+              </button>
+
+              <div class="mt-[10px]">
+                <p class="text-center">
+                  قبلا ثبت نام کرده اید؟
+                  <a class="text-[#38b6ff]" href="{{route('login')}}"> ورود </a>
+                </p>
+              </div>
+            </form>
+          </div>
+        </div>
+      </section>
+      <!-- اسلایدر -->
+      <section
+        class="container max-w-[1700px] mx-auto w-11/12 flex justify-center bg-[#F9FAFC] py-8 mt-40"
+      >
+        <div
+          class="w-[100%] flex flex-row max-lg:flex-col max-lg:flex-col-reverse gap-10"
+        >
+          <div
+            class="w-[40%] max-lg:w-full flex flex-col items-center gap-5 pt-3"
+          >
+            <h1 class="text-5xl flex flex-col font-bold leading-18">
+              ما کسب‌و‌کارها را
+              <span>
+                <span class="text-[#6200EA]">هوشمندانه رشد</span>
+                می‌دهیم
+              </span>
+            </h1>
+            <p class="text-[#757f95] leading-[35px]">
+              پیناوب همراه شماست تا با طراحی حرفه‌ای ، استراتژی دقیق و اجرای
+              هدفمند فروشی و درآمد کسب‌وکارتان را به سطحی بالاتر برسانید.
+            </p>
+
+            <div class="w-full flex flex-row items-center mt-[30px] gap-2 sm:gap-5">
+              <a
+                class="w-6/12 bg-[#11113C] text-xs sm:text-base font-bold py-2 px-2 sm:px-6 rounded-[25px] text-[#ffffff] flex items-center gap-2 line-clamp-1"
+                href=""
+              >
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="16"
+                  height="16"
+                  viewBox="0 0 512 512"
+                >
+                  <path
+                    d="M256 80C149.9 80 62.4 159.4 49.6 262c9.4-3.8 19.6-6 30.4-6c26.5 0 48 21.5 48 48V432c0 26.5-21.5 48-48 48c-44.2 0-80-35.8-80-80V384 336 288C0 146.6 114.6 32 256 32s256 114.6 256 256v48 48 16c0 44.2-35.8 80-80 80c-26.5 0-48-21.5-48-48V304c0-26.5 21.5-48 48-48c10.8 0 21 2.1 30.4 6C449.6 159.4 362.1 80 256 80z"
+                    fill="#ffffff"
+                  ></path>
+                </svg>
+                مشاوره رایگان بگیرید
+              </a>
+
+              <a
+                class="w-6/12 bg-[#ffffff] text-sm sm:text-base font-bold py-2 px-2 sm:px-6 rounded-[25px] flex items-center justify-around text-center gap-2 sm:gap-3 border-1 border-[#A093F5] line-clamp-1"
+                href=""
+              >
+                مشاهده خدمات
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="14"
+                  height="14"
+                  viewBox="0 0 384 512"
+                >
+                  <path
+                    d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"
+                  />
+                </svg>
+              </a>
+            </div>
+
+            <p class="text-[#757f95]">
+              به بیش از 250 برند و کسب و کار در مسیر رشد کمک کرده ایم
+            </p>
+
+            <div class="flex gap-1">
+              <div
+                class="size-8 rounded-full flex items-center justify-center border-1"
+              >
+                <p>
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="15"
+                    height="15"
+                    viewBox="0 0 448 512"
+                  >
+                    <path
+                      d="M256 80c0-17.7-14.3-32-32-32s-32 14.3-32 32V224H48c-17.7 0-32 14.3-32 32s14.3 32 32 32H192V432c0 17.7 14.3 32 32 32s32-14.3 32-32V288H400c17.7 0 32-14.3 32-32s-14.3-32-32-32H256V80z"
+                    />
+                  </svg>
+                </p>
+              </div>
+              <div class="size-8 rounded-full">
+                <img
+                  class="rounded-full"
+                  src="./assets/img/person1.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="size-8 rounded-full">
+                <img
+                  class="rounded-full"
+                  src="./assets/img/person3.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="size-8 rounded-full">
+                <img
+                  class="rounded-full"
+                  src="./assets/img/person2.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="size-8 rounded-full">
+                <img
+                  class="rounded-full"
+                  src="./assets/img/person1.jpg"
+                  alt=""
+                />
+              </div>
+              <div class="size-8 rounded-full">
+                <img
+                  class="rounded-full"
+                  src="./assets/img/person1.jpg"
+                  alt=""
+                />
+              </div>
+            </div>
+          </div>
+          <div class="w-[60%] max-lg:w-full">
+            <img src="./assets/img/picture.png" alt="" />
+          </div>
+        </div>
+      </section>
+      <!--  category , طراحی سایت یک میلیونی -->
+      <section dir="rtl" class="container max-w-[1700px] mx-auto w-11/12 py-[clamp(18px,2vw,26px)]">
+        <div
+          class="w-full max-[640px]:w-[calc(100%-28px)] mx-auto"
+        >
+          <div
+            class="w-full grid items-center grid-cols-[minmax(0,1.55fr)_minmax(0,1fr)] gap-x-[clamp(21px,2.8vw,49px)] [direction:ltr] min-[1200px]:grid-cols-[58%_42%] max-[900px]:grid-cols-[58%_42%] max-[900px]:gap-x-[16px] max-[640px]:grid-cols-1 max-[640px]:gap-y-4 max-[640px]:[direction:rtl]"
+          >
+            <div
+              class="grid grid-cols-3 [direction:ltr] gap-[clamp(13px,1.2vw,20px)] min-[1200px]:gap-[14px] max-[640px]:order-2 max-[640px]:grid-cols-2 max-[640px]:gap-3"
+            >
+              <div
+                class="w-full flex flex-col items-center justify-center text-center min-h-[clamp(165px,12.5vw,200px)] py-[clamp(17px,1.4vw,25px)] px-[clamp(14px,1.4vw,24px)] rounded-[clamp(20px,1.7vw,27px)] bg-white shadow-[0_3px_18px_rgba(30,20,70,0.065)] transition-all duration-300 hover:-translate-y-[3px] hover:shadow-[0_9px_25px_rgba(30,20,70,0.10)] min-[1200px]:min-h-[195px] max-[900px]:min-h-[148px] max-[900px]:p-[13px] max-[640px]:min-h-[148px]"
+              >
+                <svg
+                  class="text-[#9a8df2] w-8 h-8 mb-[clamp(10px,0.85vw,14px)] max-[900px]:w-[32px] max-[900px]:h-[32px] max-[900px]:mb-[7px]"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.75"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <rect x="3" y="4" width="18" height="16" rx="2.5" />
+                  <path d="M3 9h18" />
+                  <circle
+                    cx="6.5"
+                    cy="6.5"
+                    r="0.6"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                  <circle
+                    cx="9"
+                    cy="6.5"
+                    r="0.6"
+                    fill="currentColor"
+                    stroke="none"
+                  />
+                  <path d="M7 13h6M7 16.5h4" />
+                </svg>
+
+                <h3
+                  class="text-[#1d1a3d] font-bold leading-[1.7] mb-[3px] text-[clamp(17px,1.3vw,21px)] max-[900px]:text-[15px] max-[640px]:text-[15px]"
+                >
+                  طراحی سایت
+                </h3>
+
+                <p
+                  class="text-[#77758a] leading-[1.9] max-w-[280px] text-[clamp(12px,1vw,16px)] max-[900px]:text-[12px] max-[900px]:leading-[1.75] max-[640px]:text-[12px] max-[640px]:max-w-[195px]"
+                >
+                  طراحی سایت‌های سفارشی و سیستم‌های مدیریت محتوا
+                </p>
+              </div>
+              <div
+                class="w-full flex flex-col items-center justify-center text-center min-h-[clamp(165px,12.5vw,200px)] py-[clamp(17px,1.4vw,25px)] px-[clamp(14px,1.4vw,24px)] rounded-[clamp(20px,1.7vw,27px)] bg-white shadow-[0_3px_18px_rgba(30,20,70,0.065)] transition-all duration-300 hover:-translate-y-[3px] hover:shadow-[0_9px_25px_rgba(30,20,70,0.10)] min-[1200px]:min-h-[195px] max-[900px]:min-h-[148px] max-[900px]:p-[13px] max-[640px]:min-h-[148px]"
+              >
+                <svg
+                  class="text-[#9a8df2] w-8 h-8 mb-[clamp(10px,0.85vw,14px)] max-[900px]:w-[32px] max-[900px]:h-[32px] max-[900px]:mb-[7px]"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="feather feather-shopping-cart"
+                >
+                  <circle cx="9" cy="21" r="1"></circle>
+                  <circle cx="20" cy="21" r="1"></circle>
+                  <path
+                    d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"
+                  ></path>
+                </svg>
+                <h3
+                  class="text-[#1d1a3d] font-bold leading-[1.7] mb-[3px] text-[clamp(17px,1.3vw,21px)] max-[900px]:text-[15px] max-[640px]:text-[15px]"
+                >
+                   افزایش فروش
+                </h3>
+
+                <p
+                  class="text-[#77758a] leading-[1.9] max-w-[280px] text-[clamp(12px,1vw,16px)] max-[900px]:text-[12px] max-[900px]:leading-[1.75] max-[640px]:text-[12px] max-[640px]:max-w-[195px]"
+                >
+                  راه‌اندازی فروشگاه اینترنتی حرفه‌ای با تجربه کاربری عالی
+                </p>
+              </div>
+              <div
+                class="w-full flex flex-col items-center justify-center text-center min-h-[clamp(165px,12.5vw,200px)] py-[clamp(17px,1.4vw,25px)] px-[clamp(14px,1.4vw,24px)] rounded-[clamp(20px,1.7vw,27px)] bg-white shadow-[0_3px_18px_rgba(30,20,70,0.065)] transition-all duration-300 hover:-translate-y-[3px] hover:shadow-[0_9px_25px_rgba(30,20,70,0.10)] min-[1200px]:min-h-[195px] max-[900px]:min-h-[148px] max-[900px]:p-[13px] max-[640px]:min-h-[148px]"
+              >
+                <svg
+                  class="text-[#9a8df2] w-8 h-8 mb-[clamp(10px,0.85vw,14px)] max-[900px]:w-[32px] max-[900px]:h-[32px] max-[900px]:mb-[7px]"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="feather feather-trending-up"
+                >
+                  <polyline points="23 6 13.5 15.5 8.5 10.5 1 18"></polyline>
+                  <polyline points="17 6 23 6 23 12"></polyline>
+                </svg>
+                <h3
+                  class="text-[#1d1a3d] font-bold leading-[1.7] mb-[3px] text-[clamp(17px,1.3vw,21px)] max-[900px]:text-[15px] max-[640px]:text-[15px]"
+                >
+                   مشاوره رشد
+                </h3>
+
+                <p
+                  class="text-[#77758a] leading-[1.9] max-w-[280px] text-[clamp(12px,1vw,16px)] max-[900px]:text-[12px] max-[900px]:leading-[1.75] max-[640px]:text-[12px] max-[640px]:max-w-[195px]"
+                >
+                  تحلیل استراتژی و ارائه راهکارهای متناسب برای رشد پایدار
+                </p>
+              </div>
+              <div
+                class="w-full flex flex-col items-center justify-center text-center min-h-[clamp(165px,12.5vw,200px)] py-[clamp(17px,1.4vw,25px)] px-[clamp(14px,1.4vw,24px)] rounded-[clamp(20px,1.7vw,27px)] bg-white shadow-[0_3px_18px_rgba(30,20,70,0.065)] transition-all duration-300 hover:-translate-y-[3px] hover:shadow-[0_9px_25px_rgba(30,20,70,0.10)] min-[1200px]:min-h-[195px] max-[900px]:min-h-[148px] max-[900px]:p-[13px] max-[640px]:min-h-[148px]"
+              >
+                <svg
+                  class="text-[#9a8df2] w-8 h-8 mb-[clamp(10px,0.85vw,14px)] max-[900px]:w-[32px] max-[900px]:h-[32px] max-[900px]:mb-[7px]"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="feather feather-sun"
+                >
+                  <circle cx="12" cy="12" r="5"></circle>
+                  <line x1="12" y1="1" x2="12" y2="3"></line>
+                  <line x1="12" y1="21" x2="12" y2="23"></line>
+                  <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+                  <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+                  <line x1="1" y1="12" x2="3" y2="12"></line>
+                  <line x1="21" y1="12" x2="23" y2="12"></line>
+                  <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+                  <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+                </svg>
+                <h3
+                  class="text-[#1d1a3d] font-bold leading-[1.7] mb-[3px] text-[clamp(17px,1.3vw,21px)] max-[900px]:text-[15px] max-[640px]:text-[15px]"
+                >
+                  برندینگ و هویت بصری
+                </h3>
+
+                <p
+                  class="text-[#77758a] leading-[1.9] max-w-[280px] text-[clamp(12px,1vw,16px)] max-[900px]:text-[12px] max-[900px]:leading-[1.75] max-[640px]:text-[12px] max-[640px]:max-w-[195px]"
+                >
+                  ساخت هویت منسجم و جذاب برای برند شما
+                </p>
+              </div>
+
+              <div
+                class="w-full flex flex-col items-center justify-center text-center min-h-[clamp(165px,12.5vw,200px)] py-[clamp(17px,1.4vw,25px)] px-[clamp(14px,1.4vw,24px)] rounded-[clamp(20px,1.7vw,27px)] bg-white shadow-[0_3px_18px_rgba(30,20,70,0.065)] transition-all duration-300 hover:-translate-y-[3px] hover:shadow-[0_9px_25px_rgba(30,20,70,0.10)] min-[1200px]:min-h-[195px] max-[900px]:min-h-[148px] max-[900px]:p-[13px] max-[640px]:min-h-[148px]"
+              >
+                <svg
+                  class="text-[#9a8df2] w-8 h-8 mb-[clamp(10px,0.85vw,14px)] max-[900px]:w-[32px] max-[900px]:h-[32px] max-[900px]:mb-[7px]"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="feather feather-film"
+                >
+                  <rect
+                    x="2"
+                    y="2"
+                    width="20"
+                    height="20"
+                    rx="2.18"
+                    ry="2.18"
+                  ></rect>
+                  <line x1="7" y1="2" x2="7" y2="22"></line>
+                  <line x1="17" y1="2" x2="17" y2="22"></line>
+                  <line x1="2" y1="12" x2="22" y2="12"></line>
+                  <line x1="2" y1="7" x2="7" y2="7"></line>
+                  <line x1="2" y1="17" x2="7" y2="17"></line>
+                  <line x1="17" y1="17" x2="22" y2="17"></line>
+                  <line x1="17" y1="7" x2="22" y2="7"></line>
+                </svg>
+                <h3
+                  class="text-[#1d1a3d] font-bold leading-[1.7] mb-[3px] text-[clamp(17px,1.3vw,21px)] max-[900px]:text-[15px] max-[640px]:text-[15px]"
+                >
+                  تولید محتوا
+                </h3>
+
+                <p
+                  class="text-[#77758a] leading-[1.9] max-w-[280px] text-[clamp(12px,1vw,16px)] max-[900px]:text-[12px] max-[900px]:leading-[1.75] max-[640px]:text-[12px] max-[640px]:max-w-[195px]"
+                >
+                  بهبود رتبه در گوگل با محتوای هدفمند و سئو حرفه‌ای
+                </p>
+              </div>
+
+              <div
+                class="w-full flex flex-col items-center justify-center text-center min-h-[clamp(165px,12.5vw,200px)] py-[clamp(17px,1.4vw,25px)] px-[clamp(14px,1.4vw,24px)] rounded-[clamp(20px,1.7vw,27px)] bg-white shadow-[0_3px_18px_rgba(30,20,70,0.065)] transition-all duration-300 hover:-translate-y-[3px] hover:shadow-[0_9px_25px_rgba(30,20,70,0.10)] min-[1200px]:min-h-[195px] max-[900px]:min-h-[148px] max-[900px]:p-[13px] max-[640px]:min-h-[148px]"
+              >
+                <svg
+                  class="text-[#9a8df2] w-8 h-8 mb-[clamp(10px,0.85vw,14px)] max-[900px]:w-[32px] max-[900px]:h-[32px] max-[900px]:mb-[7px]"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  class="feather feather-radio"
+                >
+                  <circle cx="12" cy="12" r="2"></circle>
+                  <path
+                    d="M16.24 7.76a6 6 0 0 1 0 8.49m-8.48-.01a6 6 0 0 1 0-8.49m11.31-2.82a10 10 0 0 1 0 14.14m-14.14 0a10 10 0 0 1 0-14.14"
+                  ></path>
+                </svg>
+                <h3
+                  class="text-[#1d1a3d] font-bold leading-[1.7] mb-[3px] text-[clamp(17px,1.3vw,21px)] max-[900px]:text-[15px] max-[640px]:text-[15px]"
+                >
+                   توسعه کسب و کار
+                </h3>
+
+                <p
+                  class="text-[#77758a] leading-[1.9] max-w-[280px] text-[clamp(12px,1vw,16px)] max-[900px]:text-[12px] max-[900px]:leading-[1.75] max-[640px]:text-[12px] max-[640px]:max-w-[195px]"
+                >
+                  مدیریت کمپین‌های تبلیغاتی گوگل و شبکه‌های اجتماعی
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="w-full flex items-center justify-center [direction:rtl] h-[clamp(315px,24vw,395px)] min-[1200px]:h-[390px] max-[900px]:h-[295px] max-[640px]:order-1 max-[640px]:h-[290px]"
+            >
+              <img
+                class="w-full h-full object-contain"
+                src="assets/img/file_00000000689c81f9a7de871d562a25ba.png"
+                alt="فضای کاری تیم"
+              />
+            </div>
+          </div>
+
+          <div class="h-[clamp(40px,4vw,60px)]"></div>
+
+          <div
+            class="relative w-full overflow-hidden bg-[#17143d] h-[clamp(235px,16vw,290px)] rounded-[clamp(20px,1.7vw,27px)] shadow-[0_7px_24px_rgba(25,20,70,0.15)] min-[1200px]:h-[285px] max-[900px]:h-[235px] max-[640px]:h-auto max-[640px]:min-h-[470px]"
+          >
+            <div
+              class="w-full h-full grid grid-cols-[48%_52%] grid-rows-[100%] [direction:ltr] max-[640px]:grid-cols-1 max-[640px]:grid-rows-none max-[640px]:h-auto max-[640px]:min-h-[470px] max-[640px]:py-7 "
+            >
+              <div
+                class="relative w-full h-full flex items-center justify-center [direction:rtl] max-[640px]:order-2 max-[640px]:h-[230px] max-[640px]:mt-[5px]"
+              >
+                <img
+                  src="assets/img/file_000000003fe081f48869e4a33a92b781.png"
+                  alt="طراحی سایت با لپ‌تاپ"
+                  class="w-full h-full object-contain max-w-[clamp(410px,42vw,670px)] animate-floatIllustration max-[640px]:h-[225px] relative top-3 lg:top-0"
+                />
+              </div>
+
+              <div
+                class="w-full h-full flex flex-col justify-center items-start text-right [direction:rtl] gap-3 lg:gap-4 pr-[clamp(28px,4vw,61px)] pl-[clamp(21px,2.7vw,41px)] max-[640px]:order-1 max-[640px]:h-auto max-[640px]:items-center max-[640px]:text-center max-[640px]:p-0"
+              >
+                <h2
+                  class="text-white font-extrabold leading-[2] mb-[5px] pt-2 text-2xl lg:text-4xl max-[900px]:text-[20px] max-[640px]:text-[20px]"
+                >
+                  <span
+                    class="block leading-[1.7] text-[clamp(24px,3.2vw,48px)] max-[900px]:text-[28px] max-[640px]:text-[24px]"
+                  >
+                    طرح سایت یک میلیون تومانی
+                  </span>
+                  برای استارتاپ‌های تازه تأسیس
+                </h2>
+
+                <div
+                  class="flex flex-col items-start gap-4 w-full sm:flex-row sm:items-center sm:gap-5 max-[640px]:items-center max-[640px]:justify-center"
+                >
+                  <p
+                    class="text-[#c9c7d6] leading-[1.9] max-w-[500px] text-[clamp(12px,1.05vw,16px)] max-[640px]:text-[13px] max-[640px]:max-w-[400px]"
+                  >
+                    در طرح حمایتی پیناوب، استارتاپ‌های نوپا می‌توانند وب‌سایت
+                    حرفه‌ای خود را فقط با یک میلیون تومان راه‌اندازی کنند.
+                  </p>
+
+                  <button
+                    type="button"
+                    class="inline-flex shrink-0 items-center justify-center gap-1.5 h-[clamp(37px,2.7vw,48px)] px-[clamp(22px,2vw,33px)] rounded-full border-none bg-[#dfff00] text-[#17143d] font-bold cursor-pointer text-[clamp(12px,1vw,16px)] whitespace-nowrap w-full sm:w-auto transition-all duration-[250ms] hover:scale-[1.03] hover:bg-[#d5f500]"
+                  >
+                    اطلاعات بیشتر
+
+                    <svg
+                      class="w-[clamp(12px,1vw,16px)] h-[clamp(12px,1vw,16px)]"
+                      xmlns="http://www.w3.org/2000/svg"
+                      width="24"
+                      height="24"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="2"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    >
+                      <polyline points="15 18 9 12 15 6"></polyline>
+                    </svg>
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- مسیر همکاری با پیناوب -->
+      <section
+        class="container max-w-[1700px] mx-auto w-11/12 flex justify-center py-8"
+      >
+        <div
+          class="w-full flex flex-col items-center justify-center py-6 gap-12"
+        >
+          <div class="flex flex-col items-center gap-3">
+            <div class="flex items-center gap-2">
+              <span class="size-2 rounded-full bg-[var(--light-lime)]"></span>
+              <h2 class="font-bold text-[var(--dark-navy)] text-3xl">
+                مسیر همکاری با
+                <span class="text-[#6200EA]">پیناوب</span>
+              </h2>
+            </div>
+            <span class="text-[16px] text-[#757f95]"
+              >فرآیندی شفاف،منظم و نتیجه محور</span
+            >
+          </div>
+          <div class="w-full grid grid-cols-5 max-sm:grid-cols-2 max-sm:gap-10">
+            <div class="relative w-full">
+              <div class="flex flex-col gap-3 text-center items-center">
+                <div
+                  class="relative bg-[#ffffff] shadow-[0_3px_18px_rgba(30,20,70,0.065)] size-[80px] max-md:size-[50px] flex items-center justify-center rounded-full"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    fill="#053262"
+                    class="size-[40px] max-md:size-[25px]"
+                    viewBox="0 0 512 512"
+                  >
+                    <path
+                      d="M368 208A160 160 0 1 0 48 208a160 160 0 1 0 320 0zM337.1 371.1C301.7 399.2 256.8 416 208 416C93.1 416 0 322.9 0 208S93.1 0 208 0S416 93.1 416 208c0 48.8-16.8 93.7-44.9 129.1L505 471c9.4 9.4 9.4 24.6 0 33.9s-24.6 9.4-33.9 0L337.1 371.1z"
+                    ></path>
+                  </svg>
+                  <div
+                    class="absolute size-[20px] bg-[#dfff00] rounded-full bottom-[-15px] hidden max-lg:block"
+                  >
+                    1
+                  </div>
+                </div>
+
+                <div
+                  class="text-[20px] max-md:text-[15px] text-[#053262] font-bold"
+                >
+                  ارزیابی و تحلیل
+                </div>
+                <div
+                  class="text-[16px] max-md:text-[10px] text-[#757f95] text-wrap"
+                >
+                  شناخت کسب‌و‌کار،بررسی نیازها و تحلیل بازار
+                </div>
+              </div>
+
+              <span
+                class="absolute top-[15%] -left-16 text-[#757f95] font-bold max-lg:hidden -z-6"
+              >
+                - - - - - -
+                <!-- <div class=""></div>  -->
+                <span class="bg-[#dfff00] text-[12px] px-2 p-1 rounded-full"
+                  >1</span
+                >
+                - - - - - -
+              </span>
+            </div>
+
+            <div class="relative w-full">
+              <div class="flex flex-col gap-3 text-center items-center">
+                <div
+                  class="relative bg-[#ffffff] shadow-[0_3px_18px_rgba(30,20,70,0.065)] size-[80px] max-md:size-[50px] flex items-center justify-center rounded-full"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="size-[40px] max-md:size-[25px]"
+                    viewBox="0 0 512 512"
+                  >
+                    <path
+                      d="M160 48V96H352V48c0-8.8-7.2-16-16-16H176c-8.8 0-16 7.2-16 16zM128 96V48c0-26.5 21.5-48 48-48H336c26.5 0 48 21.5 48 48V96h64c35.3 0 64 28.7 64 64V416c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V160c0-35.3 28.7-64 64-64h64zm240 32H144 64c-17.7 0-32 14.3-32 32v96H176h32 96 32H480V160c0-17.7-14.3-32-32-32H368zM480 288H336v48c0 17.7-14.3 32-32 32H208c-17.7 0-32-14.3-32-32V288H32V416c0 17.7 14.3 32 32 32H448c17.7 0 32-14.3 32-32V288zm-272 0v48h96V288H208z"
+                      fill="#053262"
+                    ></path>
+                  </svg>
+                  <div
+                    class="absolute size-[20px] bg-[#dfff00] rounded-full bottom-[-15px] hidden max-lg:block"
+                  >
+                    2
+                  </div>
+                </div>
+
+                <div
+                  class="text-[20px] max-md:text-[15px] text-[#053262] font-bold"
+                >
+                 مشاوره و برنامه ریزی
+                </div>
+                <div class="text-[16px] max-md:text-[11px] text-[#757f95]">
+                  طراحی مسیر رشد و برنامه اجرایی دقیق
+                </div>
+              </div>
+              <span
+                class="absolute top-[15%] -left-16 text-[#757f95] font-bold max-lg:hidden -z-6"
+              >
+                - - - - - -
+                <span class="bg-[#dfff00] text-[12px] px-2 p-1 rounded-full"
+                  >2</span
+                >
+                - - - - - -
+              </span>
+            </div>
+
+            <div class="relative w-full">
+              <div class="flex flex-col gap-3 text-center items-center">
+                <div
+                  class="relative bg-[#ffffff] shadow-[0_3px_18px_rgba(30,20,70,0.065)] size-[80px] max-md:size-[50px] flex items-center justify-center rounded-full"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="size-[40px] max-md:size-[25px]"
+                    viewBox="0 0 576 512"
+                  >
+                    <path
+                      d="M320 480c17.7 0 32-14.3 32-32V437.6l32-8V448c0 35.3-28.7 64-64 64H64c-35.3 0-64-28.7-64-64V64C0 28.7 28.7 0 64 0H220.1c12.7 0 24.9 5.1 33.9 14.1L369.9 129.9c9 9 14.1 21.2 14.1 33.9v24.3l-32 32V192H240c-26.5 0-48-21.5-48-48V32H64C46.3 32 32 46.3 32 64V448c0 17.7 14.3 32 32 32H320zM240 160H351.5c-.7-2.8-2.1-5.4-4.2-7.4L231.4 36.7c-2.1-2.1-4.6-3.5-7.4-4.2V144c0 8.8 7.2 16 16 16zM144 349l-9.8 32.8c-6.1 20.3-24.8 34.2-46 34.2H80c-8.8 0-16-7.2-16-16s7.2-16 16-16h8.2c7.1 0 13.3-4.6 15.3-11.4l14.9-49.5c3.4-11.3 13.8-19.1 25.6-19.1s22.2 7.7 25.6 19.1l12.6 42.1c7.1-8.3 17.5-13.1 28.5-13.1c14.2 0 27.2 8 33.5 20.7l5.6 11.3h41.7l15.7-62.6c2.1-8.4 6.5-16.1 12.6-22.3L473.5 145.4c18.7-18.7 49.1-18.7 67.9 0l17.4 17.4c18.7 18.7 18.7 49.1 0 67.9L405.1 384.3c-6.2 6.2-13.9 10.5-22.3 12.6l-74.9 18.7c-2 .5-4.1 .6-6.1 .3H240c-6.1 0-11.6-3.4-14.3-8.8L215.6 387c-.9-1.8-2.8-3-4.9-3c-1.7 0-3.3 .8-4.4 2.2l-17.6 23.4c-3.6 4.8-9.7 7.2-15.6 6.2s-10.8-5.4-12.5-11.2L144 349zM518.8 168c-6.2-6.2-16.4-6.2-22.6 0l-24.8 24.8 40 40L536.2 208c6.2-6.2 6.2-16.4 0-22.6L518.8 168zM342.5 321.7c-2.1 2.1-3.5 4.6-4.2 7.4l-12.3 49 49-12.3c2.8-.7 5.4-2.2 7.4-4.2L488.7 255.4l-40-40L342.5 321.7z"
+                      fill="#053262"
+                    ></path>
+                  </svg>
+                  <div
+                    class="absolute size-[20px] bg-[#dfff00] rounded-full bottom-[-15px] hidden max-lg:block"
+                  >
+                    3
+                  </div>
+                </div>
+
+                <div
+                  class="text-[20px] max-md:text-[15px] text-[#053262] font-bold"
+                >
+                   اجرا و رشد 
+                </div>
+                <div class="text-[16px] max-md:text-[11px] text-[#757f95]">
+                  طراحی حرفه‌ای و اجرای راهکار‌های متناسب
+                </div>
+              </div>
+              <span
+                class="absolute top-[15%] -left-16 text-[#757f95] font-bold max-lg:hidden -z-6"
+              >
+                - - - - - -
+                <span class="bg-[#dfff00] text-[12px] px-2 p-1 rounded-full"
+                  >3</span
+                >
+                - - - - - -
+              </span>
+            </div>
+
+            <div class="relative w-full">
+              <div class="flex flex-col gap-3 text-center items-center">
+                <div
+                  class="relative bg-[#ffffff] shadow-[0_3px_18px_rgba(30,20,70,0.065)] size-[80px] max-md:size-[50px] flex items-center justify-center rounded-full"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="size-[40px] max-md:size-[25px]"
+                    viewBox="0 0 448 512"
+                  >
+                    <path
+                      d="M224 224a96 96 0 1 0 0-192 96 96 0 1 0 0 192zm128-96A128 128 0 1 1 96 128a128 128 0 1 1 256 0zM185.6 418.1l-57.2-76.3C72.6 358.8 32 410.7 32 472l0 8H416v-8c0-61.3-40.6-113.2-96.4-130.1l-57.2 76.3c-19.2 25.6-57.6 25.6-76.8 0zM132.1 307.8c5.8-1.3 11.7 1.2 15.3 5.9l63.9 85.2c6.4 8.5 19.2 8.5 25.6 0l63.9-85.2c3.6-4.7 9.5-7.2 15.3-5.9C391.4 324.3 448 391.5 448 472v8c0 17.7-14.3 32-32 32H32c-17.7 0-32-14.3-32-32v-8c0-80.5 56.6-147.7 132.1-164.1z"
+                      fill="#053262"
+                    ></path>
+                  </svg>
+                  <div
+                    class="absolute size-[20px] bg-[#dfff00] rounded-full bottom-[-15px] hidden max-lg:block"
+                  >
+                    4
+                  </div>
+                </div>
+
+                <div
+                  class="text-[20px] max-md:text-[15px] text-[#053262] font-bold"
+                >
+                  پشتبانی و همراهی
+                </div>
+                <div class="text-[16px] max-md:text-[11px] text-[#757f95]">
+                  تحلیل عملکرد و بهبود مستمر برای رشد بیشتر
+                </div>
+              </div>
+              <span
+                class="absolute top-[15%] -left-16 text-[#757f95] font-bold max-lg:hidden -z-6"
+              >
+                - - - - - -
+                <span class="bg-[#dfff00] text-[12px] px-2 p-1 rounded-full"
+                  >4</span
+                >
+
+                - - - - - -
+              </span>
+            </div>
+
+            <div class="relative w-full">
+              <div class="flex flex-col gap-3 text-center items-center">
+                <div
+                  class="relative bg-[#ffffff] shadow-[0_3px_18px_rgba(30,20,70,0.065)] size-[80px] max-md:size-[50px] flex items-center justify-center rounded-full"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    class="size-[40px] max-md:size-[25px]"
+                    viewBox="0 0 448 512"
+                  >
+                    <path
+                      d="M176 60.8c-28.7 16.6-48 47.6-48 83.2H320c0-35.5-19.3-66.6-48-83.2V80c0 8.8-7.2 16-16 16s-16-7.2-16-16V32H208V80c0 8.8-7.2 16-16 16s-16-7.2-16-16V60.8zM271.2 25C318.5 43.8 352 90 352 144l16 0c8.8 0 16 7.2 16 16s-7.2 16-16 16H80c-8.8 0-16-7.2-16-16s7.2-16 16-16l16 0c0-54 33.5-100.2 80.8-119C180 10.7 192.7 0 208 0h32c15.3 0 28 10.7 31.2 25zM224 320c-65.3 0-119.1-48.9-127-112h32.3c7.6 45.4 47.1 80 94.7 80s87.1-34.6 94.7-80H351c-7.9 63.1-61.7 112-127 112zM415.8 480c-3.3-53.6-47.8-96-102.2-96H134.4C80 384 35.5 426.4 32.2 480H415.8zM0 486.4C0 412.2 60.2 352 134.4 352H224h89.6C387.8 352 448 412.2 448 486.4c0 14.1-11.5 25.6-25.6 25.6H25.6C11.5 512 0 500.5 0 486.4z"
+                      fill="#053262"
+                    ></path>
+                  </svg>
+                  <div
+                    class="absolute size-[20px] bg-[#dfff00] rounded-full bottom-[-15px] hidden max-lg:block"
+                  >
+                    5
+                  </div>
+                </div>
+
+                <div
+                  class="text-[18px] max-md:text-[15px] text-[#053262] font-bold"
+                >
+                  پشتیبانی و همراهی
+                </div>
+                <div class="text-[13px] max-md:text-[11px] text-[#757f95]">
+                  پشتیبانی دائمی و ارائه راهکارهای جدید برای توسعه
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- اشنایی با پینا وب -->
+      <section class="container max-w-[1700px] mx-auto w-11/12 py-6">
+        <div dir="rtl">
+          <div
+            class="grid grid-cols-2 gap-10 [direction:ltr] max-[900px]:grid-cols-1 max-[900px]:gap-6"
+          >
+            <div
+              class="w-full [direction:rtl] rounded-[clamp(16px,1.4vw,22px)] p-8"
+              style="box-shadow: 0 8px 40px -6px rgba(150, 135, 240, 0.25)"
+            >
+              <div
+                class="relative w-full overflow-hidden bg-black/25 rounded-[clamp(16px,1.4vw,22px)] aspect-[16/8] ring-1 ring-white/10 shadow shadow-xl"
+              >
+                <video
+                  class="w-full h-full object-cover"
+                  poster="assets/img/video-poster-plan.jpg"
+                  controls
+                  preload="metadata"
+                >
+                  <source
+                    src="assets/video/plan-yek-milioni.mp4"
+                    type="video/mp4"
+                  />
+                </video>
+              </div>
+              <div class="mt-[clamp(10px,0.9vw,16px)]">
+                <h3
+                  class="text-[#1b1640] font-extrabold leading-[1.6] text-[clamp(16px,1.3vw,20px)] mt-6"
+                >
+                  آشنایی با طرح یک میلیونی
+                </h3>
+                <p
+                  class="text-gray-400 leading-[1.7] mt-1 text-[clamp(12px,1vw,15px)] max-w-[420px]"
+                >
+                  در سه دقیقه ببینید طرح یک میلیونی پیناوب چطور کار می‌کند و چه
+                  چیزی برای استارتاپ شما در بر دارد.
+                </p>
+              </div>
+            </div>
+            <div
+              class="w-full [direction:rtl] flex flex-col justify-center backdrop-blur-sm border border-white/10 bg-[#1b1640] rounded-[clamp(16px,1.4vw,22px)] p-[clamp(20px,3.5vw,60px)] gap-6"
+            >
+              <div class="mb-4">
+                <h3
+                  class="text-white font-extrabold leading-[1.5] text-[clamp(18px,1.5vw,24px)] mb-1"
+                >
+                  درخواست مشاوره رایگان
+                </h3>
+                <p
+                  class="text-[#c9c7d6] leading-[1.6] mb-[clamp(10px,0.9vw,14px)] text-[clamp(12px,1vw,15px)]"
+                >
+                  اطلاعاتتان را بگذارید، کارشناسان پیناوب در کمتر از یک روز کاری
+                  با شما تماس می‌گیرند.
+                </p>
+              </div>
+              <form class="flex flex-col gap-3">
+                <input
+                  type="text"
+                  placeholder="نام و نام خانوادگی"
+                  class="w-full h-[42px] px-4 rounded-full bg-white/10 text-white placeholder-white/50 border border-white/15 outline-none text-[14px] focus:border-[#9a8df2] focus:ring-2 focus:ring-[#9a8df2]/30 transition-colors"
+                />
+                <input
+                  type="tel"
+                  dir="rtl"
+                  placeholder="شماره تماس"
+                  class="w-full h-[42px] px-4 rounded-full bg-white/10 text-white placeholder-white/50 border border-white/15 outline-none text-[14px] focus:border-[#9a8df2] focus:ring-2 focus:ring-[#9a8df2]/30 transition-colors"
+                />
+                <button
+                  type="submit"
+                  class="mt-1 w-full h-[42px] rounded-full bg-[#dfff00] text-[#17143d] font-bold text-[14px] transition-all duration-[250ms] hover:scale-[1.02] hover:bg-[#d5f500]"
+                >
+                  درخواست مشاوره
+                </button>
+              </form>
+              <p class="text-[#8f8da8] text-[13px] mt-2">
+                اطلاعات شما فقط برای تماس مشاوره استفاده می‌شود.
+              </p>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- دسته بندی مشاغل -->
+      <section class="container max-w-[1700px] mx-auto w-11/12 my-10 flex flex-col">
+        <div class="w-full flex flex-col items-center justify-center">
+          <h2 class="font-bold text-(--dark-navy) text-3xl">کسب و کار های ما</h2>
+          <span class="flex flex-col items-center justify-center">
+            <span class="text-gray-400 leading-[1.7] text-[clamp(12px,1vw,15px)]">برای هر نوع کسب و کاری ،راهکار های اختصاصی و موثر داریم;</span>
+            <span class="text-gray-400 leading-[1.7] text-[clamp(12px,1vw,15px)]">از طلا فروشی گرفته تاانلاین شاپوکافه رستوران.</span>
+          </span>
+        </div>
+        <div class="w-full flex flex-col items-center justify-center my-10">
+          <div class="w-full grid grid-cols-2 lg:grid-cols-3 gap-x-2 md:gap-x-7 lg:gap-x-12 gap-y-2 md:gap-y-5 lg:gap-y-8">
+            <div class="flex items-center justify-between bg-white rounded-xl shadow-xl px-2 md:px-5 py-1 md:py-2 cursor-pointer">
+              <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                  <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                </svg>
+              </div>
+              <div class="font-bold text-xs sm:text-sm md:text-lg lg:text-xl xl:text-2xl text-[#171641]">
+                فروش انلاین
+              </div>
+              <div class="">
+                <img class="size-8 sm:size-10 md:size-16" src="./assets/img/shap.png" alt="logo">
+              </div>
+            </div>
+            <div class="flex items-center justify-between bg-white rounded-xl shadow-xl px-2 md:px-5 py-1 md:py-2 cursor-pointer">
+              <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                  <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                </svg>
+              </div>
+              <div class="font-bold text-xs sm:text-sm md:text-lg lg:text-xl xl:text-2xl text-[#171641]">
+                کافه رستوران
+              </div>
+              <div class="">
+                <img class="size-8 sm:size-10 md:size-16" src="./assets/img/caffe.png" alt="logo">
+              </div>
+            </div>
+            <div class="flex items-center justify-between bg-white rounded-xl shadow-xl px-2 md:px-5 py-1 md:py-2 cursor-pointer">
+              <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                  <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                </svg>
+              </div>
+              <div class="font-bold text-xs sm:text-sm md:text-lg lg:text-xl xl:text-2xl text-[#171641]">
+                 فروشگاهی
+              </div>
+              <div class="">
+                <img class="size-8 sm:size-10 md:size-16" src="./assets/img/shaping.png" alt="logo">
+              </div>
+            </div>
+            <div class="flex items-center justify-between bg-white rounded-xl shadow-xl px-2 md:px-5 py-1 md:py-2 cursor-pointer">
+              <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                  <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                </svg>
+              </div>
+              <div class="font-bold text-xs sm:text-sm md:text-lg lg:text-xl xl:text-2xl text-[#171641]">
+                پزشکی
+              </div>
+              <div class="">
+                <img class="size-8 sm:size-10 md:size-16" src="./assets/img/doctr.png" alt="logo">
+              </div>
+            </div>
+            <div class="flex items-center justify-between bg-white rounded-xl shadow-xl px-2 md:px-5 py-1 md:py-2 cursor-pointer">
+              <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                  <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                </svg>
+              </div>
+              <div class="font-bold text-xs sm:text-sm md:text-lg lg:text-xl xl:text-2xl text-[#171641]">
+                خدماتی
+              </div>
+              <div class="">
+                <img class="size-8 sm:size-10 md:size-16" src="./assets/img/seting.png" alt="logo">
+              </div>
+            </div>
+            <div class="flex items-center justify-between bg-white rounded-xl shadow-xl px-2 md:px-5 py-1 md:py-2 cursor-pointer">
+              <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                  <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                </svg>
+              </div>
+              <div class="font-bold text-xs sm:text-sm md:text-lg lg:text-xl xl:text-2xl text-[#171641]">
+                 اموزشی
+              </div>
+              <div class="">
+                <img class="size-8 sm:size-10 md:size-16" src="./assets/img/techer.png" alt="logo">
+              </div>
+            </div>
+            <div class="flex items-center justify-between bg-white rounded-xl shadow-xl px-2 md:px-5 py-1 md:py-2 cursor-pointer">
+              <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                  <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                </svg>
+              </div>
+              <div class="font-bold text-xs sm:text-sm md:text-lg lg:text-xl xl:text-2xl text-[#171641]">
+                 استارتاپ ها
+              </div>
+              <div class="">
+                <img class="size-8 sm:size-10 md:size-16" src="./assets/img/rocet.png" alt="logo">
+              </div>
+            </div>
+            <div class="flex items-center justify-between bg-white rounded-xl shadow-xl px-2 md:px-5 py-1 md:py-2 cursor-pointer">
+              <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                  <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                </svg>
+              </div>
+              <div class="font-bold text-xs sm:text-sm md:text-lg lg:text-xl xl:text-2xl text-[#171641]">
+                 برندهای شخصی
+              </div>
+              <div class="">
+                <img class="size-8 sm:size-10 md:size-16" src="./assets/img/contet.png" alt="logo">
+              </div>
+            </div>
+            <div class="flex items-center justify-between bg-white rounded-xl shadow-xl px-2 md:px-5 py-1 md:py-2 cursor-pointer col-span-2 lg:col-span-1">
+              <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                  <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                </svg>
+              </div>
+              <div class="font-bold text-xs sm:text-sm md:text-lg lg:text-xl xl:text-2xl text-[#171641]">
+                 سیار خدمات و کارها
+              </div>
+              <div class="">
+                <img class="size-8 sm:size-10 md:size-16" src="./assets/img/ooo.png" alt="logo">
+              </div>
+            </div>
+          </div>
+          <div class="w-35 md:w-45 bg-(--primary-purple)/30 flex items-center justify-center mt-8 md:mt-18 gap-3 py-2 rounded-full">
+            <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+              <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+              </svg>
+            </div>
+            <div class="font-bold text-[#171641] text-xs md:text-base"> وخیلی بیشتر‌...</div>
+          </div>
+        </div>
+      </section>
+      <!-- کامبنیوتی -->
+      <section class="w-full bg-[#303385] flex flex-col justify-center items-center py-5">
+        <div class="container max-w-[1700px] mx-auto w-11/12 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 p-3 gap-5 justify-center items-center">
+            <div class="w-full bg-[#303385] flex justify-center items-start py-3 flex-col gap-7">
+                <div class="flex flex-col gap-3">
+                    <h2 class="font-bold text-3xl xl:text-4xl text-white">کامیونیتی های ما</h2>
+                    <h2 class="font-bold text-xl xl:text-3xl text-blue-200 text-nowrap">برای رشد کسب و کار شما</h2>
+                    <span class="text-white text-sm">با پیوستن به هر کدام از این کامیونیتی ها،از ابزارها،تخفیف ها و فرصت ها بهره مند شوید.</span>
+                </div>
+                <div class="flex flex-col gap-5">
+                  <div class="flex flex-col gap-4">
+                    <div class="flex justify-center items-center gap-3 ">
+                      <div class="size-10 bg-[#6053C0] rounded-full flex justify-center items-center">
+                        <svg width="500" height="500" viewBox="0 0 500 500"xmlns="http://www.w3.org/2000/svg"><rect x="145" y="285" width="38" height="85"rx="8" fill="#FFFFFF"/>
+                          <rect x="210" y="250" width="38" height="120" rx="8" fill="#FFFFFF"/><rect x="275" y="210" width="38" height="160" rx="8" fill="#FFFFFF"/>
+                          <path d="M145 265L190 220L225 245 L300 170" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+                          <path d="M270 170H300V200" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </div>
+                      <div class="w-full flex flex-col">
+                        <span class="text-white font-medium">افزایش اعتبار و دیده شدن</span>
+                        <span class="text-sm text-white font-normal">با حضور در جامعه هدف بیشتر دیده شوید.</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex flex-col gap-4">
+                    <div class="flex justify-center items-center gap-3 ">
+                      <div class="size-10 bg-[#6053C0] rounded-full flex justify-center items-center">
+                        <svg width="500" height="500" viewBox="0 0 500 500"xmlns="http://www.w3.org/2000/svg"><rect x="145" y="285" width="38" height="85"rx="8" fill="#FFFFFF"/>
+                          <rect x="210" y="250" width="38" height="120" rx="8" fill="#FFFFFF"/><rect x="275" y="210" width="38" height="160" rx="8" fill="#FFFFFF"/>
+                          <path d="M145 265L190 220L225 245 L300 170" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+                          <path d="M270 170H300V200" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </div>
+                      <div class="w-full flex flex-col">
+                        <span class="text-white font-medium">فروش بیشتر</span>
+                        <span class="text-sm text-white font-normal">از تخفیفات و پیشنهادات ویژه استفاده کنید.</span>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="flex flex-col gap-4">
+                    <div class="flex justify-center items-center gap-3 ">
+                      <div class="size-10 bg-[#6053C0] rounded-full flex justify-center items-center">
+                        <svg width="500" height="500" viewBox="0 0 500 500"xmlns="http://www.w3.org/2000/svg"><rect x="145" y="285" width="38" height="85"rx="8" fill="#FFFFFF"/>
+                          <rect x="210" y="250" width="38" height="120" rx="8" fill="#FFFFFF"/><rect x="275" y="210" width="38" height="160" rx="8" fill="#FFFFFF"/>
+                          <path d="M145 265L190 220L225 245 L300 170" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+                          <path d="M270 170H300V200" fill="none" stroke="#FFFFFF" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>
+                        </svg>
+                      </div>
+                      <div class="w-full flex flex-col">
+                        <span  class="text-white font-medium">پشتیبانی و تعامل مستقیم</span>
+                        <span class="text-sm text-white font-normal">در کنار شما در تمام مراحل رشد کسب و کار</span>
+                      </div>
+                    </div>
+                  </div>
+                </div>
+            </div>
+            <div class="w-full h-100 bg-[#ffffff] flex flex-col justify-center items-center gap-4 rounded-2xl">
+              <div class="h-[35%] flex items-center justify-center">
+                <img class="max-h-40" src="./assets/img/file_00000000e31c8210aacfba37765ae775.png" alt="">
+              </div>
+                <div class="flex flex-col gap-5 justify-center items-center">
+                    <span class="text-3xl text-[#303385] font-bold">انلاین شاپ ها</span>
+                    <span class="w-30 bg-blue-500 h-1"></span>
+                    <p class="w-11/12 text-sm line-clamp-2">محصولات خود را به مخاطبن بیشتر معرفی کنید و فروش خود را به سطح بعدی ببرید.</p>
+                </div>
+                <div class="size-12 rounded-full bg-[#303385] flex justify-center items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 12H5M12 19l-7-7 7-7"></path>
+                    </svg>
+                </div>
+            </div>
+            <div class="w-full h-100 bg-[#ffffff] flex flex-col justify-center items-center gap-4 rounded-2xl">
+              <div class="h-[35%] flex items-center justify-center">
+                <img class="max-h-40" src="./assets/img/file_000000000c34821091bb502e1105d9bc.png" alt="">
+              </div>
+                <div class="flex flex-col gap-5 justify-center items-center">
+                    <span class="text-3xl text-[#303385] font-bold">طلا فروش ها</span>
+                    <span class="w-30 bg-yellow-400 h-1"></span>
+                    <p class="w-11/12 text-sm line-clamp-2">محصولات خود را به هزاران مشتری علاقه مند معرفی کنیدوفروش خود را گسترش دهید.</p>
+                </div>
+                <div class="size-12 rounded-full bg-[#303385] flex justify-center items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 12H5M12 19l-7-7 7-7"></path>
+                    </svg>
+                </div>
+            </div>
+            <div class="w-full h-100 bg-[#ffffff] flex flex-col justify-center items-center gap-4 rounded-2xl">
+              <div class="h-[35%] flex items-center justify-center">
+                <img class="max-h-40" src="./assets/img/file_00000000ab4081f4b54177d78e73c88d.png" alt="">
+              </div>
+                <div class="flex flex-col gap-5 justify-center items-center">
+                    <span class="text-3xl text-[#303385] font-bold">کافه و رستوران ها</span>
+                    <span class="w-30 bg-[#dfff00]  h-1"></span>
+                    <p class="w-11/12 text-sm line-clamp-2">منوی خود را معرفی کنید،مشتریان جدید جذب کنیدوفروش خود را افزایش دهید.</p>
+                </div>
+                <div class="size-12 rounded-full bg-[#303385] flex justify-center items-center">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#ffff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                        <path d="M19 12H5M12 19l-7-7 7-7"></path>
+                    </svg>
+                </div>
+            </div> 
+        </div>
+      </section>
+      <!-- چرا پیناوب -->
+      <section
+        id="whyPinaweb"
+        class="container max-w-[1700px] mx-auto w-11/12 mx-auto flex flex-col items-center justify-center gap-10 py-8"
+      >
+        <div class="w-full flex flex-col justify-center items-center gap-8">
+          <div class="flex items-center gap-2 relative">
+            <!-- <span class="size-2 rounded-full bg-[var(--light-lime)]"></span> -->
+            <h2 class="font-bold text-[var(--dark-navy)] text-3xl">
+              چرا پیناوب؟
+            </h2>
+            <div
+              class="absolute bg-[var(--light-lime)] w-[80%] h-[2.5px] bottom-[-10px] right-[6%] z-[-1]"
+            ></div>
+          </div>
+
+          <div
+            class="w-full grid grid-cols-1 lg:grid-cols-3 md:grid-cols-2 max-md:gap-5"
+           >
+            <div class="w-full flex flex-col items-center gap-5">
+              <div
+                class="w-11/12 flex max-md:flex-row-reverse items-center justify-end border-1 border-dotted border-zinc-200 gap-4 px-10 py-2 rounded-xl shadow-md"
+              >
+                <div class="text-right md:text-left space-y-2">
+                  <h3 class="font-bold text-[var(--dark-navy)]">
+                    طراحی اختصاصی
+                  </h3>
+                  <p class="text-[var(--secondary-text-color)]">
+                    طراحی سایت متناسب با نیاز کسب و کار شما
+                  </p>
+                </div>
+                <div class="">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 100 100"
+                    class="size-8 fill-none stroke-[var(--light-lime)]"
+                  >
+                    <circle cx="50" cy="50" r="40" stroke-width="6" />
+                    <path
+                      d="M 32 52 L 46 66 L 70 35"
+                      stroke-width="8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </div>
+
+              <div
+                class="w-11/12 flex max-md:flex-row-reverse items-center justify-end border-1 border-dotted border-zinc-200 gap-4 px-10 py-2 rounded-xl shadow-md"
+              >
+                <div class="text-right md:text-left space-y-2">
+                  <h3 class="font-bold text-[var(--dark-navy)]">
+                    تعهد به کیفیت
+                  </h3>
+                  <p class="text-[var(--secondary-text-color)]">
+                    ارائه بهترین کیفیت در کوتاه ترین زمان
+                  </p>
+                </div>
+                <div class="">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 100 100"
+                    class="size-8 fill-none stroke-[var(--light-lime)]"
+                  >
+                    <circle cx="50" cy="50" r="40" stroke-width="6" />
+                    <path
+                      d="M 32 52 L 46 66 L 70 35"
+                      stroke-width="8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </div>
+
+              <div
+                class="w-11/12 flex max-md:flex-row-reverse items-center justify-end border-1 border-dotted border-zinc-200 gap-4 px-10 py-2 rounded-xl shadow-md"
+              >
+                <div class="text-right md:text-left space-y-2">
+                  <h3 class="font-bold text-[var(--dark-navy)]">
+                    رضایت مشتریان
+                  </h3>
+                  <p class="text-[var(--secondary-text-color)]">
+                    مهم ترین سرمایه ما رضایت شماست
+                  </p>
+                </div>
+                <div class="">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 100 100"
+                    class="size-8 fill-none stroke-[var(--light-lime)]"
+                  >
+                    <circle cx="50" cy="50" r="40" stroke-width="6" />
+                    <path
+                      d="M 32 52 L 46 66 L 70 35"
+                      stroke-width="8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+              </div>
+            </div>
+            <div class="block max-lg:hidden">
+              <img
+                src="./assets/img/file_00000000b54c821094bd39b1451668f8.png"
+                alt=""
+              />
+            </div>
+            <div class="w-full flex flex-col items-center gap-5">
+              <div
+                class="w-11/12 flex items-center justify-start gap-4 border-1 border-dotted border-zinc-200 px-10 py-2 rounded-xl shadow-md"
+              >
+                <div class="">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 100 100"
+                    class="size-8 fill-none stroke-[var(--light-lime)]"
+                  >
+                    <circle cx="50" cy="50" r="40" stroke-width="6" />
+                    <path
+                      d="M 32 52 L 46 66 L 70 35"
+                      stroke-width="8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="text-right space-y-2">
+                  <h3 class="font-bold text-[var(--dark-navy)]">
+                    تجربه و تخصص
+                  </h3>
+                  <p class="text-[var(--secondary-text-color)]">
+                    تیم حرفه ای با سال تجربه طراحی و توسعه
+                  </p>
+                </div>
+              </div>
+              <div
+                class="w-11/12 flex items-center justify-start gap-4 border-1 border-dotted border-zinc-200 px-10 py-2 rounded-xl shadow-md"
+              >
+                <div class="">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 100 100"
+                    class="size-8 fill-none stroke-[var(--light-lime)]"
+                  >
+                    <circle cx="50" cy="50" r="40" stroke-width="6" />
+                    <path
+                      d="M 32 52 L 46 66 L 70 35"
+                      stroke-width="8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="text-right space-y-2">
+                  <h3 class="font-bold text-[var(--dark-navy)]">
+                    پشتیبانی همه ساعته
+                  </h3>
+                  <p class="text-[var(--secondary-text-color)]">
+                    در تمام مراحل پروژه همراه شما هستیم
+                  </p>
+                </div>
+              </div>
+              <div
+                class="w-11/12 flex items-center justify-start gap-4 border-1 border-dotted border-zinc-200 px-10 py-2 rounded-xl shadow-md"
+              >
+                <div class="">
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    viewBox="0 0 100 100"
+                    class="size-8 fill-none stroke-[var(--light-lime)]"
+                  >
+                    <circle cx="50" cy="50" r="40" stroke-width="6" />
+                    <path
+                      d="M 32 52 L 46 66 L 70 35"
+                      stroke-width="8"
+                      stroke-linecap="round"
+                      stroke-linejoin="round"
+                    />
+                  </svg>
+                </div>
+                <div class="text-right space-y-2">
+                  <h3 class="font-bold text-[var(--dark-navy)]">
+                    قیمت گذاری شفاف
+                  </h3>
+                  <p class="text-[var(--secondary-text-color)]">
+                    بدون هزینه پنهان و با منصفانه ترین قیمت
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- نمونه کار ها -->
+      <section id="portfolio" class="container max-w-[1700px] mx-auto w-11/12 py-8">
+        <div class="w-full flex flex-col items-center gap-10 mx-auto">
+          <div class="flex items-center gap-2">
+            <span class="size-2 rounded-full bg-(--light-lime)"></span>
+            <h2 class="font-bold text-3xl">
+              <span class="text-(--dark-navy)">نمونه کارهای </span>
+              <span class="text-(--medium-purple)">پیناوب</span>
+            </h2>
+          </div>
+          <div class="relative w-full min-w-0 px-0">
+            <!-- دکمه سمت راست: برگشت به عقب -->
+            <button
+              type="button"
+              onclick="document.getElementById('portfolioSlider').scrollBy({left: 200, behavior: 'smooth'})"
+              class="absolute -right-0 max-md:-right-0 top-[140px] z-10 size-10 max-md:size-9 max-sm:size-8 rounded-full flex items-center justify-center bg-[var(--medium-purple)] text-white transition-all duration-300 shadow-lg cursor-pointer"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="size-4 max-sm:size-3"
+                viewBox="0 0 320 512"
+                fill="currentColor"
+              >
+                <path
+                  d="M310.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-192 192c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L242.7 256 73.4 86.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l192 192z"
+                />
+              </svg>
+            </button>
+            <!-- دکمه سمت چپ: رفتن به جلو -->
+            <button
+              type="button"
+              onclick="document.getElementById('portfolioSlider').scrollBy({left: -200, behavior: 'smooth'})"
+              class="absolute -left-0 max-md:-left-0 top-[140px] z-10 size-10 max-md:size-9 max-sm:size-8 rounded-full flex items-center justify-center bg-[var(--medium-purple)] text-white transition-all duration-300 shadow-lg cursor-pointer"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                class="size-4 max-sm:size-3"
+                viewBox="0 0 320 512"
+                fill="currentColor"
+              >
+                <path
+                  d="M9.4 278.6c-12.5-12.5-12.5-32.8 0-45.3l192-192c12.5-12.5 32.8-12.5 45.3 0s12.5 32.8 0 45.3L77.3 256l169.4 169.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0l-192-192z"
+                />
+              </svg>
+            </button>
+            <div id="portfolioSlider" dir="ltr" class="flex items-center gap-5 lg:[direction:rtl] overflow-x-auto scroll-smooth [-ms-overflow-style:'none'] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden py-5">
+              <a href="#" class="relative min-w-75 h-78 bg-red-500 overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+                <div class="w-full">
+                  <img class="w-80 h-50" src="./assets/img/arya.jpeg" alt="">
+                </div>
+                <div class="absolute bottom-0 w-full h-30 bg-white px-5 py-3 rounded-lg">
+                  <div class="text-(--medium-purple) text-lg font-bold">کافه رستوران آریا</div>
+                  <div class="flex flex-col">
+                    <span class="text-sm text-zinc-500">طراحی سایت کافه رستوران با تمرکز بر</span>
+                    <span class="text-sm text-zinc-500">نمایش منوی آنلاین و تجربه کاربری جذاب.</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="w-2"></span>
+                    <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                      <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                        <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="absolute -top-5 bg-(--light-lime) rounded-full px-3 py-1 w-fit text-xs flex items-center justify-center gap-2">
+                    <svg class="size-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="9" cy="21" r="1"></circle>
+                      <circle cx="20" cy="21" r="1"></circle>
+                      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                     کافه رستوران
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="relative min-w-75 h-78 bg-red-500 overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+                <div class="w-full">
+                  <img class="w-80 h-50" src="./assets/img/notrino.jpeg" alt="">
+                </div>
+                <div class="absolute bottom-0 w-full h-30 bg-white px-5 py-3 rounded-lg">
+                  <div class="text-(--medium-purple) text-lg font-bold">فروشگاه لوازم جانبی </div>
+                  <div class="flex flex-col">
+                    <span class="text-sm text-zinc-500">تجربه فروشگاه اینترنتی با تجربه کابر</span>
+                    <span class="text-sm text-zinc-500">ساده و فرایند خرید سریع</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="w-2"></span>
+                    <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                      <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                        <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="absolute -top-5 bg-(--light-lime) rounded-full px-3 py-1 w-fit text-xs flex items-center justify-center gap-2">
+                    <svg class="size-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="9" cy="21" r="1"></circle>
+                      <circle cx="20" cy="21" r="1"></circle>
+                      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    فروشگاه اینترنتی
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="relative min-w-75 h-78 bg-red-500 overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+                <div class="w-full">
+                  <img class="w-80 h-50" src="./assets/img/arya.jpeg" alt="">
+                </div>
+                <div class="absolute bottom-0 w-full h-30 bg-white px-5 py-3 rounded-lg">
+                  <div class="text-(--medium-purple) text-lg font-bold">کافه رستوران آریا</div>
+                  <div class="flex flex-col">
+                    <span class="text-sm text-zinc-500">طراحی سایت کافه رستوران با تمرکز بر</span>
+                    <span class="text-sm text-zinc-500">نمایش منوی آنلاین و تجربه کاربری جذاب.</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="w-2"></span>
+                    <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                      <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                        <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="absolute -top-5 bg-(--light-lime) rounded-full px-3 py-1 w-fit text-xs flex items-center justify-center gap-2">
+                    <svg class="size-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="9" cy="21" r="1"></circle>
+                      <circle cx="20" cy="21" r="1"></circle>
+                      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                     کافه رستوران
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="relative min-w-75 h-78 bg-red-500 overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+                <div class="w-full">
+                  <img class="w-80 h-50" src="./assets/img/shahkar.jpeg" alt="">
+                </div>
+                <div class="absolute bottom-0 w-full h-30 bg-white px-5 py-3 rounded-lg">
+                  <div class="text-(--medium-purple) text-lg font-bold">فروشگاه چاپ بنر</div>
+                  <div class="flex flex-col">
+                    <span class="text-sm text-zinc-500">تجربه فروشگاه اینترنتی با تجربه کابر</span>
+                    <span class="text-sm text-zinc-500">ساده و فرایند خرید سریع</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="w-2"></span>
+                    <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                      <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                        <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="absolute -top-5 bg-(--light-lime) rounded-full px-3 py-1 w-fit text-xs flex items-center justify-center gap-2">
+                    <svg class="size-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="9" cy="21" r="1"></circle>
+                      <circle cx="20" cy="21" r="1"></circle>
+                      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    فروشگاه اینترنتی
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="relative min-w-75 h-78 bg-red-500 overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+                <div class="w-full">
+                  <img class="w-80 h-50" src="./assets/img/shahkar.jpeg" alt="">
+                </div>
+                <div class="absolute bottom-0 w-full h-30 bg-white px-5 py-3 rounded-lg">
+                  <div class="text-(--medium-purple) text-lg font-bold">فروشگاه چاپ بنر</div>
+                  <div class="flex flex-col">
+                    <span class="text-sm text-zinc-500">تجربه فروشگاه اینترنتی با تجربه کابر</span>
+                    <span class="text-sm text-zinc-500">ساده و فرایند خرید سریع</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="w-2"></span>
+                    <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                      <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                        <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="absolute -top-5 bg-(--light-lime) rounded-full px-3 py-1 w-fit text-xs flex items-center justify-center gap-2">
+                    <svg class="size-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="9" cy="21" r="1"></circle>
+                      <circle cx="20" cy="21" r="1"></circle>
+                      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    فروشگاه اینترنتی
+                  </div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- منابع -->
+      <section
+        class="container max-w-[1700px] mx-auto w-11/12 flex justify-center items-center"
+      >
+        <div
+          class="w-full grid grid-cols-4 max-[850px]:grid-cols-2 max-[550px]:grid-cols-1 gap-5"
+        >
+          <div class="flex flex-col gap-4 justify-center items-start">
+            <span class="font-bold text-3xl">منابع آموزشی</span>
+            <span class="font-medium text-2xl text-(--dark-purple)"
+              >مقالات</span
+            >
+            <span class="text-(--medium-purple) font-normal text-[14px]"
+              >دانش،تجربه و راهکارهای عملی برای رشد کسب و کار شما</span
+            >
+            <button class="flex justify-center gap-1">
+              <a class="text-(--dark-purple) font-semibold text-nowrap" href="#"
+                >مشاهده همه مقالات</a
+              >
+              <svg
+                class=""
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#303385"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M19 12H5M12 19l-7-7 7-7"></path>
+              </svg>
+            </button>
+          </div>
+          <div
+            class="h-65 max-[1072px]:h-55 max-[850px]:h-70 max-[640px]:h-55 max-[550px]:h-70 mx-auto w-full bg-[#F5F5F5] shadow relative rounded-2xl"
+          >
+            <img
+              class="rounded-t-2xl w-full max-[850px]:h-50 max-[640px]:h-40 max-[550px]:h-50"
+              src="./assets/img/resorse-1.png"
+              alt=""
+            />
+
+            <div
+              class="absolute w-fit py-1 px-2 bg-[#dfff00] rounded-3xl top-5 right-3 flex justify-center items-center"
+            >
+              <span class="text-nowrap font-semibold text-[14px]"
+                >دیجیتال مارکتینگ</span
+              >
+            </div>
+            <div
+              class="w-10/12 h-35 max-[1072px]:h-30 bg-(--white) shadow absolute bottom-5 rounded-2xl flex flex-col justify-center items-start gap-5 p-3"
+            >
+              <span
+                class="text-(--dark-purple) font-medium line-clamp-2 max-[1072px]:text-[14px]"
+                >چگونه با تبلیغات هدفمند رول خود را افزایش دهیم؟</span
+              >
+              <span
+                class="text-(--medium-purple) font-medium max-[1072px]:text-[14px]"
+                >6دقیقه مطالعه</span
+              >
+            </div>
+            <div class="absolute left-3 bottom-6">
+              <svg
+                class="mt-1"
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#303385"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M19 12H5M12 19l-7-7 7-7"></path>
+              </svg>
+            </div>
+          </div>
+
+          <div
+            class="h-65 max-[1072px]:h-55 max-[850px]:h-70 max-[640px]:h-55 max-[550px]:h-70 mx-auto w-full bg-[#F5F5F5] shadow relative rounded-2xl"
+          >
+            <img
+              class="rounded-t-2xl w-full max-[850px]:h-50 max-[640px]:h-40 max-[550px]:h-50"
+              src="./assets/img/resorse-2.png"
+              alt=""
+            />
+
+            <div
+              class="absolute w-fit py-1 px-2 bg-[#dfff00] rounded-2xl top-5 right-3 flex justify-center items-center"
+            >
+              <span class="text-nowrap font-semibold text-[14px]"
+                >دیجیتال مارکتینگ</span
+              >
+            </div>
+            <div
+              class="w-10/12 h-35 max-[1072px]:h-30 bg-(--white) shadow absolute bottom-5 rounded-2xl flex flex-col justify-center items-start gap-5 p-3"
+            >
+              <span
+                class="text-(--dark-purple) font-medium line-clamp-2 max-[1072px]:text-[14px]"
+                >چگونه با تبلیغات هدفمند رول خود را افزایش دهیم؟</span
+              >
+              <span
+                class="text-(--medium-purple) font-medium max-[1072px]:text-[14px]"
+                >6دقیقه مطالعه</span
+              >
+            </div>
+            <div class="absolute left-3 bottom-6">
+              <svg
+                class="mt-1"
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#303385"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M19 12H5M12 19l-7-7 7-7"></path>
+              </svg>
+            </div>
+          </div>
+
+          <div
+            class="h-65 max-[1072px]:h-55 max-[850px]:h-70 max-[640px]:h-55 max-[550px]:h-70 mx-auto w-full bg-[#F5F5F5] shadow relative rounded-2xl"
+          >
+            <img
+              class="rounded-t-2xl w-full max-[850px]:h-50 max-[640px]:h-40 max-[550px]:h-50"
+              src="./assets/img/resorse-3.png"
+              alt=""
+            />
+
+            <div
+              class="absolute w-fit py-1 px-2 bg-[#dfff00] rounded-2xl top-5 right-3 flex justify-center items-center"
+            >
+              <span class="text-nowrap font-semibold text-[14px]"
+                >دیجیتال مارکتینگ</span
+              >
+            </div>
+            <div
+              class="w-10/12 h-35 max-[1072px]:h-30 bg-(--white) shadow absolute bottom-5 rounded-2xl flex flex-col justify-center items-start gap-5 p-3"
+            >
+              <span
+                class="text-(--dark-purple) font-medium line-clamp-2 max-[1072px]:text-[14px]"
+                >چگونه با تبلیغات هدفمند رول خود را افزایش دهیم؟</span
+              >
+              <span
+                class="text-(--medium-purple) font-medium max-[1072px]:text-[14px]"
+                >6دقیقه مطالعه</span
+              >
+            </div>
+            <div class="absolute left-3 bottom-6">
+              <svg
+                class="mt-1"
+                xmlns="http://www.w3.org/2000/svg"
+                width="22"
+                height="22"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#303385"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M19 12H5M12 19l-7-7 7-7"></path>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </section>
+      <!-- نظرات -->
+      <section dir="rtl" class="w-full pt-[26px] pb-[26px]">
+        <div
+          class="w-full mx-auto relative bg-[#f7f6ff] lg:bg-transparent rounded-none"
+        >
+          <img
+            src="assets/img/file_00000000f45881f4b3620288ace935c1.png"
+            alt="background"
+            class="hidden lg:block w-full h-auto object-cover"
+          />
+          <div
+            class="relative lg:absolute lg:inset-0 flex flex-col items-center justify-start pt-8 px-4"
+          >
+            <h2
+              class="text-2xl sm:text-3xl font-bold text-[#303385] text-center"
+            >
+              نظرات مشتریان
+            </h2>
+            <p class="mt-2 text-sm sm:text-md text-[#9a8df2] text-center">
+              نظرات مشتریان ما، انگیزه‌ای برای ادامه مسیر است.
+            </p>
+          </div>
+
+          <div
+            class="container max-w-[1700px] mx-auto w-11/12 relative lg:absolute lg:inset-0 flex flex-row lg:flex-row gap-6 lg:gap-8 items-center justify-start lg:justify-center pb-4 mt-6 lg:mt-10 overflow-x-auto lg:overflow-visible no-scrollbar"
+          >
+            <div
+              class="w-[350px] sm:w-[370px] lg:w-[27%] lg:max-w-none flex-shrink-0 bg-white rounded-[35px] p-4 shadow shadow-lg"
+            >
+              <div
+                class="flex flex-row items-center justify-between px-4 sm:px-6 py-3"
+              >
+                <div class="flex flex-col gap-2">
+                  <h5 class="text-sm font-bold text-[#303385]">رضا کریمی</h5>
+                  <h6 class="text-xs text-[#303385]">مشتری فروشگاهی</h6>
+                </div>
+                <img
+                  src="assets/img/images (4).jpg"
+                  class="w-14 h-14 lg:w-15 lg:h-15 border border-gray-300 object-cover rounded-full"
+                />
+              </div>
+              <div class="flex items-center gap-2 lg:gap-0 px-3 sm:px-5">
+                <div
+                  class="w-12 h-12 bg-[#9a8df2] rounded-full flex items-center justify-center shrink-0 cursor-pointer"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 384 512"
+                  >
+                    <path
+                      d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"
+                      fill="#fff"
+                    />
+                  </svg>
+                </div>
+                <div
+                  class="flex items-center gap-3 px-4 py-3 bg-white/5 border border-white/10 rounded-2xl w-full sm:w-[260px]"
+                >
+                  <div
+                    class="flex items-center gap-[2px] h-8 flex-1 overflow-hidden"
+                  >
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                  </div>
+                  <span class="text-[11px] text-gray-400 whitespace-nowrap">
+                    02:48
+                  </span>
+                </div>
+              </div>
+              <p class="text-[#303385] text-md w-full py-3 px-2 line-clamp-3">
+                ما از کیفیت کار و تعهد تیم پیناوب خیلی راضی هستیم. تجربه متفاوت
+                و حرفه ای داشتیم .
+              </p>
+              <div class="flex flex-row gap-0.5 px-2">
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+
+            <div
+              class="w-[350px] sm:w-[320px] lg:w-[27%] lg:max-w-none flex-shrink-0 bg-white rounded-[35px] p-4 shadow shadow-lg"
+            >
+              <div
+                class="flex flex-row items-center justify-between px-4 sm:px-6 py-3"
+              >
+                <div class="flex flex-col gap-2">
+                  <h5 class="text-sm font-bold text-[#303385]">سارا احمدی</h5>
+                  <h6 class="text-xs text-[#303385]">مشتری سایت</h6>
+                </div>
+                <img
+                  src="assets/img/3d-illustration-of-smiling-people-close-up-portraits-Top-3.jpg"
+                  class="w-14 h-14 lg:w-15 lg:h-15 border border-gray-300 object-cover rounded-full"
+                />
+              </div>
+              <div class="flex items-center gap-2 lg:gap-0 px-3 sm:px-5">
+                <div
+                  class="w-12 h-12 bg-[#9a8df2] rounded-full flex items-center justify-center shrink-0 cursor-pointer"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 384 512"
+                  >
+                    <path
+                      d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"
+                      fill="#fff"
+                    />
+                  </svg>
+                </div>
+                <div
+                  class="flex items-center gap-3 px-4 py-3 bg-white/5 border border-white/10 rounded-2xl w-full sm:w-[260px]"
+                >
+                  <div
+                    class="flex items-center gap-[2px] h-8 flex-1 overflow-hidden"
+                  >
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                  </div>
+                  <span class="text-[11px] text-gray-400 whitespace-nowrap">
+                    02:48
+                  </span>
+                </div>
+              </div>
+              <p class="text-[#303385] text-md w-full py-3 px-2 line-clamp-3">
+                طراحی سایت ما فوق العاده بود، و دقیقا طبق خواسته هامون انجام شد
+                و پشتیبانی همیشه در دسترس بود .
+              </p>
+              <div class="flex flex-row gap-0.5 px-2">
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+
+            <div
+              class="w-[350px] sm:w-[320px] lg:w-[27%] lg:max-w-none flex-shrink-0 bg-white rounded-[35px] p-4 shadow shadow-lg"
+            >
+              <div
+                class="flex flex-row items-center justify-between px-4 sm:px-6 py-3"
+              >
+                <div class="flex flex-col gap-2">
+                  <h5 class="text-sm font-bold text-[#303385]">محمد یوسفی</h5>
+                  <h6 class="text-xs text-[#303385]">مدیر فروشگاه آنلاین</h6>
+                </div>
+                <img
+                  src="assets/img/3d-illustration-of-smiling-people-close-up-portraits-Top-2.jpg"
+                  class="w-14 h-14 lg:w-15 lg:h-15 border border-gray-300 object-cover rounded-full"
+                />
+              </div>
+              <div class="flex items-center gap-2 lg:gap-0 px-3 sm:px-5">
+                <div
+                  class="w-12 h-12 bg-[#9a8df2] rounded-full flex items-center justify-center shrink-0 cursor-pointer"
+                >
+                  <svg
+                    xmlns="http://www.w3.org/2000/svg"
+                    width="18"
+                    height="18"
+                    viewBox="0 0 384 512"
+                  >
+                    <path
+                      d="M73 39c-14.8-9.1-33.4-9.4-48.5-.9S0 62.6 0 80V432c0 17.4 9.4 33.4 24.5 41.9s33.7 8.1 48.5-.9L361 297c14.3-8.7 23-24.2 23-41s-8.7-32.2-23-41L73 39z"
+                      fill="#fff"
+                    />
+                  </svg>
+                </div>
+                <div
+                  class="flex items-center gap-3 px-4 py-3 bg-white/5 border border-white/10 rounded-2xl w-full sm:w-[260px]"
+                >
+                  <div
+                    class="flex items-center gap-[2px] h-8 flex-1 overflow-hidden"
+                  >
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-8 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-4 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-6 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-3 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-7 bg-[#9a8df2] rounded-full"></span>
+                    <span class="w-[2px] h-5 bg-[#9a8df2] rounded-full"></span>
+                  </div>
+                  <span class="text-[11px] text-gray-400 whitespace-nowrap">
+                    02:48
+                  </span>
+                </div>
+              </div>
+              <p class="text-[#303385] text-md w-full py-3 px-2 line-clamp-3">
+                همکاری با پیناوب واقعا عالی بود، پشتبانی سریع و حرفه ای شون مارو
+                خیلی راضی کرد پیشنهاد میکنم باهشون همکاری کنید.
+              </p>
+              <div class="flex flex-row gap-0.5 px-2">
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+                <svg
+                  class="h-5 w-5 text-yellow-300"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                >
+                  <path
+                    d="M10 1.5l2.6 5.27 5.82.85-4.21 4.1.99 5.8L10 14.9l-5.2 2.73.99-5.8-4.21-4.1 5.82-.85L10 1.5z"
+                  ></path>
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <div
+            class="relative lg:absolute lg:inset-0 custom-dots-container flex items-center justify-center lg:top-100 gap-3 mt-4 lg:mt-8 pb-4 lg:pb-0"
+          >
+            <button
+              class="dot-btn w-3.5 h-3.5 rounded-full bg-[#9a8df2] shadow-sm transition-all duration-300 hover:bg-[#9a8df2]/80"
+              data-index="0"
+              aria-label="اسلاید ۱"
+            ></button>
+            <button
+              class="dot-btn w-3 h-3 rounded-full bg-gray-300 transition-all duration-300 hover:bg-[#9a8df2]/60"
+              data-index="1"
+              aria-label="اسلاید ۲"
+            ></button>
+            <button
+              class="dot-btn w-3 h-3 rounded-full bg-gray-300 transition-all duration-300 hover:bg-[#9a8df2]/60"
+              data-index="2"
+              aria-label="اسلاید ۳"
+            ></button>
+          </div>
+
+          <button
+            class="carousel-next-btn hidden lg:flex absolute top-1/2 -translate-y-1/2 z-10 w-11 h-11 md:w-12 md:h-12 rounded-full bg-white/90 shadow-md border border-gray-200 items-center justify-center cursor-pointer hover:bg-white hover:shadow-lg transition-all duration-200 text-[#303385] left-[5%]"
+            aria-label="بعدی"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="2.5"
+              stroke="currentColor"
+              class="w-5 h-5 md:w-6 md:h-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M15.5 19l-7-7 7-7"
+              />
+            </svg>
+          </button>
+
+          <button
+            class="carousel-prev-btn hidden lg:flex absolute top-1/2 -translate-y-1/2 z-10 w-11 h-11 md:w-12 md:h-12 rounded-full bg-white/90 shadow-md border border-gray-200 items-center justify-center cursor-pointer hover:bg-white hover:shadow-lg transition-all duration-200 text-[#303385] right-[5%]"
+            aria-label="قبلی"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              fill="none"
+              viewBox="0 0 24 24"
+              stroke-width="2.5"
+              stroke="currentColor"
+              class="w-5 h-5 md:w-6 md:h-6"
+            >
+              <path
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                d="M8.5 5l7 7-7 7"
+              />
+            </svg>
+          </button>
+        </div>
+      </section>
+      <!-- تحول در کسب و کار -->
+      <section
+        class="container max-w-[1700px] mx-auto w-11/12 flex justify-center items-center py-8"
+      >
+        <div
+          class="w-full p-4 bg-[#1b1640] flex flex-col lg:flex-row justify-between items-center shadow rounded-2xl"
+        >
+          <div class="flex flex-col w-[90%] lg:w-6/12 gap-3 lg:mr-20">
+            <span class="font-bold text-3xl text-(--white)"
+              >آماده اید کسب و کار خود را متحول کنید؟</span
+            >
+            <span class="text-xl text-(--white)"
+              >همین حالا اولین قدم را بردارید،ما در کنار شما هستیم</span
+            >
+            <div class="relative flex justify-end bottom-2">
+              <button class="flex gap-2 w-30 bg-[#dfff00] rounded-2xl p-2">
+                <span class="font-bold text-lg text-nowrap">شروع کنید</span>
+                <svg
+                  class="mt-1"
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="22"
+                  height="22"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="black"
+                  stroke-width="2.5"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M19 12H5M12 19l-7-7 7-7"></path>
+                </svg>
+              </button>
+            </div>
+          </div>
+          <img
+            class="w-80"
+            src="./assets/img/file_0000000076008243aa3a21d985bc965d.png"
+            alt=""
+          />
+        </div>
+      </section>
+    </main>
+    <!-- max-lg:flex-col-reverse -->
+    <footer class="container max-w-[1700px] mx-auto w-11/12 flex justify-center items-center">
+      <div
+        class="w-full flex max-lg:justify-between max-md:justify-around max-sm:flex-col gap-3"
+      >
+        <div
+          class="w-3/12 max-md:w-[50%] max-sm:w-full py-5 flex flex-col items-center gap-5"
+        >
+          <div class="flex w-full justify-start">
+            <div class="flex">
+              <span class="">pinaweb</span>
+              <img
+                class="size-7"
+                src="./assets/img/file_0000000083fc81f4bf1b3a959cc9426e.png"
+                alt=""
+              />
+            </div>
+          </div>
+
+          <p class="text-(--medium-purple)">
+            پیناوب،همراه همیشگی شما در کسب و کارها که نمیدونم برای بقیش چی
+            بنویسم این متن صرفا
+          </p>
+
+          <div
+            class="w-full flex gap-4 justify-start max-sm:justify-center items-center"
+          >
+            <a
+              href=""
+              class="w-9 h-9 rounded-full border bg-[#f5f5f5] border-[#303385] flex justify-center items-center"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#303385"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="size-5 feather feather-mail"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                ></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </a>
+            <a
+              href="#"
+              class="w-9 h-9 rounded-full border bg-[#f5f5f5] border-[#303385] flex justify-center items-center"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#303385"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                data-lucide="send"
+                aria-hidden="true"
+                class="size-5 lucide lucide-send"
+              >
+                <path
+                  d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"
+                ></path>
+                <path d="m21.854 2.147-10.94 10.939"></path>
+              </svg>
+            </a>
+            <a
+              href="#"
+              class="w-9 h-9 rounded-full border bg-[#f5f5f5] border-[#303385] flex justify-center items-center"
+            >
+              <svg
+                class="size-5"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#303385"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"
+                ></path>
+              </svg>
+            </a>
+            <a
+              href="#"
+              class="w-9 h-9 rounded-full border bg-[#f5f5f5] border-[#303385] flex justify-center items-center"
+            >
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                fill="#303385"
+                stroke="#303385"
+                viewBox="0 0 448 512"
+                class="size-5 group-hover:fill-[#e9b35f] transition-all duration-300"
+              >
+                <path
+                  d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"
+                ></path>
+              </svg>
+            </a>
+          </div>
+        </div>
+        <div
+          class="w-2/12 max-md:w-[50%] max-sm:w-full p-5 px-1 flex max-md:justify-center"
+        >
+          <div class="flex items-start flex-col gap-5">
+            <span class="font-bold text-(--dark-purple) text-nowrap text-xl"
+              >اطلاعات تماس</span
+            >
+            <div class="flex items-center gap-2">
+              <svg
+                class="size-[18px] rotate-250"
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#303385"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"
+                ></path>
+              </svg>
+              <span class="text-sm text-(--medium-purple)">021-123456</span>
+            </div>
+            <div class="flex items-center gap-1">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#303385"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="size-[18px] feather feather-mail"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                ></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+              <span class="text-sm text-(--medium-purple)"
+                >najafimasoumeh29@</span
+              >
+            </div>
+            <div class="flex items-center gap-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#303385"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="size-[18px] feather feather-map-pin"
+              >
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
+                <circle cx="12" cy="10" r="3"></circle>
+              </svg>
+              <span class="text-sm text-nowrap text-(--medium-purple)"
+                >تهران،خیابان آزادی</span
+              >
+            </div>
+          </div>
+        </div>
+        <div class="w-2/12 p-5 flex flex-col gap-5 max-md:hidden">
+          <span class="font-bold text-(--dark-purple) text-nowrap text-xl"
+            >دسترسی سریع</span
+          >
+          <div class="flex flex-col gap-3">
+            <span class="text-sm text-(--medium-purple) font-medium"
+              >نمونه کارها</span
+            >
+            <span class="text-sm text-(--medium-purple) font-medium"
+              >آموزش و منابع</span
+            >
+            <span class="text-sm text-(--medium-purple) font-medium"
+              >درباره ما</span
+            >
+            <span class="text-sm text-(--medium-purple) font-medium"
+              >وبلاگ</span
+            >
+            <span class="text-sm text-(--medium-purple) font-medium"
+              >تماس با ما</span
+            >
+          </div>
+        </div>
+        <div class="w-2/12 p-5 flex flex-col gap-3 max-md:hidden">
+          <span class="font-bold text-(--dark-purple) text-nowrap text-xl"
+            >خدمات</span
+          >
+          <span class="text-sm text-(--medium-purple) text-nowrap font-medium"
+            >طراحی سایت</span
+          >
+          <span class="text-sm text-(--medium-purple) text-nowrap font-medium"
+            >فروشگاه اینترنتی</span
+          >
+          <span class="text-sm text-(--medium-purple) text-nowrap font-medium"
+            >رشد کسب و کار</span
+          >
+          <span class="text-sm text-(--medium-purple) text-nowrap font-medium"
+            >تبلیغات و مارکتینگ</span
+          >
+          <span class="text-sm text-(--medium-purple) text-nowrap font-medium"
+            >سئو و تولید محتوا</span
+          >
+        </div>
+        <div class="w-3/12 p-5 flex flex-col gap-6 max-lg:hidden">
+          <span class="font-bold text-(--dark-purple) text-xl"
+            >خبرنامه پیناوب</span
+          >
+          <span class="text-(--medium-purple)"
+            >جدیدترین مطالب و آموزش هارا دریافت کنید</span
+          >
+          <div class="relative">
+            <input
+              class="w-60 p-2 border rounded-3xl placeholder:text-(--medium-purple) border-(--medium-purple)"
+              type="text"
+              placeholder="ایمیل خود را وارد کنید"
+            />
+            <div class="absolute top-2 left-2">
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="#303385"
+                stroke-width="1.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="feather feather-mail"
+              >
+                <path
+                  d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"
+                ></path>
+                <polyline points="22,6 12,13 2,6"></polyline>
+              </svg>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <script src="./assets/js/hamberger.js"></script>
+  </body>
 </html>
