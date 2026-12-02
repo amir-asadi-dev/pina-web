@@ -4,11 +4,9 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>pinaweb</title>
-    <link rel="stylesheet" href="./assets/css/fontiran.css" />
-    <link rel="stylesheet" href="./assets/css/style.css" />
-    <!-- <script src="./assets/js/tailwind.js"></script> -->
-     <script src="./assets/js/tailwind.js"></script>
-    <link rel="Icon" href="./assets/img/logo.png" />
+    <script src="{{asset('assets/js/tailwind.js')}}"></script>
+    <script src="{{asset('assets/js/jquery.js')}}"></script>
+    <link rel="stylesheet" href="{{asset('assets/css/style.css')}}">
   </head>
 
   <body class="bg-[#F9FAFC] pb-10 relative">
@@ -404,7 +402,7 @@
               <div class="mt-[10px]">
                 <p class="text-center">
                   قبلا ثبت نام کرده اید؟
-                  <a class="text-[#38b6ff]" href="{{route('login')}}"> ورود </a>
+                  <a class="text-[#38b6ff]" href="#"> ورود </a>
                 </p>
               </div>
             </form>
@@ -1645,7 +1643,7 @@
               </svg>
             </button>
             <div id="portfolioSlider" dir="ltr" class="flex items-center gap-5 lg:[direction:rtl] overflow-x-auto scroll-smooth [-ms-overflow-style:'none'] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden py-5">
-              <a href="#" class="relative min-w-75 h-78 bg-red-500 overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+              <a href="#" class="relative min-w-75 h-78  overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
                 <div class="w-full">
                   <img class="w-80 h-50" src="./assets/img/arya.jpeg" alt="">
                 </div>
@@ -1673,7 +1671,7 @@
                   </div>
                 </div>
               </a>
-              <a href="#" class="relative min-w-75 h-78 bg-red-500 overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+              <a href="#" class="relative min-w-75 h-78  overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
                 <div class="w-full">
                   <img class="w-80 h-50" src="./assets/img/notrino.jpeg" alt="">
                 </div>
@@ -1701,7 +1699,7 @@
                   </div>
                 </div>
               </a>
-              <a href="#" class="relative min-w-75 h-78 bg-red-500 overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+              <a href="#" class="relative min-w-75 h-78  overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
                 <div class="w-full">
                   <img class="w-80 h-50" src="./assets/img/arya.jpeg" alt="">
                 </div>
@@ -1729,7 +1727,7 @@
                   </div>
                 </div>
               </a>
-              <a href="#" class="relative min-w-75 h-78 bg-red-500 overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+              <a href="#" class="relative min-w-75 h-78  overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
                 <div class="w-full">
                   <img class="w-80 h-50" src="./assets/img/shahkar.jpeg" alt="">
                 </div>
@@ -1757,7 +1755,7 @@
                   </div>
                 </div>
               </a>
-              <a href="#" class="relative min-w-75 h-78 bg-red-500 overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+              <a href="#" class="relative min-w-75 h-78  overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
                 <div class="w-full">
                   <img class="w-80 h-50" src="./assets/img/shahkar.jpeg" alt="">
                 </div>
