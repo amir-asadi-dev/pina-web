@@ -7,149 +7,149 @@
     <script src="{{asset('assets/js/tailwind.js')}}"></script>
     <script src="{{asset('assets/js/jquery.js')}}"></script>
     <link rel="stylesheet" href="{{asset('assets/css/style.css')}}">
-</head>
+  </head>
 
 <body class="bg-[#F9FAFC] pb-10 relative">
 <header class="fixed container max-w-[1700px] mx-auto w-11/12 top-6 left-1/2 -translate-x-1/2 z-50 bg-white rounded-xl md:rounded-4xl flex flex-col border-1 border-zinc-200">
     <section class="relative w-full bg-white flex items-center justify-between px-5 md:px-10 py-3 rounded-xl md:rounded-t-4xl">
         <div class="flex md:hidden">
-            <div onclick="Hamberger('open',this)">
-                <svg class="fill-(--primary-purple)" xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256">
-                    <path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z">
-                    </path>
-                </svg>
-            </div>
-            <div class="fixed w-full -top-6.5 -right-5 sm:-right-8 z-20 transition-all ease-in duration-300 translate-x-200">
-                <div class="absolute z-30 w-[80%] h-[100vh] bg-zinc-100 rounded-lg">
-                    <div class="w-full h-1/12 flex items-center justify-between px-2 pt-3">
-                        <div class="w-3/12 flex items-satrt justify-start">
-                        </div>
-                        <a href="" class="w-5/12 flex flex-col items-center justify-center">
-                            <img class="max-w-29 w-29" src="./assets/img/pinalogo.png" alt=""/>
-                        </a>
-                        <div class="w-3/12 flex items-end justify-end">
-                        </div>
+          <div onclick="Hamberger('open',this)">
+              <svg class="fill-(--primary-purple)" xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="#000000" viewBox="0 0 256 256">
+                  <path d="M224,128a8,8,0,0,1-8,8H40a8,8,0,0,1,0-16H216A8,8,0,0,1,224,128ZM40,72H216a8,8,0,0,0,0-16H40a8,8,0,0,0,0,16ZM216,184H40a8,8,0,0,0,0,16H216a8,8,0,0,0,0-16Z">
+                  </path>
+              </svg>
+          </div>
+          <div class="fixed w-full -top-6.5 -right-5 sm:-right-8 z-20 transition-all ease-in duration-300 translate-x-200">
+              <div class="absolute z-30 w-[80%] h-[100vh] bg-zinc-100 rounded-lg">
+                  <div class="w-full h-1/12 flex items-center justify-between px-2 pt-3">
+                    <div class="w-3/12 flex items-satrt justify-start">
                     </div>
-                    <div class="w-full h-7/12 p-2 overflow-y-auto py-5">
-                        <ul class="w-full flex flex-col gap-5">
-                            <li class="w-full bg-(--primary-purple)/40 rounded-lg">
-                                <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
-                                    <div class="flex items-center justify-center gap-3">
-                                        <svg class="size-6 fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
-                                            <path d="M298.6 4c-6-5.3-15.1-5.3-21.2 0L5.4 244c-6.6 5.8-7.3 16-1.4 22.6s16 7.3 22.6 1.4L64 235V432c0 44.2 35.8 80 80 80H432c44.2 0 80-35.8 80-80V235l37.4 33c6.6 5.8 16.7 5.2 22.6-1.4s5.2-16.7-1.4-22.6L298.6 4zM96 432V206.7L288 37.3 480 206.7V432c0 26.5-21.5 48-48 48H368V320c0-17.7-14.3-32-32-32H240c-17.7 0-32 14.3-32 32V480H144c-26.5 0-48-21.5-48-48zm144 48V320h96V480H240z"/>
-                                        </svg>
-                                        <span class="text-sm text-white">خانه</span>
-                                    </div>
-                                    <svg class="size-3 transition-all duration-300 fill-white" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
-                                        <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-                                    </svg>
-                                </a>
-                            </li>
-                            <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
-                                <a href="a" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
-                                    <div class="flex items-center justify-center gap-3">
-                                        <svg class="size-5 fill-w(--primary-purple)group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
-                                            <path d="M156 32C100.6 32 48.8 46.6 27.1 53.6C10.3 59 0 74.5 0 91.1V403.5c0 26.1 24 44.2 48 40.2c19.8-3.3 54.8-7.7 100-7.7c54 0 97.5 25.5 112.5 35.6c7.5 5 16.8 8.4 27 8.4c11.5 0 21.6-4.2 29.3-9.9C330.2 460.3 369.1 436 428 436c47.7 0 80.5 4 99 7.2c23.9 4.1 49-13.8 49-40.6V91.1c0-16.5-10.3-32.1-27.1-37.5C527.2 46.6 475.4 32 420 32c-36.8 0-71.8 6.4-97.4 12.7c-12.8 3.2-23.5 6.3-30.9 8.7c-1.3 .4-2.6 .8-3.7 1.2c-1.1-.4-2.4-.8-3.7-1.2c-7.5-2.4-18.1-5.5-30.9-8.7C227.8 38.4 192.8 32 156 32zM264 97.3V417.9C238 404.2 196.8 388 148 388c-42.9 0-77.4 3.7-100 7.1V97.3C70.3 90.6 112.4 80 156 80c31.6 0 62.6 5.6 85.9 11.3c8.6 2.1 16.1 4.2 22.1 6zm48 319.2V97.3c6-1.8 13.5-3.9 22.1-6C357.4 85.6 388.4 80 420 80c43.6 0 85.7 10.6 108 17.3V394.7c-21.7-3.3-54.9-6.7-100-6.7c-51.4 0-90.8 15-116 28.6z"/>
-                                        </svg>
-                                        <span class="text-sm text-(--primary-purple)">خدمات</span>
-                                    </div>
-                                    <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
-                                        <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-                                    </svg>
-                                </a>
-                            </li>
-                            <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
-                                <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
-                                    <div class="flex items-center justify-center gap-3">
-                                        <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
-                                            <path d="M298.6 4c-6-5.3-15.1-5.3-21.2 0L5.4 244c-6.6 5.8-7.3 16-1.4 22.6s16 7.3 22.6 1.4L64 235V432c0 44.2 35.8 80 80 80H432c44.2 0 80-35.8 80-80V235l37.4 33c6.6 5.8 16.7 5.2 22.6-1.4s5.2-16.7-1.4-22.6L298.6 4zM96 432V206.7L288 37.3 480 206.7V432c0 26.5-21.5 48-48 48H368V320c0-17.7-14.3-32-32-32H240c-17.7 0-32 14.3-32 32V480H144c-26.5 0-48-21.5-48-48zm144 48V320h96V480H240z"/>
-                                        </svg>
-                                        <span class="text-sm text-(--primary-purple)">نمونه‌کار</span>
-                                    </div>
-                                    <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
-                                        <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-                                    </svg>
-                                </a>
-                            </li>
-                            <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
-                                <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
-                                    <div class="flex items-center justify-center gap-3">
-                                        <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
-                                            <path d="M298.6 4c-6-5.3-15.1-5.3-21.2 0L5.4 244c-6.6 5.8-7.3 16-1.4 22.6s16 7.3 22.6 1.4L64 235V432c0 44.2 35.8 80 80 80H432c44.2 0 80-35.8 80-80V235l37.4 33c6.6 5.8 16.7 5.2 22.6-1.4s5.2-16.7-1.4-22.6L298.6 4zM96 432V206.7L288 37.3 480 206.7V432c0 26.5-21.5 48-48 48H368V320c0-17.7-14.3-32-32-32H240c-17.7 0-32 14.3-32 32V480H144c-26.5 0-48-21.5-48-48zm144 48V320h96V480H240z"/>
-                                        </svg>
-                                        <span class="text-sm text-(--primary-purple)">طراحی سایت</span>
-                                    </div>
-                                    <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
-                                        <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-                                    </svg>
-                                </a>
-                            </li>
-                            <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
-                                <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
-                                    <div class="flex items-center justify-center gap-3">
-                                        <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
-                                            <path d="M365.1 32c-17.6 0-33.9 9-43.2 23.9l-45 72.1H288h80c26.5 0 48-21.5 48-48s-21.5-48-48-48h-2.9zm-130 96l-45-72.1C180.8 41 164.5 32 146.9 32H144c-26.5 0-48 21.5-48 48s21.5 48 48 48h80 11.1zM256 101l38.8-62c15.2-24.2 41.7-39 70.3-39H368c44.2 0 80 35.8 80 80c0 18-6 34.6-16 48h32c26.5 0 48 21.5 48 48v64c0 20.9-13.4 38.7-32 45.3V288 448c0 35.3-28.7 64-64 64H96c-35.3 0-64-28.7-64-64V288v-2.7C13.4 278.7 0 260.9 0 240V176c0-26.5 21.5-48 48-48H80C70 114.6 64 98 64 80C64 35.8 99.8 0 144 0h2.9c28.6 0 55.2 14.7 70.3 39L256 101zM144 160H48c-8.8 0-16 7.2-16 16v64c0 8.8 7.2 16 16 16H64 240V160H224 144zm128 0v96H448h16c8.8 0 16-7.2 16-16V176c0-8.8-7.2-16-16-16H368 288 272zM240 288H64V448c0 17.7 14.3 32 32 32H240V288zm32 192H416c17.7 0 32-14.3 32-32V288H272V480z"/>
-                                        </svg>
-                                        <span class="text-sm text-(--primary-purple)">درباره ما</span>
-                                    </div>
-                                    <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
-                                        <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-                                    </svg>
-                                </a>
-                            </li>
-                            <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
-                                <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
-                                    <div class="flex items-center justify-center gap-3">
-                                        <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                                            <path d="M160 96v32H288V96c0-35.3-28.7-64-64-64s-64 28.7-64 64zm-32 64H48c-8.8 0-16 7.2-16 16V416c0 35.3 28.7 64 64 64H352c35.3 0 64-28.7 64-64V176c0-8.8-7.2-16-16-16H320v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160H160v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160zm0-32V96c0-53 43-96 96-96s96 43 96 96v32h80c26.5 0 48 21.5 48 48V416c0 53-43 96-96 96H96c-53 0-96-43-96-96V176c0-26.5 21.5-48 48-48h80z"></path>
-                                        </svg>
-                                        <span class="text-sm text-(--primary-purple)">تماس با ما</span>
-                                    </div>
-                                    <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
-                                        <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-                                    </svg>
-                                </a>
-                            </li>
-                            <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
-                                <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
-                                    <div class="flex items-center justify-center gap-3">
-                                        <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
-                                            <path d="M160 96v32H288V96c0-35.3-28.7-64-64-64s-64 28.7-64 64zm-32 64H48c-8.8 0-16 7.2-16 16V416c0 35.3 28.7 64 64 64H352c35.3 0 64-28.7 64-64V176c0-8.8-7.2-16-16-16H320v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160H160v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160zm0-32V96c0-53 43-96 96-96s96 43 96 96v32h80c26.5 0 48 21.5 48 48V416c0 53-43 96-96 96H96c-53 0-96-43-96-96V176c0-26.5 21.5-48 48-48h80z"></path>
-                                        </svg>
-                                        <span class="text-sm text-(--primary-purple)">ادرس ما</span>
-                                    </div>
-                                    <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
-                                        <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
-                                    </svg>
-                                </a>
-                            </li>
-                        </ul>
+                    <a href="" class="w-5/12 flex flex-col items-center justify-center">
+                        <img class="max-w-29 w-29" src="./assets/img/pinalogo.png" alt=""/>
+                    </a>
+                    <div class="w-3/12 flex items-end justify-end">
                     </div>
-                    <div class="w-full h-3/12 p-2">
-                        <div class="w-full h-15 rounded-lg bg-(--primary-purple) flex items-center justify-center text-white gap-3 mb-5">
-                            <span class="text-lg">شروع یک پروژه</span>
-                        </div>
-                        <div class="flex flex-row items-center justify-around text-white text-[8px] sm:text-sm">
-                            <div class="w-15 sm:w-22 h-15 sm:h-22 bg-(--border-color) rounded-full flex flex-col items-center justify-center">
-                                <svg class="size-8" xmlns="http://www.w3.org/2000/svg" fill="#6D58E2" stroke="#6D58E2" viewBox="0 0 448 512">
-                                    <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path>
-                                </svg>
-                            </div>
-                            <div class="w-15 sm:w-22 h-15 sm:h-22 bg-(--border-color) rounded-full flex flex-col items-center justify-center">
-                                <svg class="size-8" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#6D58E2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-                                    <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
-                                </svg>
-                            </div>
-                            <div class="w-15 sm:w-22 h-15 sm:h-22 bg-(--border-color) rounded-full flex flex-col items-center justify-center">
-                                <svg class="size-8" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#6D58E2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="send" aria-hidden="true">
-                                    <path path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path>
-                                    <path d="m21.854 2.147-10.94 10.939"></path>
-                                </svg>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <div id="closs_Hamberger" onclick="Hamberger('close',this)" class="w-[115%] h-[100vh] bg-black/10 z-20 flex justify-end">
+                  </div>
+                  <div class="w-full h-7/12 p-2 overflow-y-auto py-5">
+                      <ul class="w-full flex flex-col gap-5">
+                          <li class="w-full bg-(--primary-purple)/40 rounded-lg">
+                              <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                      <svg class="size-6 fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                                          <path d="M298.6 4c-6-5.3-15.1-5.3-21.2 0L5.4 244c-6.6 5.8-7.3 16-1.4 22.6s16 7.3 22.6 1.4L64 235V432c0 44.2 35.8 80 80 80H432c44.2 0 80-35.8 80-80V235l37.4 33c6.6 5.8 16.7 5.2 22.6-1.4s5.2-16.7-1.4-22.6L298.6 4zM96 432V206.7L288 37.3 480 206.7V432c0 26.5-21.5 48-48 48H368V320c0-17.7-14.3-32-32-32H240c-17.7 0-32 14.3-32 32V480H144c-26.5 0-48-21.5-48-48zm144 48V320h96V480H240z"/>
+                                      </svg>
+                                      <span class="text-sm text-white">خانه</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-white" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                          <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
+                              <a href="a" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                     <svg class="size-5 fill-w(--primary-purple)group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                                         <path d="M156 32C100.6 32 48.8 46.6 27.1 53.6C10.3 59 0 74.5 0 91.1V403.5c0 26.1 24 44.2 48 40.2c19.8-3.3 54.8-7.7 100-7.7c54 0 97.5 25.5 112.5 35.6c7.5 5 16.8 8.4 27 8.4c11.5 0 21.6-4.2 29.3-9.9C330.2 460.3 369.1 436 428 436c47.7 0 80.5 4 99 7.2c23.9 4.1 49-13.8 49-40.6V91.1c0-16.5-10.3-32.1-27.1-37.5C527.2 46.6 475.4 32 420 32c-36.8 0-71.8 6.4-97.4 12.7c-12.8 3.2-23.5 6.3-30.9 8.7c-1.3 .4-2.6 .8-3.7 1.2c-1.1-.4-2.4-.8-3.7-1.2c-7.5-2.4-18.1-5.5-30.9-8.7C227.8 38.4 192.8 32 156 32zM264 97.3V417.9C238 404.2 196.8 388 148 388c-42.9 0-77.4 3.7-100 7.1V97.3C70.3 90.6 112.4 80 156 80c31.6 0 62.6 5.6 85.9 11.3c8.6 2.1 16.1 4.2 22.1 6zm48 319.2V97.3c6-1.8 13.5-3.9 22.1-6C357.4 85.6 388.4 80 420 80c43.6 0 85.7 10.6 108 17.3V394.7c-21.7-3.3-54.9-6.7-100-6.7c-51.4 0-90.8 15-116 28.6z"/>
+                                     </svg>
+                                     <span class="text-sm text-(--primary-purple)">خدمات</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                          <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
+                              <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                      <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                                          <path d="M298.6 4c-6-5.3-15.1-5.3-21.2 0L5.4 244c-6.6 5.8-7.3 16-1.4 22.6s16 7.3 22.6 1.4L64 235V432c0 44.2 35.8 80 80 80H432c44.2 0 80-35.8 80-80V235l37.4 33c6.6 5.8 16.7 5.2 22.6-1.4s5.2-16.7-1.4-22.6L298.6 4zM96 432V206.7L288 37.3 480 206.7V432c0 26.5-21.5 48-48 48H368V320c0-17.7-14.3-32-32-32H240c-17.7 0-32 14.3-32 32V480H144c-26.5 0-48-21.5-48-48zm144 48V320h96V480H240z"/>
+                                      </svg>
+                                      <span class="text-sm text-(--primary-purple)">نمونه‌کار</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                          <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
+                              <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                      <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 576 512">
+                                          <path d="M298.6 4c-6-5.3-15.1-5.3-21.2 0L5.4 244c-6.6 5.8-7.3 16-1.4 22.6s16 7.3 22.6 1.4L64 235V432c0 44.2 35.8 80 80 80H432c44.2 0 80-35.8 80-80V235l37.4 33c6.6 5.8 16.7 5.2 22.6-1.4s5.2-16.7-1.4-22.6L298.6 4zM96 432V206.7L288 37.3 480 206.7V432c0 26.5-21.5 48-48 48H368V320c0-17.7-14.3-32-32-32H240c-17.7 0-32 14.3-32 32V480H144c-26.5 0-48-21.5-48-48zm144 48V320h96V480H240z"/>
+                                      </svg>
+                                      <span class="text-sm text-(--primary-purple)">طراحی سایت</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                          <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
+                              <a href="{{route('document_about')}}" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                      <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+                                          <path d="M365.1 32c-17.6 0-33.9 9-43.2 23.9l-45 72.1H288h80c26.5 0 48-21.5 48-48s-21.5-48-48-48h-2.9zm-130 96l-45-72.1C180.8 41 164.5 32 146.9 32H144c-26.5 0-48 21.5-48 48s21.5 48 48 48h80 11.1zM256 101l38.8-62c15.2-24.2 41.7-39 70.3-39H368c44.2 0 80 35.8 80 80c0 18-6 34.6-16 48h32c26.5 0 48 21.5 48 48v64c0 20.9-13.4 38.7-32 45.3V288 448c0 35.3-28.7 64-64 64H96c-35.3 0-64-28.7-64-64V288v-2.7C13.4 278.7 0 260.9 0 240V176c0-26.5 21.5-48 48-48H80C70 114.6 64 98 64 80C64 35.8 99.8 0 144 0h2.9c28.6 0 55.2 14.7 70.3 39L256 101zM144 160H48c-8.8 0-16 7.2-16 16v64c0 8.8 7.2 16 16 16H64 240V160H224 144zm128 0v96H448h16c8.8 0 16-7.2 16-16V176c0-8.8-7.2-16-16-16H368 288 272zM240 288H64V448c0 17.7 14.3 32 32 32H240V288zm32 192H416c17.7 0 32-14.3 32-32V288H272V480z"/>
+                                      </svg>
+                                      <span class="text-sm text-(--primary-purple)">درباره ما</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                          <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
+                              <a href="{{route('document_phone')}}" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                      <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                          <path d="M160 96v32H288V96c0-35.3-28.7-64-64-64s-64 28.7-64 64zm-32 64H48c-8.8 0-16 7.2-16 16V416c0 35.3 28.7 64 64 64H352c35.3 0 64-28.7 64-64V176c0-8.8-7.2-16-16-16H320v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160H160v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160zm0-32V96c0-53 43-96 96-96s96 43 96 96v32h80c26.5 0 48 21.5 48 48V416c0 53-43 96-96 96H96c-53 0-96-43-96-96V176c0-26.5 21.5-48 48-48h80z"></path>
+                                      </svg>
+                                      <span class="text-sm text-(--primary-purple)">تماس با ما</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                          <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
+                              <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                                  <div class="flex items-center justify-center gap-3">
+                                      <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
+                                          <path d="M160 96v32H288V96c0-35.3-28.7-64-64-64s-64 28.7-64 64zm-32 64H48c-8.8 0-16 7.2-16 16V416c0 35.3 28.7 64 64 64H352c35.3 0 64-28.7 64-64V176c0-8.8-7.2-16-16-16H320v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160H160v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160zm0-32V96c0-53 43-96 96-96s96 43 96 96v32h80c26.5 0 48 21.5 48 48V416c0 53-43 96-96 96H96c-53 0-96-43-96-96V176c0-26.5 21.5-48 48-48h80z"></path>
+                                      </svg>
+                                      <span class="text-sm text-(--primary-purple)">ادرس ما</span>
+                                  </div>
+                                  <svg class="size-3 transition-all duration-300 fill-(--primary-purple) group-hover:fill-white rotate-90 group-hover:rotate-0" xmlns="http://www.w3.org/2000/svg" width="12" height="12" fill="#000000" viewBox="0 0 256 256">
+                                      <path d="M213.66,101.66l-80,80a8,8,0,0,1-11.32,0l-80-80A8,8,0,0,1,53.66,90.34L128,164.69l74.34-74.35a8,8,0,0,1,11.32,11.32Z"></path>
+                                  </svg>
+                              </a>
+                          </li>
+                      </ul>
+                  </div>
+                  <div class="w-full h-3/12 p-2">
+                      <div class="w-full h-15 rounded-lg bg-(--primary-purple) flex items-center justify-center text-white gap-3 mb-5">
+                          <span class="text-lg">شروع یک پروژه</span>
+                      </div>
+                      <div class="flex flex-row items-center justify-around text-white text-[8px] sm:text-sm">
+                          <div class="w-15 sm:w-22 h-15 sm:h-22 bg-(--border-color) rounded-full flex flex-col items-center justify-center">
+                              <svg class="size-8" xmlns="http://www.w3.org/2000/svg" fill="#6D58E2" stroke="#6D58E2" viewBox="0 0 448 512">
+                                <path d="M224.1 141c-63.6 0-114.9 51.3-114.9 114.9s51.3 114.9 114.9 114.9S339 319.5 339 255.9 287.7 141 224.1 141zm0 189.6c-41.1 0-74.7-33.5-74.7-74.7s33.5-74.7 74.7-74.7 74.7 33.5 74.7 74.7-33.6 74.7-74.7 74.7zm146.4-194.3c0 14.9-12 26.8-26.8 26.8-14.9 0-26.8-12-26.8-26.8s12-26.8 26.8-26.8 26.8 12 26.8 26.8zm76.1 27.2c-1.7-35.9-9.9-67.7-36.2-93.9-26.2-26.2-58-34.4-93.9-36.2-37-2.1-147.9-2.1-184.9 0-35.8 1.7-67.6 9.9-93.9 36.1s-34.4 58-36.2 93.9c-2.1 37-2.1 147.9 0 184.9 1.7 35.9 9.9 67.7 36.2 93.9s58 34.4 93.9 36.2c37 2.1 147.9 2.1 184.9 0 35.9-1.7 67.7-9.9 93.9-36.2 26.2-26.2 34.4-58 36.2-93.9 2.1-37 2.1-147.8 0-184.8zM398.8 388c-7.8 19.6-22.9 34.7-42.6 42.6-29.5 11.7-99.5 9-132.1 9s-102.7 2.6-132.1-9c-19.6-7.8-34.7-22.9-42.6-42.6-11.7-29.5-9-99.5-9-132.1s-2.6-102.7 9-132.1c7.8-19.6 22.9-34.7 42.6-42.6 29.5-11.7 99.5-9 132.1-9s102.7-2.6 132.1 9c19.6 7.8 34.7 22.9 42.6 42.6 11.7 29.5 9 99.5 9 132.1s2.7 102.7-9 132.1z"></path>
+                              </svg>
+                          </div>
+                          <div class="w-15 sm:w-22 h-15 sm:h-22 bg-(--border-color) rounded-full flex flex-col items-center justify-center">
+                              <svg class="size-8" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#6D58E2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                                <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
+                              </svg>
+                          </div>
+                          <div class="w-15 sm:w-22 h-15 sm:h-22 bg-(--border-color) rounded-full flex flex-col items-center justify-center">
+                              <svg class="size-8" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="#6D58E2" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" data-lucide="send" aria-hidden="true">
+                                <path path d="M14.536 21.686a.5.5 0 0 0 .937-.024l6.5-19a.496.496 0 0 0-.635-.635l-19 6.5a.5.5 0 0 0-.024.937l7.93 3.18a2 2 0 0 1 1.112 1.11z"></path>
+                                <path d="m21.854 2.147-10.94 10.939"></path>
+                              </svg>
+                          </div>
+                      </div>
+                  </div>
+              </div>
+              <div id="closs_Hamberger" onclick="Hamberger('close',this)" class="w-[115%] h-[100vh] bg-black/10 z-20 flex justify-end">
                   <span class="m-5">
                       <svg class="size-6 fill-(--primary-purple)" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
                           <path d="M345 137c9.4-9.4 9.4-24.6 0-33.9s-24.6-9.4-33.9 0l-119 119L73 103c-9.4-9.4-24.6-9.4-33.9 0s-9.4 24.6 0 33.9l119 119L39 375c-9.4 9.4-9.4 24.6 0 33.9s24.6 9.4 33.9 0l119-119L311 409c9.4 9.4 24.6 9.4 33.9 0s9.4-24.6 0-33.9l-119-119L345 137z"/>
@@ -314,26 +314,26 @@
             </li>
         </ul>
         <ul class="flex items-center justify-between w-[40%]">
-            <li
-                    class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
-            >
-                <a href="">وبلاگ</a>
-            </li>
-            <li
-                    class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
-            >
-                <a href="">درباره ما</a>
-            </li>
-            <li
-                    class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
-            >
-                <a href="">تماس با ما</a>
-            </li>
-            <li
-                    class="bg-(--primary-purple) text-lg text-white hover:bg-white hover:text-(--primary-purple) border-1 border-(--primary-purple) rounded-full text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
-            >
-                <a href="">مشاوره رایگان</a>
-            </li>
+          <li
+            class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
+          >
+            <a href="">وبلاگ</a>
+          </li>
+          <li
+            class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
+          >
+            <a href="{{route('document_about')}}">درباره ما</a>
+          </li>
+          <li
+            class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
+          >
+            <a href="{{route('document_phone')}}">تماس با ما</a>
+          </li>
+          <li
+            class="bg-(--primary-purple) text-lg text-white hover:bg-white hover:text-(--primary-purple) border-1 border-(--primary-purple) rounded-full text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
+          >
+            <a href="">مشاوره رایگان</a>
+          </li>
         </ul>
     </section>
 </header>
@@ -399,14 +399,14 @@
                         ایجاد حساب
                     </button>
 
-                    <div class="mt-[10px]">
-                        <p class="text-center">
-                            قبلا ثبت نام کرده اید؟
-                            <a class="text-[#38b6ff]" href="#"> ورود </a>
-                        </p>
-                    </div>
-                </form>
-            </div>
+              <div class="mt-[10px]">
+                <p class="text-center">
+                  قبلا ثبت نام کرده اید؟
+                  <a class="text-[#38b6ff]" href="#"> ورود </a>
+                </p>
+              </div>
+            </form>
+          </div>
         </div>
     </section>
     <!-- اسلایدر -->
@@ -1883,18 +1883,127 @@
               <span class="text-nowrap font-semibold text-[14px]"
               >دیجیتال مارکتینگ</span
               >
+                <path
+                  d="M9.4 278.6c-12.5-12.5-12.5-32.8 0-45.3l192-192c12.5-12.5 32.8-12.5 45.3 0s12.5 32.8 0 45.3L77.3 256l169.4 169.4c12.5 12.5 12.5 32.8 0 45.3s-32.8 12.5-45.3 0l-192-192z"
+                />
+              </svg>
+            </button>
+            <div id="portfolioSlider" dir="ltr" class="flex items-center gap-5 lg:[direction:rtl] overflow-x-auto scroll-smooth [-ms-overflow-style:'none'] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden py-5">
+              <a href="#" class="relative min-w-75 h-78  overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+                <div class="w-full">
+                  <img class="w-80 h-50" src="./assets/img/arya.jpeg" alt="">
                 </div>
-                <div
-                        class="w-10/12 h-35 max-[1072px]:h-30 bg-(--white) shadow absolute bottom-5 rounded-2xl flex flex-col justify-center items-start gap-5 p-3"
-                >
-              <span
-                      class="text-(--dark-purple) font-medium line-clamp-2 max-[1072px]:text-[14px]"
-              >چگونه با تبلیغات هدفمند رول خود را افزایش دهیم؟</span
-              >
-                    <span
-                            class="text-(--medium-purple) font-medium max-[1072px]:text-[14px]"
-                    >6دقیقه مطالعه</span
-                    >
+                <div class="absolute bottom-0 w-full h-30 bg-white px-5 py-3 rounded-lg">
+                  <div class="text-(--medium-purple) text-lg font-bold">کافه رستوران آریا</div>
+                  <div class="flex flex-col">
+                    <span class="text-sm text-zinc-500">طراحی سایت کافه رستوران با تمرکز بر</span>
+                    <span class="text-sm text-zinc-500">نمایش منوی آنلاین و تجربه کاربری جذاب.</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="w-2"></span>
+                    <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                      <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                        <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="absolute -top-5 bg-(--light-lime) rounded-full px-3 py-1 w-fit text-xs flex items-center justify-center gap-2">
+                    <svg class="size-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="9" cy="21" r="1"></circle>
+                      <circle cx="20" cy="21" r="1"></circle>
+                      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                     کافه رستوران
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="relative min-w-75 h-78  overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+                <div class="w-full">
+                  <img class="w-80 h-50" src="./assets/img/notrino.jpeg" alt="">
+                </div>
+                <div class="absolute bottom-0 w-full h-30 bg-white px-5 py-3 rounded-lg">
+                  <div class="text-(--medium-purple) text-lg font-bold">فروشگاه لوازم جانبی </div>
+                  <div class="flex flex-col">
+                    <span class="text-sm text-zinc-500">تجربه فروشگاه اینترنتی با تجربه کابر</span>
+                    <span class="text-sm text-zinc-500">ساده و فرایند خرید سریع</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="w-2"></span>
+                    <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                      <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                        <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="absolute -top-5 bg-(--light-lime) rounded-full px-3 py-1 w-fit text-xs flex items-center justify-center gap-2">
+                    <svg class="size-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="9" cy="21" r="1"></circle>
+                      <circle cx="20" cy="21" r="1"></circle>
+                      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    فروشگاه اینترنتی
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="relative min-w-75 h-78  overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+                <div class="w-full">
+                  <img class="w-80 h-50" src="./assets/img/arya.jpeg" alt="">
+                </div>
+                <div class="absolute bottom-0 w-full h-30 bg-white px-5 py-3 rounded-lg">
+                  <div class="text-(--medium-purple) text-lg font-bold">کافه رستوران آریا</div>
+                  <div class="flex flex-col">
+                    <span class="text-sm text-zinc-500">طراحی سایت کافه رستوران با تمرکز بر</span>
+                    <span class="text-sm text-zinc-500">نمایش منوی آنلاین و تجربه کاربری جذاب.</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="w-2"></span>
+                    <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                      <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                        <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="absolute -top-5 bg-(--light-lime) rounded-full px-3 py-1 w-fit text-xs flex items-center justify-center gap-2">
+                    <svg class="size-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="9" cy="21" r="1"></circle>
+                      <circle cx="20" cy="21" r="1"></circle>
+                      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                     کافه رستوران
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="relative min-w-75 h-78  overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+                <div class="w-full">
+                  <img class="w-80 h-50" src="./assets/img/shahkar.jpeg" alt="">
+                </div>
+                <div class="absolute bottom-0 w-full h-30 bg-white px-5 py-3 rounded-lg">
+                  <div class="text-(--medium-purple) text-lg font-bold">فروشگاه چاپ بنر</div>
+                  <div class="flex flex-col">
+                    <span class="text-sm text-zinc-500">تجربه فروشگاه اینترنتی با تجربه کابر</span>
+                    <span class="text-sm text-zinc-500">ساده و فرایند خرید سریع</span>
+                  </div>
+                  <div class="flex items-center justify-between">
+                    <span class="w-2"></span>
+                    <div class="w-4 md:w-6 h-4 md:h-6 bg-(--light-lime) rounded-full flex items-center justify-center">
+                      <svg class="fill-[#171641] size-3 md:size-4 -rotate-90" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 384 512">
+                        <path d="M169.4 470.6c12.5 12.5 32.8 12.5 45.3 0l160-160c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L224 370.8 224 64c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 306.7L54.6 265.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l160 160z"/>
+                      </svg>
+                    </div>
+                  </div>
+                  <div class="absolute -top-5 bg-(--light-lime) rounded-full px-3 py-1 w-fit text-xs flex items-center justify-center gap-2">
+                    <svg class="size-3" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                      <circle cx="9" cy="21" r="1"></circle>
+                      <circle cx="20" cy="21" r="1"></circle>
+                      <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+                    </svg>
+                    فروشگاه اینترنتی
+                  </div>
+                </div>
+              </a>
+              <a href="#" class="relative min-w-75 h-78  overflow-hidden rounded-xl border-2 border-zinc-300 shadow-lg">
+                <div class="w-full">
+                  <img class="w-80 h-50" src="./assets/img/shahkar.jpeg" alt="">
                 </div>
                 <div class="absolute left-3 bottom-6">
                     <svg
