@@ -85,7 +85,7 @@
                               </a>
                           </li>
                           <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
-                              <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                              <a href="{{route('document_about')}}" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
                                   <div class="flex items-center justify-center gap-3">
                                       <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
                                           <path d="M365.1 32c-17.6 0-33.9 9-43.2 23.9l-45 72.1H288h80c26.5 0 48-21.5 48-48s-21.5-48-48-48h-2.9zm-130 96l-45-72.1C180.8 41 164.5 32 146.9 32H144c-26.5 0-48 21.5-48 48s21.5 48 48 48h80 11.1zM256 101l38.8-62c15.2-24.2 41.7-39 70.3-39H368c44.2 0 80 35.8 80 80c0 18-6 34.6-16 48h32c26.5 0 48 21.5 48 48v64c0 20.9-13.4 38.7-32 45.3V288 448c0 35.3-28.7 64-64 64H96c-35.3 0-64-28.7-64-64V288v-2.7C13.4 278.7 0 260.9 0 240V176c0-26.5 21.5-48 48-48H80C70 114.6 64 98 64 80C64 35.8 99.8 0 144 0h2.9c28.6 0 55.2 14.7 70.3 39L256 101zM144 160H48c-8.8 0-16 7.2-16 16v64c0 8.8 7.2 16 16 16H64 240V160H224 144zm128 0v96H448h16c8.8 0 16-7.2 16-16V176c0-8.8-7.2-16-16-16H368 288 272zM240 288H64V448c0 17.7 14.3 32 32 32H240V288zm32 192H416c17.7 0 32-14.3 32-32V288H272V480z"/>
@@ -98,7 +98,7 @@
                               </a>
                           </li>
                           <li class="w-full hover:bg-(--primary-purple) rounded-lg group">
-                              <a href="" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
+                              <a href="{{route('document_phone')}}" class="w-full flex items-center justify-between p-1 text-(--primary-purple) fill-(--primary-purple)">
                                   <div class="flex items-center justify-center gap-3">
                                       <svg class="size-5 fill-(--primary-purple) group-hover:fill-white" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 448 512">
                                           <path d="M160 96v32H288V96c0-35.3-28.7-64-64-64s-64 28.7-64 64zm-32 64H48c-8.8 0-16 7.2-16 16V416c0 35.3 28.7 64 64 64H352c35.3 0 64-28.7 64-64V176c0-8.8-7.2-16-16-16H320v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160H160v80c0 8.8-7.2 16-16 16s-16-7.2-16-16V160zm0-32V96c0-53 43-96 96-96s96 43 96 96v32h80c26.5 0 48 21.5 48 48V416c0 53-43 96-96 96H96c-53 0-96-43-96-96V176c0-26.5 21.5-48 48-48h80z"></path>
@@ -322,12 +322,12 @@
           <li
             class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
           >
-            <a href="">درباره ما</a>
+            <a href="{{route('document_about')}}">درباره ما</a>
           </li>
           <li
             class="text-lg btn-ripple hover:text-(--primary-purple) text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
           >
-            <a href="">تماس با ما</a>
+            <a href="{{route('document_phone')}}">تماس با ما</a>
           </li>
           <li
             class="bg-(--primary-purple) text-lg text-white hover:bg-white hover:text-(--primary-purple) border-1 border-(--primary-purple) rounded-full text-sm lg:text-base transition-all duration-500 xl:py-2 xl:px-5 py-1 lg:px-3 px-0"
